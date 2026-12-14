@@ -27,8 +27,9 @@ items:
     status: flagged
     date_added: "2026-12-14"
   - claim: "380,000 biometric boardings (S30) / 'over 380,000 people' (S31), as of Sep 2021"
-    document: "Additional Sources (Exhibits 1B, 3)"
+    document: "Additional Sources (Exhibits 1B, 3); Main Case section 4"
     source_needed: "The emirates.com release of 6 Sep 2021 (could not be read automatically), to confirm the wording and whether the figure counts boardings or people"
+    note: "2026-12-14: author reports that ChatGPT read the original (https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/) and found over 58,000 customers using biometric lounge access and more than 380,000 customers using biometric boarding gates. Main Case section 4 is worded accordingly. A second automated fetch by this session was blocked, so this session has not read the original. The item stays open until the author confirms it."
     status: flagged
     date_added: "2026-12-14"
   - claim: "Titles of S16 (AP via VOA) and S20 (IATA) are taken from the URL or are descriptive"
