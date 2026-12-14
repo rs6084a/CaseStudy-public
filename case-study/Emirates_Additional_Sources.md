@@ -255,58 +255,58 @@ The program's start date depends on the source. It is 2017 for the collaboration
 
 ## Exhibit 4: Annotated Bibliography
 
-Format: speaker or author, "title," publication, date, then a note. ⚑ marks a restatement or reproduction of a release, which does not count as independent confirmation. Full URLs and access dates (all 14 December 2026) are in each excerpt file and in `sources/Source_Registry.md`.
+Format: speaker or author, "title," publication, date, a brief description, then the URL read. All URLs were accessed on 14 December 2026. ⚑ marks a restatement or reproduction of a release, which does not count as independent confirmation. Where a press release was read on the Dubai Media Office site, the emirates.com original could not be opened automatically.
 
 ### Protagonist appearances and interviews
 
-- **[S01]** Abbas, Waheed. "Dubai travel: Emirates passengers to 'walk' through check-in, immigration with new smart passage." *Khaleej Times*, 19 Sep 2023. Original reporting from a public ports conference. Gives Al Redha's direct quotations on capacity and data sharing, and records the GDRFA quotation that is sometimes misattributed to him.
-- **[S02]** Abbas, Waheed. "Emirates says full shift from DXB will take up to 3 days once Al Maktoum Airport is ready." *Khaleej Times*, 23 Jun 2025. Original reporting of the ForsaTEK fireside chat, an event hosted by Emirates Group. It is the only pre-freeze source found in which Al Redha discusses DWC systems.
-- **[S03]** Singh, Sumit. "Exclusive Interview: How Emirates Is Adapting With COVID-19." *Simple Flying*, 6 Nov 2020. An interview reported mostly in paraphrase. Its biometric content (passenger perceptions, the Vision-Box selection) cannot be quoted as his words.
-- **[S04]** Santosdiaz, Richie. "From Legacy Systems to Blockchain: Emirates' Digital Shift Explained by COO Adel Al Redha." *The Fintech Times*, 17 Oct 2024. An interview, mostly paraphrase. Covers his IT remit and the replacement of legacy systems.
+- **[S01]** Abbas, Waheed. "Dubai travel: Emirates passengers to 'walk' through check-in, immigration with new smart passage." *Khaleej Times*, 19 Sep 2023. Original reporting from a public ports conference. Gives Al Redha's direct quotations on capacity and data sharing, and records the GDRFA quotation that is sometimes misattributed to him. <https://www.khaleejtimes.com/uae/dubais-passport-free-travel-emirates-passengers-to-walk-through-check-in-immigration-with-new-s>
+- **[S02]** Abbas, Waheed. "Emirates says full shift from DXB will take up to 3 days once Al Maktoum Airport is ready." *Khaleej Times*, 23 Jun 2025. Original reporting of the ForsaTEK fireside chat, an event hosted by Emirates Group. It is the only pre-freeze source found in which Al Redha discusses DWC systems. <https://www.khaleejtimes.com/business/aviation/emirates-says-full-shift-from-dxb-to-al-maktoum-airport-will-take-up-to-3-days>
+- **[S03]** Singh, Sumit. "Exclusive Interview: How Emirates Is Adapting With COVID-19." *Simple Flying*, 6 Nov 2020. An interview reported mostly in paraphrase. Its biometric content (passenger perceptions, the Vision-Box selection) cannot be quoted as his words. <https://simpleflying.com/emirates-covid-19-adaptation/>
+- **[S04]** Santosdiaz, Richie. "From Legacy Systems to Blockchain: Emirates' Digital Shift Explained by COO Adel Al Redha." *The Fintech Times*, 17 Oct 2024. An interview, mostly paraphrase. Covers his IT remit and the replacement of legacy systems. <https://thefintechtimes.com/navigating-the-technological-landscape-an-interview-with-emirates-chief-operating-officer/>
 
 ### Company and government releases
 
-- **[S05]** Emirates Group. "Emirates Group achieves record profit of AED 22.7 bn (US$ 6.2 bn) in 2024-25." Dubai Media Office, 8 May 2025. The results release, not the audited annual report.
-- **[S06]** Emirates. "Speedy, Seamless, Secure – Emirates invests in innovative facial recognition technology across Dubai International (DXB)." Dubai Media Office, 3 Nov 2025. The freeze-date event. Contains no adoption data, no vendor and no mention of DWC.
-- **[S21]** "Soon, no more manual passport checks at Dubai airport Terminal 3." *Khaleej Times*, 27 Jun 2017. ⚑ A joint stakeholder release. It is the earliest dated record of the collaboration.
-- **[S28]** Emirates. "Emirates launches integrated biometric path at the airport for added convenience." Dubai Media Office, 23 Oct 2020. The launch release.
-- **[S32]** Emirates and GDRFA. "Emirates and GDRFA sign landmark biometric data agreement." Dubai Media Office, 15 Nov 2022. The formal data agreement. It describes the "pre-populated" GDRFA database.
+- **[S05]** Emirates Group. "Emirates Group achieves record profit of AED 22.7 bn (US$ 6.2 bn) in 2024-25." Dubai Media Office, 8 May 2025. The results release, not the audited annual report. <https://mediaoffice.ae/en/news/2025/may/08-05/emirates-group-achieves-record-profit>
+- **[S06]** Emirates. "Speedy, Seamless, Secure – Emirates invests in innovative facial recognition technology across Dubai International (DXB)." Dubai Media Office, 3 Nov 2025. The freeze-date event. Contains no adoption data, no vendor and no mention of DWC. <https://mediaoffice.ae/en/news/2025/november/03-11/emirates-invests-in-innovative-facial-recognition-technology>
+- **[S21]** "Soon, no more manual passport checks at Dubai airport Terminal 3." *Khaleej Times*, 27 Jun 2017. ⚑ A joint stakeholder release. It is the earliest dated record of the collaboration. <https://www.khaleejtimes.com/uae/soon-no-more-manual-passport-checks-at-dubai-airport-terminal-3>
+- **[S28]** Emirates. "Emirates launches integrated biometric path at the airport for added convenience." Dubai Media Office, 23 Oct 2020. The launch release. <https://mediaoffice.ae/en/news/2020/october/23-10/emirates>
+- **[S32]** Emirates and GDRFA. "Emirates and GDRFA sign landmark biometric data agreement." Dubai Media Office, 15 Nov 2022. The formal data agreement. It describes the "pre-populated" GDRFA database. <https://mediaoffice.ae/en/news/2022/November/15-11/Emirates%20and%20GDRFA>
 
 ### News coverage of the program
 
-- **[S07]** "Emirates unveils first integrated 'biometric path'." *Arab News*, 30 Oct 2018. ⚑ Sponsored content reproducing a release.
-- **[S22]** Al Shouk, Ali. "'Smart tunnels' to speed up airport checks in Dubai." *Gulf News*, 8 Oct 2017. Original reporting, with GDRFA's 15-second target.
-- **[S23]** "20 more smart gates open at Dubai airport." *Gulf News*, 7 Feb 2018. ⚑ Covers the airport-wide gates.
-- **[S24]** "Dubai airport debuts smart tunnels for passport control." *Biometric Update*, 11 Oct 2018. ⚑ Restates AP. Source of "four years" of development.
-- **[S25]** Maceda, Cleofe. "Emirates to introduce facial, iris recognition technology to flyers." *Gulf News*, 29 Oct 2018. ⚑ Contains the consent and storage statement.
-- **[S26]** Al Shouk, Ali. "10.7 million used smart gates in Dubai in 2018." *Gulf News*, 25 Dec 2018. GDRFA figures for all airlines.
-- **[S27]** "2 seconds: That's all it takes with Emirates biometric boarding." *Gulf News*, 21 Sep 2019. ⚑ Covers the US CBP model.
-- **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy.
-- **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only published usage figures before the freeze date. The figure of 568,000 in the same article is ambiguous and is not used.
-- **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures.
-- **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read.
+- **[S07]** "Emirates unveils first integrated 'biometric path'." *Arab News*, 30 Oct 2018. ⚑ Sponsored content reproducing a release. <https://www.arabnews.com/node/1396696/corporate-news>
+- **[S22]** Al Shouk, Ali. "'Smart tunnels' to speed up airport checks in Dubai." *Gulf News*, 8 Oct 2017. Original reporting, with GDRFA's 15-second target. <https://gulfnews.com/uae/government/smart-tunnels-to-speed-up-airport-checks-in-dubai-1.2102412>
+- **[S23]** "20 more smart gates open at Dubai airport." *Gulf News*, 7 Feb 2018. ⚑ Covers the airport-wide gates. <https://gulfnews.com/news/uae/government/20-more-smart-gates-open-at-dubai-airport-1.2169894>
+- **[S24]** "Dubai airport debuts smart tunnels for passport control." *Biometric Update*, 11 Oct 2018. ⚑ Restates AP. Source of "four years" of development. <https://www.biometricupdate.com/201810/dubai-airport-debuts-smart-tunnels-for-passport-control>
+- **[S25]** Maceda, Cleofe. "Emirates to introduce facial, iris recognition technology to flyers." *Gulf News*, 29 Oct 2018. ⚑ Contains the consent and storage statement. <https://gulfnews.com/business/aviation/emirates-to-introduce-facial-iris-recognition-technology-to-flyers-1.2295248>
+- **[S26]** Al Shouk, Ali. "10.7 million used smart gates in Dubai in 2018." *Gulf News*, 25 Dec 2018. GDRFA figures for all airlines. <https://gulfnews.com/uae/107-million-used-smart-gates-in-dubai-in-2018-1.61112974>
+- **[S27]** "2 seconds: That's all it takes with Emirates biometric boarding." *Gulf News*, 21 Sep 2019. ⚑ Covers the US CBP model. <https://gulfnews.com/uae/2-seconds-thats-all-it-takes-with-emirates-biometric-boarding-1.66573434>
+- **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy. <https://www.voanews.com/a/middle-east_dubai-airport-travelers-eyes-become-their-passports/6202997.html>
+- **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only published usage figures before the freeze date. The figure of 568,000 in the same article is ambiguous and is not used. <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
+- **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures. <https://simpleflying.com/emirates-triples-summer-passengers/>
+- **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read. <https://gulfnews.com/business/aviation/at-dubai-airport-your-face-is-your-boarding-pass-when-flying-emirates-1.500331626>
 
 ### The DWC decision
 
-- **[S08]** "ATM 2024: Dubai's Emirates to transition operations to Al Maktoum International 'in one go' by 2034, says Sheikh Ahmed." *Gulf News*, 7 May 2024. Original reporting of Sheikh Ahmed's remarks.
-- **[S09]** "Dubai's DWC mega $35 billion airport moving forward with contract awards: Emirates Chairman." *Gulf News*, 29 Apr 2025. Original reporting; gives the 2033 opening plan.
-- **[S10]** "Dubai's new airport: First phase of Al Maktoum International to be ready by 2032." *Khaleej Times*, 8 May 2025. Original reporting of Dubai Aviation City Corporation statements.
-- **[S16]** Associated Press. "Dubai to move international airport to $35B facility in 10 years." VOA News, 28 Apr 2024. Independent international reporting. The title is taken from the URL and must be confirmed before citing.
-- **[S17]** "Dubai announces $35bn construction of world's largest airport terminal." *Al Jazeera*, 29 Apr 2024. ⚑ Largely restates official statements.
-- **[S18]** Bhutia, Peden Doma. "Dubai Begins Work on World's Largest Airport Project." *Skift*, 28 Apr 2024. ⚑ The title is reconstructed and must be confirmed before citing.
+- **[S08]** "ATM 2024: Dubai's Emirates to transition operations to Al Maktoum International 'in one go' by 2034, says Sheikh Ahmed." *Gulf News*, 7 May 2024. Original reporting of Sheikh Ahmed's remarks. <https://gulfnews.com/business/aviation/atm-2024-dubais-emirates-to-transition-operations-to-proposed-al-maktoum-international-in-one-go-by-2034-says-sheikh-ahmed-1.1715088240992>
+- **[S09]** "Dubai's DWC mega $35 billion airport moving forward with contract awards: Emirates Chairman." *Gulf News*, 29 Apr 2025. Original reporting; gives the 2033 opening plan. <https://gulfnews.com/business/aviation/atm2025-dubais-dwc-mega-35-billion-airport-moving-forward-with-contract-awards-emirates-chairman-1.500110162>
+- **[S10]** "Dubai's new airport: First phase of Al Maktoum International to be ready by 2032." *Khaleej Times*, 8 May 2025. Original reporting of Dubai Aviation City Corporation statements. <https://www.khaleejtimes.com/uae/dubais-new-airport-first-phase-of-al-maktoum-international-airport-to-be-ready-by-2032>
+- **[S16]** Associated Press. "Dubai to move international airport to $35B facility in 10 years." VOA News, 28 Apr 2024. Independent international reporting. The title is taken from the URL and must be confirmed before citing. <https://www.voanews.com/a/dubai-to-move-international-airport-to-35b-facility-in-10-years-/7588346.html>
+- **[S17]** "Dubai announces $35bn construction of world's largest airport terminal." *Al Jazeera*, 29 Apr 2024. ⚑ Largely restates official statements. <https://www.aljazeera.com/economy/2024/4/29/dubais-ruler-announces-construction-of-worlds-largest-airport-terminal>
+- **[S18]** Bhutia, Peden Doma. "Dubai Begins Work on World's Largest Airport Project." *Skift*, 28 Apr 2024. ⚑ The title is reconstructed and must be confirmed before citing. <https://skift.com/2024/04/28/dubai-begins-work-on-worlds-largest-airport-project/>
 
 ### Industry, vendor, advocacy and benchmark sources
 
-- **[S12]** Human Rights Watch. "UAE: Mass Surveillance Threatens Rights, COP28 Outcome." 30 Nov 2023. An advocacy position.
-- **[S13]** IDEMIA Public Security. "IPS and GDRFA Dubai sign strategic partnership for new Al Maktoum Airport." 11 Dec 2024. Vendor material (INTERESTED).
-- **[S14]** SITA. "Face the Future — Get it right: SITA biometrics white paper." c. Oct 2025. Vendor material (INTERESTED).
-- **[S15]** "Orlando International Airport's full deployment of Biometric Entry and Exit cost $4 million." *Biometric Update*, 12 Mar 2019. ⚑ A US cost benchmark.
-- **[S19]** IATA. "Arriving at the Airport 'Ready to Fly' is Closer to Reality with New Industry Standards." 6 Dec 2022. Industry body.
-- **[S20]** IATA. Release on the Hong Kong–Tokyo fully digital travel proof of concept. 30 Oct 2024. Industry body. The title is descriptive and must be confirmed before citing.
-- **[S33]** Kamel, Deena. "Biometric technology introduced at Abu Dhabi's new airport terminal." *The National*, 28 Nov 2023. Original reporting from a media tour.
-- **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates a government announcement.
-- **[S35]** Lee, Justin. "SITA, Hamad International Airport to trial biometric passenger processing solutions." *Biometric Update*, 5 Oct 2017. ⚑ Restates a SITA and HIA announcement.
-- **[S36]** Salim, Sahim. "Travel without queues, documents: UAE airports already offer what global passengers want." *Khaleej Times*, 7 Oct 2025. An original feature that uses SITA and IATA survey data.
+- **[S12]** Human Rights Watch. "UAE: Mass Surveillance Threatens Rights, COP28 Outcome." 30 Nov 2023. An advocacy position. <https://www.hrw.org/news/2023/11/30/uae-mass-surveillance-threatens-rights-cop28-outcome>
+- **[S13]** IDEMIA Public Security. "IPS and GDRFA Dubai sign strategic partnership for new Al Maktoum Airport." 11 Dec 2024. Vendor material (INTERESTED). <https://www.idemia.com/news/ips-and-gdrfa-dubai-sign-strategic-partnership-new-al-maktoum-airport-2024-12-11/>
+- **[S14]** SITA. "Face the Future — Get it right: SITA biometrics white paper." c. Oct 2025. Vendor material (INTERESTED). <https://www.sita.aero/globalassets/docs/white-papers/sita-biometrics-white-paper.pdf>
+- **[S15]** "Orlando International Airport's full deployment of Biometric Entry and Exit cost $4 million." *Biometric Update*, 12 Mar 2019. ⚑ A US cost benchmark. <https://www.biometricupdate.com/201903/orlando-international-airports-full-deployment-of-biometric-entry-and-exit-cost-4-million>
+- **[S19]** IATA. "Arriving at the Airport 'Ready to Fly' is Closer to Reality with New Industry Standards." 6 Dec 2022. Industry body. <https://www.iata.org/en/pressroom/2022-releases/2022-12-06-05/>
+- **[S20]** IATA. Release on the Hong Kong–Tokyo fully digital travel proof of concept. 30 Oct 2024. Industry body. The title is descriptive and must be confirmed before citing. <https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/>
+- **[S33]** Kamel, Deena. "Biometric technology introduced at Abu Dhabi's new airport terminal." *The National*, 28 Nov 2023. Original reporting from a media tour. <https://www.thenationalnews.com/business/aviation/2023/11/28/biometrics-technology-makes-flying-a-breeze-at-abu-dhabis-new-airport-terminal/>
+- **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates a government announcement. <https://www.thenationalnews.com/business/aviation/2024/07/21/abu-dhabi-to-roll-out-smart-travel-at-zayed-airport-without-need-for-travel-documents/>
+- **[S35]** Lee, Justin. "SITA, Hamad International Airport to trial biometric passenger processing solutions." *Biometric Update*, 5 Oct 2017. ⚑ Restates a SITA and HIA announcement. <https://www.biometricupdate.com/201710/sita-hamad-international-airport-to-trial-biometric-passenger-processing-solutions>
+- **[S36]** Salim, Sahim. "Travel without queues, documents: UAE airports already offer what global passengers want." *Khaleej Times*, 7 Oct 2025. An original feature that uses SITA and IATA survey data. <https://www.khaleejtimes.com/uae/uae-airports-travel-without-queues-documents>
 
 **Excluded:** sources published after 3 November 2025 (X01–X03, X05–X11, X14); the undated IATA One ID page (X04); a possibly post-freeze ADHRB report (X12); and the undated live Emirates FAQ (X13). Three quotations from the author's Perplexity research could not be located and are not used: a Zawya quotation attributed to Al Redha, a Khaleej Times paraphrase and a Wired Middle East passage.
 
