@@ -3,7 +3,7 @@
 **Main Case Narrative**
 Author: Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026
 Case date: 3 November 2025. Events after this date are not included.
-Status: DRAFT IN PROGRESS. Sections 1–2 revised after the author's review; section 3 drafted and awaiting review.
+Status: DRAFT IN PROGRESS. Sections 1–3 reviewed by the author; section 4 drafted and awaiting review.
 
 *Reading conventions: bracketed codes such as [S06] refer to the numbered sources in the Additional Sources document, and the factual statements in each paragraph come from the sources cited there. Interpretation and calculations are the case author's own and are worded as such (for example, *by this case's calculation* or *the remarks leave open*).*
 
@@ -44,3 +44,17 @@ The newspaper printed "automaton"; the bracketed correction is the case author's
 He has also spoken about the cost of technology that ages. In October 2024, he told The Fintech Times that Emirates was identifying applications "that are no longer fit for purpose," with the goal "to replace and transform these legacy systems with more modern, customised solutions that can better meet the airline's needs going forward" [S04].
 
 His statements can be read in two ways for the DXB investment. Limited airport space supports automating the terminal Emirates operates today. His experience replacing older systems is a reminder that technology installed now may not be what the airline wants in a new airport several years from now.
+
+## Eight Years of Biometrics at DXB
+
+Al Redha's call for collaboration reflects how the programme began. In 2017, Emirates, the GDRFA, Dubai Airports, Dubai Customs and Dubai Police formed a joint team to review every point where travellers were checked at DXB. In June they announced two Terminal 3 projects, facial recognition and new smart immigration gates, expected to be completed within 12 to 18 months [S21]. Al Redha, then Executive Vice President and Chief Operations Officer, said: "Even if it means investing in equipment, training and changing operational processes, all partners are keen to embrace new technologies and thinking, if it benefits the end-users" [S21].
+
+Progress was slower than planned. Trials of the GDRFA's walk-through Smart Tunnel began in October 2018, when Emirates also announced a "biometrics path" and stated: "All biometric data will be stored with GDRFA, and customers invited to participate in the trials will be asked for their consent" [S25]. The integrated path opened in October 2020, during the pandemic. Al Redha said that "now it is more vital than before to make use of technology," with a focus "not only on fast tracking customers, but more importantly on health and safety during their travel journey" [S28].
+
+Even the start date is not settled. In 2021, Emirates was reported as saying it began testing in 2019 [S30, S31]; in 2025, Al Redha dated the GDRFA collaboration "Since 2017" [S06]; and in 2018, the GDRFA's director-general said the Smart Tunnel had been in development for four years [S24]. The sources do not explain these differences, so this case relies on the dated announcements of 2017, 2018 and 2020.
+
+The only published usage figures came in September 2021, when Emirates had over 30 biometric cameras at its hub: "Over 58,000 customers have used the verification option to access the Emirates Lounge, while it has helped 380,000 board their flights" [S30, S31]. These are cumulative counts of use of the earlier system. They do not show how many customers had registered, or whether 380,000 counts people or boardings.
+
+Access then widened. A November 2022 agreement, signed by Al Redha and the GDRFA's Director General, let international visitors use the GDRFA's "pre-populated biometric database" from 2023, a service previously limited to UAE residents and GCC nationals [S32]. The 2025 investment took the equipment from over 30 cameras to more than 200 [S06, S30].
+
+Limits remain. Customers must be 18 or older, be Skywards members and register individually; biometric boarding covers only some gates, and transfer passengers were still waiting [S06]. Above all, Emirates has published no registration or usage figures since 2021, so the 2021 numbers cannot measure adoption of the 2025 expansion. The airline is enlarging a service whose current adoption is not public.
