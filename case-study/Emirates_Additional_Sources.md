@@ -99,12 +99,14 @@ The opening date varies with the speaker and the definition: 2032 for phase 1, 2
 |---|---|---|
 | Abu Dhabi Terminal A (Nov 2023): bag drop, immigration, boarding | 30 s, 10 s and 3 s (Abu Dhabi Airports' claim), versus about one minute for immigration at the old terminal | S33 |
 | Abu Dhabi enrolment model | Auto-enrolment from government data. "eliminating the need for prior registration for departing passengers" (Jul 2024) | S33, S34 |
-| Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (ICP director-general) | S34 |
+| Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (ICP director-general); a 72% reduction by the author's arithmetic | S34 |
 | Qatar (Hamad International Airport) | 2016 biometric exit pilot with SITA; "Smart Airport" vision launched May 2016 | S35 |
 | Orlando International (US) full facial-recognition deployment | $4 million for 30 international departure gates | S15 |
 | Biometric users worldwide (SITA, cited by Khaleej Times) | 155 million today; projected 1.27 billion by 2029 | S36 |
 | Travellers who have never used biometrics (SITA) | Down from 41% to 31% in a year | S36 |
-| Travellers willing to share information to speed up immigration | 86% (IATA 2024 Global Passenger Survey); 83% (IATA, 2022) | S36, S19 |
+| Passengers who want to use biometric data instead of passports and boarding passes (IATA 2024 Global Passenger Survey, N = 13,487) | 73% | S39 |
+| Passengers naming "Data breaches" among their biggest concerns about biometrics (same survey) | 58% | S39 |
+| Travellers willing to share information to speed up immigration | 86% (per Khaleej Times; IATA's own deck, S39 p. 13, gives 86% for obtaining a visa before travel, so not used); 83% (IATA, 2022) | S36, S19 |
 | Industry plans (SITA) | "By 2026, over 50% of airports plan to implement biometrics at check-in and bag drop and 70% of airlines expect to have biometric ID management in place" | S14 |
 
 The attitude data are global vendor and industry-association figures. None measures Emirates passengers.
@@ -193,6 +195,9 @@ Associated Press, 7 March 2021 (independent international reporting) [S29]:
 AP reported that Emirates' privacy statement retains data "as long as it is reasonably necessary for the purposes for which it was collected" and that other personal data "can be processed in other Emirates' systems" [S29]. AP was quoting the privacy statement as it stood in 2021.
 
 Maj. Gen. Obaid Mehayer Bin Suroor (AP's spelling), as reported by AP [S29]: Dubai's immigration office "completely protects" passengers' personal data so that "no third party can see it."
+
+IATA, 2024 Global Passenger Survey highlights, page 15 (industry association) [S39]:
+> Assurance about- and data protection remain the key enablers for biometrics
 
 Jonathan Frankle, a doctoral student in artificial intelligence at MIT, quoted by AP [S29]:
 > "Any kind of surveillance technology raises red flags, regardless of what kind of country it's in."
@@ -284,7 +289,7 @@ Format: speaker or author, "title," publication, date, a brief description, then
 - **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy. <https://www.voanews.com/a/middle-east_dubai-airport-travelers-eyes-become-their-passports/6202997.html>
 - **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only published usage figures before the freeze date. The figure of 568,000 in the same article refers to self-service kiosks, not biometrics (see S38). <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
 - **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures. <https://simpleflying.com/emirates-triples-summer-passengers/>
-- **[S38]** Emirates. [Release on airport innovations and the resumption of travel; headline not confirmed, possibly "Emirates carried 15.8 million passengers as the largest international airline in 2020"]. Emirates media centre, Sep 2021 (date not visible in the copy read). The original release behind S30 and S31. It was read by the author in a browser, because the site refuses automated access, and transcribed from the author's screenshot. It gives "more than 380,000 customers" for biometric boarding and ties the 568,000 figure to self-service kiosks. <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
+- **[S38]** Emirates. [Release on airport innovations; headline not confirmed]. Emirates media centre, Sep 2021. The original behind S30 and S31, read by the author in a browser and transcribed from a screenshot. <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
 - **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read. <https://gulfnews.com/business/aviation/at-dubai-airport-your-face-is-your-boarding-pass-when-flying-emirates-1.500331626>
 
 ### The DWC decision
@@ -304,6 +309,7 @@ Format: speaker or author, "title," publication, date, a brief description, then
 - **[S15]** "Orlando International Airport's full deployment of Biometric Entry and Exit cost $4 million." *Biometric Update*, 12 Mar 2019. ⚑ A US cost benchmark. <https://www.biometricupdate.com/201903/orlando-international-airports-full-deployment-of-biometric-entry-and-exit-cost-4-million>
 - **[S19]** IATA. "Arriving at the Airport 'Ready to Fly' is Closer to Reality with New Industry Standards." 6 Dec 2022. Industry body. <https://www.iata.org/en/pressroom/2022-releases/2022-12-06-05/>
 - **[S20]** IATA. Release on the Hong Kong–Tokyo fully digital travel proof of concept. 30 Oct 2024. Industry body. The title is descriptive and must be confirmed before citing. <https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/>
+- **[S39]** IATA. "IATA Global Passenger Survey 2024 Highlights." Oct 2024. Industry body (INTERESTED). Pages 14–15: biometric preference and concerns; N = 13,487. Located by the author's ChatGPT research. <https://www.iata.org/contentassets/43e93463336d4fadae5c474d2874aa46/gps-2024-highlights.pdf>
 - **[S33]** Kamel, Deena. "Biometric technology introduced at Abu Dhabi's new airport terminal." *The National*, 28 Nov 2023. Original reporting from a media tour. <https://www.thenationalnews.com/business/aviation/2023/11/28/biometrics-technology-makes-flying-a-breeze-at-abu-dhabis-new-airport-terminal/>
 - **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates a government announcement. <https://www.thenationalnews.com/business/aviation/2024/07/21/abu-dhabi-to-roll-out-smart-travel-at-zayed-airport-without-need-for-travel-documents/>
 - **[S35]** Lee, Justin. "SITA, Hamad International Airport to trial biometric passenger processing solutions." *Biometric Update*, 5 Oct 2017. ⚑ Restates a SITA and HIA announcement. <https://www.biometricupdate.com/201710/sita-hamad-international-airport-to-trial-biometric-passenger-processing-solutions>

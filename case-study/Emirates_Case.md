@@ -3,7 +3,7 @@
 **Main Case Narrative**
 Author: Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026
 Case date: 3 November 2025. Events after this date are not included.
-Status: DRAFT IN PROGRESS. Sections 1–6 revised after the author's review; section 7 drafted and awaiting review.
+Status: DRAFT IN PROGRESS. Sections 1–7 revised after the author's review; sections 8–9 drafted and awaiting review.
 
 *Reading conventions: bracketed codes such as [S06] refer to the numbered sources in the Additional Sources document, and the factual statements in each paragraph come from the sources cited there. Interpretation and calculations are the case author's own and are worded as such (for example, *by this case's calculation* or *the remarks leave open*).*
 
@@ -59,13 +59,13 @@ Access then widened. A November 2022 agreement signed by Al Redha and the GDRFA 
 
 ## The Government Partner and the New Airport
 
-The GDRFA is more than a partner in this programme; it holds the identity records the system relies on. Under the 2025 process, Emirates matches a registered customer's face against a GDRFA profile, which the release describes as "a digital profile created and managed by GDRFAD." For first-time visitors, Emirates creates a temporary profile that becomes a GDRFA profile once the person enters Dubai [S06].
+The GDRFA holds the identity records the system relies on. Under the 2025 process, Emirates matches a registered customer's face against a GDRFA profile, which the release describes as "a digital profile created and managed by GDRFAD." For first-time visitors, Emirates creates a temporary profile that becomes a GDRFA profile once the person enters Dubai [S06].
 
-This arrangement cuts both ways for the DXB decision. Registration rests on a government record rather than on Terminal 3 equipment. But no source before the case date says how GDRFA records will be used at DWC, or whether consent given to Emirates at DXB will apply there.
+Registration therefore rests on a government record rather than on Terminal 3 equipment, but no source before the case date says how GDRFA records will be used at DWC, or whether consent given to Emirates at DXB will apply there.
 
-The government's preparations for DWC are moving on their own track. In December 2024, the GDRFA signed a memorandum of understanding with IDEMIA Public Security to develop technology for the new airport, including biometric processing "from check-in to boarding, including border control." The announcement does not mention Emirates [S13]. Emirates chose Vision-Box for its 2020 biometric path, according to a 2020 interview [S03], and the 2025 release names no supplier [S06]. No source says whether the airline's systems and the government's future systems at DWC will work together.
+The government's preparations for DWC are moving on their own track. In December 2024, the GDRFA signed a memorandum of understanding with IDEMIA Public Security to develop technology for the new airport, including biometric processing "from check-in to boarding, including border control." The announcement does not mention Emirates [S13]. Emirates chose Vision-Box in 2020 [S03], and the 2025 release names no supplier [S06]. No source says whether the airline's systems and the government's future systems at DWC will work together.
 
-Officials have been open about the uncertainty. In May 2025, Khalifa Al Zaffin of Dubai Aviation City Corporation said: "We are looking forward to be a borderless airport where people can move through without customs and immigration." He added: "That is the plan. How much of it we do at the test stage and how much we do at the later stages remains to be seen" [S10]. Sheikh Ahmed described the move as complex, involving more than 100 airlines as well as regulators [S09].
+Officials have been open about the uncertainty. In May 2025, Khalifa Al Zaffin of Dubai Aviation City Corporation said: "We are looking forward to be a borderless airport where people can move through without customs and immigration." He added: "That is the plan. How much of it we do at the test stage and how much we do at the later stages remains to be seen" [S10].
 
 With the first phase of DWC due by 2032 [S10], Emirates has several more years at DXB while the government and its suppliers design the new airport's systems. In this case's reading, that creates two risks the airline cannot yet measure: equipment at DXB that may not fit those systems, and slower service at DXB if it waits.
 
@@ -73,7 +73,7 @@ With the first phase of DWC due by 2032 [S10], Emirates has several more years a
 
 The clearest comparison is in Abu Dhabi, where Abu Dhabi Airports and Etihad Airways installed biometric systems when the new terminal at Zayed International opened in November 2023 [S34]. There, enrolment is automatic for UAE nationals and residents and for any traveller who had passed through a UAE airport in the previous seven years [S33]. A July 2024 project removed the need for prior registration for departing passengers. Saeed Al Khaili, director general at the ICP, whose data the system uses, said it "reduces the time to serve travellers from 25 seconds to just seven seconds" [S34]. By this case's calculation, that is a 72% reduction, as reported by a government official rather than measured independently. This case found no comparable figure from Emirates; its November 2025 release said only that the system "reduces processing time significantly" [S06].
 
-A 2025 paper by SITA, which sells this technology, said "70% of airlines expect to have biometric ID management in place" by 2026, and that the industry is aware "of the long-term costs of not doing so" [S14].
+A 2025 paper by SITA, which sells this technology, said "70% of airlines expect to have biometric ID management in place" by 2026 [S14].
 
 In this case's reading, the models trade off differently. Automatic enrolment removes the sign-up step but relies on government records, and the sources do not say how consent works there. Emirates' opt-in model makes consent explicit but leaves use dependent on sign-ups. For the DXB decision, a neighbour reporting measurable gains raises the cost of standing still.
 
@@ -81,6 +81,26 @@ In this case's reading, the models trade off differently. Automatic enrolment re
 
 An opt-in service depends on customers choosing to sign up. Emirates customers register individually and consent to the airline's use of details held in the GDRFA database [S06]. In 2021, AP reported that Emirates' biometric privacy statement said other personal data "can be processed in other Emirates' systems" [S29].
 
-A senior GDRFA official told AP the immigration office "completely protects" passengers' personal data so that "no third party can see it" [S29]. Critics see wider risk. In 2023, Human Rights Watch said participants arriving for the COP28 climate conference in Dubai would face "intrusive government surveillance," citing face and iris scans from the airport's smart gates; its criticism concerned the government's gates, not Emirates' own system [S12]. AP reported experts' warning that, without more information on data use and storage, the technology raises the possibility of misuse. Jonathan Frankle of MIT said: "Any kind of surveillance technology raises red flags, regardless of what kind of country it's in" [S29]. By contrast, IATA's 2024 survey found 86% willing to share personal information in advance to speed up immigration [S36].
+A senior GDRFA official told AP the immigration office "completely protects" passengers' personal data so that "no third party can see it" [S29]. In 2023, Human Rights Watch said participants arriving for the COP28 conference would face "intrusive government surveillance," citing face and iris scans from the airport's smart gates; the criticism was aimed at the government's gates rather than Emirates' system [S12]. AP reported experts' warning that, without more information on data use and storage, the technology raises the possibility of misuse. Jonathan Frankle of MIT said: "Any kind of surveillance technology raises red flags, regardless of what kind of country it's in" [S29]. Global passengers hold both views at once. In IATA's 2024 Global Passenger Survey, 73% said they wanted to use biometric data instead of passports and boarding passes, yet 58% named data breaches among their biggest concerns about biometrics [S39].
 
-The evidence reviewed contains no reported misuse of Emirates' biometric data. In this case's reading, the risk is still commercial as well as ethical: Emirates asks customers to trust a system whose records sit with a government partner it does not control.
+The evidence reviewed contains no reported misuse of Emirates' biometric data.
+
+## The Decision
+
+Each of these threads leads back to Al Redha and the AED 85 million. He has argued that limited airport space makes automation necessary [S01]. He has also said the system at DWC "will be completely independent of what we have here" [S02]. Registrations rest on a government record [S06], a neighbour reports large time savings [S34], and critics question how biometric data is used [S12, S29]. The evidence available on 3 November 2025 does not show what Emirates should spend next at DXB. The case author sees three broad paths; none is attributed to Al Redha or to Emirates.
+
+The first is to keep expanding biometrics at DXB, adding gates, transfer points and registrations. This would protect service before DWC opens and answer competitors reporting measurable gains. The cost is more spending on equipment whose future at DWC no source confirms, in a programme with no adoption figures published since 2021 in the evidence reviewed.
+
+The second is to limit new investment until DWC's technology requirements become clearer. It would reduce the risk of building twice and let the government and its suppliers set standards first. The cost is slower progress at DXB for several years, while a neighbouring airport already reports faster processing.
+
+The third is a phased approach: spend only where passenger benefits can be measured and where an investment is more likely to remain useful at DWC, while holding back on equipment fixed to Terminal 3. Its appeal is balance. Its difficulty is that no source establishes which elements, if any, would transfer, and Emirates would need to measure benefits that, in the evidence reviewed, it has not yet reported.
+
+In this case's reading, each path also carries the ethical question: the more customers register, the more Emirates' service depends on their trust and on a government partner's handling of their data.
+
+## Discussion Questions
+
+1. The AED 85 million equals about 0.61% of the Group's 2024-25 investment. Is that a useful way to judge it? What else, such as useful life, transferability and adoption, would show whether it pays back before the move to DWC?
+2. The latest Emirates usage figures this case found date from 2021, while Abu Dhabi reports a 72% time reduction. What evidence should Al Redha require before approving further spending, and from whom?
+3. Which of the three paths would you choose, and what new evidence would change your mind?
+4. Is Emirates' dependence on the GDRFA's records a strategic risk or an advantage at DWC, and how should Emirates manage it?
+5. Automatic enrolment or opt-in: which better balances speed, consent and trust, and how should critics' and passengers' concerns shape Emirates' choice?

@@ -20,13 +20,13 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
 - [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,795 words by `wc -w` (3,170 excluding tables), URLs added per the professor's instructions (`case-study/Emirates_Additional_Sources.md`); awaiting author review
-- [ ] Main Case (1,500–3,000 words; author target 2,000–2,500) — IN PROGRESS: sections 1–7 of 9 drafted (`case-study/Emirates_Case.md`)
+- [ ] Main Case (1,500–3,000 words; author target 2,000–2,500) — DRAFT COMPLETE (all 9 sections; ≈2,508 words of body text), awaiting author review (`case-study/Emirates_Case.md`)
 - [ ] Supplement (500–1,500 words) — not started
 - Teaching Note — optional; skipped
 
 ## Source Quality
 
-**Source Registry**: 37 eligible (T1: 4 held privately | T2: 33 | T3: 0); 14 excluded (X01–X14)
+**Source Registry**: 38 eligible (T1: 4 held privately | T2: 34 | T3: 0); 14 excluded (X01–X14)
 **Storage**: public repo holds verbatim excerpts and citations; S01, S02, S05 and S06 full texts are in `sources/private/` (git-ignored)
 **Last Assessment**: 2026-12-14 r4 (`assess-sources-2026-12-14-r4.log`); evidence cross-check in `evidence-crosscheck-2026-12-14.md`
 **Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 13/36 = 36% at r4; 13/37 = 35% after S38 (a company source) was added, no cap (marginal). Historical usage figures found (Sep 2021); no enrolment or 2025-expansion data. All three kit minimums MET (T1 protagonist voice via private full texts of S01 and S02; no waiver).
