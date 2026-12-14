@@ -85,7 +85,7 @@ The 2018 gate counts differ between February (127) and December (122). The sourc
 | DXB passengers, 2023 | 86.9 million | S16 |
 | Distance from DXB to DWC | About 45 km | S16 |
 
-Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gulf News's paraphrase). Name the source each time.
+Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gulf News's paraphrase).
 
 ### 1E. Benchmarks and passenger attitudes
 
@@ -99,7 +99,7 @@ Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gu
 | Biometric users worldwide (SITA, cited by Khaleej Times) | 155 million today; projected 1.27 billion by 2029 | S36 |
 | Travellers who have never used biometrics (SITA) | Down from 41% to 31% in a year | S36 |
 | Passengers who want to use biometric data instead of passports and boarding passes (IATA 2024 Global Passenger Survey, N = 13,487) | 73% | S39 |
-| Passengers naming "Data breaches" among their biggest concerns about biometrics (same survey) | 58%; lack of information on data use 43% | S39 |
+| Passengers naming "Data breaches" among their biggest concerns about biometrics (same survey) | 58%; data shared with other organizations 50%; lack of information 43% | S39 |
 | Passengers who used biometrics at the airport in 2024 (same survey) | 46% | S39 |
 | Biometric algorithm accuracy (SITA claim) | "20-fold accuracy improvement between 2014 and 2018" | S14 |
 | Travellers willing to share information to speed up immigration | 86% (per Khaleej Times; IATA's own deck, S39 p. 13, gives 86% for obtaining a visa before travel, so not used); 83% (IATA, 2022) | S36, S19 |
@@ -120,7 +120,7 @@ The attitude data are global vendor and industry-association figures. None measu
 
 ## Exhibit 2: Attributed Quotations by Theme
 
-Al Redha's titles: Executive Vice President and Chief Operations Officer (2017–2018), Chief Operating Officer (2020–2023), Deputy President and Chief Operating Officer (2024–2025).
+Al Redha's titles: Executive Vice President and Chief Operations Officer (2017–2018), COO (2020–2023), Deputy President and COO (2024–2025).
 
 ### Theme A: Why Emirates invests in biometrics, in Al Redha's words
 
@@ -133,7 +133,7 @@ On the pandemic rationale, at the October 2020 launch (company release) [S28]:
 On the 2025 expansion (company release, 3 November 2025) [S06]:
 > "With our latest Biometrics Path development, Emirates has invested in further innovations to enhance the customer travel experience, providing remarkable speed, efficiency, and accuracy at Terminal 3 in Dubai International Airport."
 
-Simple Flying reported **in paraphrase** (November 2020) that Al Redha said many passengers find the process faster, and that Emirates chose Vision-Box after trials [S03].
+Simple Flying reported **in paraphrase** (November 2020) that Al Redha said passengers find the process faster, and that Emirates chose Vision-Box [S03].
 
 ### Theme B: Partnership with government, and the cost of change
 
@@ -317,6 +317,7 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 - **[S20]** IATA. Release on the Hong Kong–Tokyo fully digital travel proof of concept. 30 Oct 2024. Industry body. The title is descriptive and must be confirmed before citing. <https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/>
 - **[S39]** IATA. "IATA Global Passenger Survey 2024 Highlights." Oct 2024. Industry body (INTERESTED). Pages 14–15: biometric preference and concerns; N = 13,487. Located by the author's ChatGPT research. <https://www.iata.org/contentassets/43e93463336d4fadae5c474d2874aa46/gps-2024-highlights.pdf>
 - **[S40]** IATA. "Airline Profitability to Strengthen Slightly in 2025 Despite Headwinds." Press release, 2 Jun 2025. Industry body (INTERESTED). 2025 forecasts used in the Supplement. <https://www.iata.org/en/pressroom/2025-releases/2025-06-02-01/>
+- **[S41]** NIST. "NIST Special Publication 800-63A" (revision 4, Digital Identity Guidelines). 2025. Independent standards body; used for definitions only. <https://pages.nist.gov/800-63-4/sp800-63a.html>
 - **[S33]** Kamel, Deena. "Biometric technology introduced at Abu Dhabi's new airport terminal." *The National*, 28 Nov 2023. Original reporting from a media tour. <https://www.thenationalnews.com/business/aviation/2023/11/28/biometrics-technology-makes-flying-a-breeze-at-abu-dhabis-new-airport-terminal/>
 - **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates a government announcement. <https://www.thenationalnews.com/business/aviation/2024/07/21/abu-dhabi-to-roll-out-smart-travel-at-zayed-airport-without-need-for-travel-documents/>
 - **[S35]** Lee, Justin. "SITA, Hamad International Airport to trial biometric passenger processing solutions." *Biometric Update*, 5 Oct 2017. ⚑ Restates a SITA and HIA announcement. <https://www.biometricupdate.com/201710/sita-hamad-international-airport-to-trial-biometric-passenger-processing-solutions>

@@ -45,6 +45,7 @@ items:
   - claim: "General definitions marked † in the Supplement (biometrics, verification 1:1, identification 1:N, liveness detection, ePassport, DTC description, ORAT description), and the 1:1 / 1:N distinction in section 2"
     document: "Technical Supplement (sections 2 and 6)"
     source_needed: "A pre-freeze technical reference (e.g. a standards body or government biometrics explainer) confirming each definition; written by the AI from general knowledge and marked † in the text"
-    status: unverified
+    resolution: "2026-12-14, by the authoring session on the author's instruction. CONFIRMED against S41 (NIST SP 800-63A rev. 4, located by the author's ChatGPT research and fetched by this session): biometrics, 1:1 comparison/verification, 1:N identification, liveness detection (a subset of presentation attack detection). NOT COVERED by NIST and therefore REWRITTEN in the wording of registered sources, so they are no longer general definitions: ePassport (S14: identity document whose embedded chip stores biometrics), Digital Travel Credential (S14: named as one of 'The two main global initiatives'), ORAT (S09: programme Sheikh Ahmed described as crucial). No † marks remain in the Supplement. The independent verifier should re-check these."
+    status: resolved
     date_added: "2026-12-14"
 

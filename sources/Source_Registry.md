@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 4 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S01, S02, S05, S06) |
-| T2 — Partial | 35 | Verbatim excerpts with full citations in the public repo |
+| T2 — Partial | 36 | Verbatim excerpts with full citations in the public repo |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total eligible** | **39** | |
+| **Total eligible** | **40** | |
 | *Excluded* | *14* | *X01–X14: after the freeze date, undated, or unverifiable (see the end of this file)* |
 
 > **Storage policy (author decisions, 2026-12-14).** Public repository: **verbatim excerpts,
@@ -116,6 +116,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S38 | Emirates media-centre release on airport innovations (original of S30/S31) · `news/2021-09-06_emirates-release-airport-innovations-original.md` | T2 | 2021-09 (date not visible; S30/S31 dated 2021-09-06) | Emirates | Company | COMPANY · ORIGINAL | Added 2026-12-14 from the **author's screenshot** (emirates.com refuses automated access); transcribed by the AI from the image. Settles 380,000 = "customers" who "used biometric gates to board"; 568,000 = self-service kiosks, not biometrics. |
 | S39 | IATA Global Passenger Survey 2024 Highlights, pp. 14–15 · `reports/2024-10_iata_global-passenger-survey-2024-highlights.md` | T2 | 2024-10 (PDF created 2024-10-30) | IATA | IATA | INTERESTED (industry body) · ORIGINAL | Located by the author's ChatGPT research; fetched and verified by this session. 73% want biometrics instead of passports and boarding passes; 58% name data breaches as a concern; 46% used biometrics; N = 13,487. Primary source replacing the secondary 86% figure (S36) in the Main Case. |
 | S40 | IATA press release: 2025 industry financial outlook (2 Jun 2025) · `reports/2025-06-02_iata_industry-outlook-2025.md` | T2 | 2025-06-02 | IATA | Willie Walsh (quoted) | INTERESTED (industry body) · ORIGINAL | For the Technical Supplement: 2025 forecasts of revenue $979bn, net profit $36.0bn, 3.7% margin, $7.20 per passenger, 4.99bn travellers; Middle East 8.7% margin, highest per-passenger profit, capacity limited by aircraft delivery delays. Forecasts, not results. |
+| S41 | NIST SP 800-63A-4, Digital Identity Guidelines: Identity Proofing and Enrollment · `reports/2025_nist_sp800-63a-4_identity-proofing.md` | T2 | 2025 (author: July 2025; page build 2025-08-26) | NIST | NIST | **INDEPENDENT** · ORIGINAL (U.S. federal standard) | Located by the author's ChatGPT research; fetched and verified by this session. Definitions only: biometrics, 1:1 comparison, 1:N search, liveness detection as a subset of PAD. Written for U.S. credential service providers, not airports. |
 
 ---
 

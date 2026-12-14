@@ -71,5 +71,7 @@ Capture A live selfie with facial liveness detection.
 
 […]
 
+Validate The embedded RFID chip using ICAO PKD standards.
+
 Match The selfie to the ID image with industry-leading 1:1 accuracy.
 

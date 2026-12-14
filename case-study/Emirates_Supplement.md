@@ -5,7 +5,7 @@ Author: Rafah Shlla · ITEC-617 Information and Technology · American Universit
 Case date: 3 November 2025. Events after this date are not included.
 Status: DRAFT, awaiting the author's review.
 
-*This supplement explains the industry and technology behind the case. It does not repeat the narrative or answer the case question. Bracketed codes such as [S40] refer to sources in the Additional Sources document. Interpretation is marked as the supplement's own reading. Glossary definitions marked † are general definitions, not drawn from a case source.*
+*This supplement explains the industry and technology behind the case. It does not repeat the narrative or answer the case question. Bracketed codes such as [S40] refer to sources in the Additional Sources document. Interpretation is marked as the supplement's own reading. Technical definitions follow NIST's digital identity guidelines [S41] or the case sources cited.*
 
 ---
 
@@ -15,15 +15,15 @@ Airlines earn thin margins on very large revenues. In June 2025, IATA forecast r
 
 The Middle East is the exception. IATA forecast that the region's carriers would earn the strongest margin of any region, 8.7%, and "the highest net profit per passenger among the regions," while warning that aircraft delivery delays would limit capacity growth [S40]. Emirates reported an airline profit margin of 14.9% on 53.7 million passengers in 2024-25 [S05]. The hubs are large and growing: DXB handled 86.9 million passengers in 2023 [S16], and DWC is planned for 260 million a year [S10].
 
-Biometrics is spreading across this market. In IATA's 2024 survey, 46% of passengers had used biometrics at an airport that year [S39]. SITA, a vendor, says that by 2026 "over 50% of airports plan to implement biometrics at check-in and bag drop" [S14].
+Biometrics is spreading across this market. In IATA's 2024 survey, 46% of passengers had used biometrics at an airport that year [S39].
 
 **Why it matters.** In this supplement's reading, when aircraft and terminal space are scarce, moving passengers through existing buildings faster is one of the few ways to grow.
 
 ## 2. How Biometric Identity Verification Works
 
 1. **Enrolment.** The system links a live face to a verified identity. In SITA's description, a token is created "by combining a passenger's ID, biometric, and itinerary," after the face is matched "with the stored biometrics in the official identity document (such as an ePassport)" [S14]. Emirates' 2025 process matches the customer instead against a profile held by Dubai's immigration authority, the GDRFA [S06].
-2. **Liveness check.** The camera confirms that a real person is present rather than a photograph. SITA's enrolment uses "A live selfie with facial liveness detection" [S14].
-3. **Matching.** *Verification* (1:1) compares a face with one stored record; *identification* (1:N) searches many records†. SITA advertises "industry-leading 1:1 accuracy" [S14]. The sources do not say which method each Emirates touchpoint uses.
+2. **Liveness check.** The system checks that the sample is captured "from a living subject that is present at the point of capture" [S41].
+3. **Matching.** *Verification* (1:1) compares a live sample with one stored reference to check a claimed identity; *identification* (1:N) searches a database to see whether a person is already in it [S41]. The sources do not say which method each Emirates touchpoint uses.
 4. **Use at touchpoints.** Cameras at check-in, immigration, lounges and gates confirm the match and open the way. Emirates says its cameras recognize customers "from one metre away" [S06].
 
 Accuracy has improved but remains a question. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
@@ -46,11 +46,11 @@ Accuracy has improved but remains a question. SITA cites "a 20-fold accuracy imp
 
 ## 4. Integration, Interoperability and Transferability
 
-**Integration** means connecting new technology to systems already in use; SITA notes that biometrics "needs to be integrated with existing systems, hardware and operational processes" [S14].
+**Integration** means connecting biometrics to "existing systems, hardware and operational processes," in SITA's words [S14].
 
 **Interoperability** means systems from different suppliers or organizations working together. Two industry standards aim at this: IATA's One ID and ICAO's Digital Travel Credential [S14]. In an October 2024 IATA trial between Hong Kong and Tokyo, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20]. SITA says its tokens can be used at other airports "where Smart Path exists" [S14], which ties portability to one vendor's platform.
 
-**Transferability** is the question the case leaves open. One way to analyse it is to separate the system into layers: fixed hardware such as cameras and gates; software and matching services; identity records and customer consents; and operating processes and staff skills. No source before the case date says which layers, if any, Emirates could carry to DWC [S02, S06]. This framework is the supplement's own, offered as a tool rather than a conclusion.
+**Transferability** is the question the case leaves open. One way to analyse it is to separate the system into layers: fixed hardware such as cameras and gates; software and matching services; identity records and customer consents; and operating processes and staff skills. No source before the case date says which layers, if any, Emirates could carry to DWC [S02, S06]. The framework is the supplement's own, offered as a tool.
 
 The only cost benchmark in the sources is Orlando: $4 million in 2019 for facial recognition at 30 international departure gates and two inspection areas [S15]. Its scope, country and date differ from Emirates', so it is not a basis for estimating Emirates' costs.
 
@@ -68,15 +68,14 @@ The only cost benchmark in the sources is Orlando: $4 million in 2019 for facial
 
 ## 6. Glossary
 
-- **Biometrics:** Identification by physical characteristics such as the face or iris†.
-- **Enrolment:** Linking a person's biometric to a verified identity so they can use the system.
-- **Verification (1:1):** Checking that a face matches one claimed identity†.
-- **Identification (1:N):** Searching many records to find who a person is†.
-- **Liveness detection:** Checking that the camera sees a live person, not a photo or mask†.
+- **Biometrics:** Automated recognition of individuals based on biological and behavioural characteristics, such as facial features [S41].
+- **Verification (1:1):** Comparing a biometric sample with one stored reference to check a claimed identity [S41].
+- **Identification (1:N):** Searching a database of biometric records to see whether a person is already in it [S41].
+- **Liveness detection:** Checking that a sample comes from a living person present at capture; a form of presentation attack detection [S41].
 - **Token / digital travel ID:** A secure record linking identity, biometric and itinerary, used at each touchpoint [S14].
-- **ePassport:** A passport with a chip holding the holder's photo and data, used to verify identity†.
+- **ePassport:** An official identity document with an embedded chip storing the holder's biometrics, against which a live face can be matched [S14].
 - **One ID:** IATA's initiative for document-free, biometric-enabled travel [S19].
-- **Digital Travel Credential (DTC):** ICAO's standard for a digital version of a passport [S14]†.
+- **Digital Travel Credential (DTC):** An ICAO initiative that SITA names, with IATA's One ID, as one of "The two main global initiatives" in biometric travel [S14].
 - **Smart Gate / Smart Tunnel:** Government-run automated immigration gates at DXB [S06, S25].
-- **ORAT:** Operational Readiness and Airport Transfer, the programme to prepare people and systems for a new airport [S09]†.
+- **ORAT:** Operational Readiness and Airport Transfer, the programme Sheikh Ahmed described as crucial to the move to DWC [S09].
 - **GDRFA:** Dubai's immigration authority; also published as GDRFAD and the General Directorate of Identity and Foreigners Affairs [S06].
