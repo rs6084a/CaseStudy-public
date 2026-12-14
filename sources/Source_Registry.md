@@ -13,10 +13,10 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 4 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S01, S02, S05, S06) |
-| T2 — Partial | 15 | Verbatim excerpts with full citations in the public repo |
+| T2 — Partial | 32 | Verbatim excerpts with full citations in the public repo |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total eligible** | **19** | |
-| *Excluded* | *10* | *X01–X10: after the freeze date, read during research (see the end of this file)* |
+| **Total eligible** | **36** | |
+| *Excluded* | *14* | *X01–X14: after the freeze date, undated, or unverifiable (see the end of this file)* |
 
 > **Storage policy (author decisions, 2026-12-14).** Public repository: **verbatim excerpts,
 > citations, dates and URLs** only. The two official Emirates releases (S05, S06) are also
@@ -96,6 +96,23 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S16 | AP: Dubai to move its airport to a $35B facility within 10 years · `news/2024-04-28_ap-voa_dubai-airport-move-35bn.md` | T2 | 2024-04-28 | Associated Press (via VOA) | AP | INDEPENDENT · **ORIGINAL** (international wire; adds context) | **International coverage** of the DWC decision: "within the next 10 years"; ~$35bn; DXB traffic history; capacity constraints; earlier moves halted by the 2009 crisis. |
 | S17 | Al Jazeera: $35bn terminal · `news/2024-04-29_aljazeera_dubai-35bn-terminal.md` | T2 | 2024-04-29 | Al Jazeera | staff | INDEPENDENT · ⚑ **largely RESTATES** official statements | Official announcement wording; Dubai Airports statement. |
 | S18 | Skift: Dubai begins work on the world's largest airport · `news/2024-04-28_skift_dubai-worlds-largest-airport.md` | T2 | 2024-04-28 | Skift | Peden Doma Bhutia | INDEPENDENT · ⚑ **RESTATES** the government announcement | "Within the next 10 years"; AED 128bn ($35bn); 260m capacity. |
+| S21 | KT: Together initiative, two T3 projects (facial recognition + UAE Wallet; smart gates) · `news/2017-06-27_khaleejtimes_together-initiative-t3.md` | T2 | 2017-06-27 | Khaleej Times | "External Author" | COMPANY/GOVERNMENT · ⚑ **REPRODUCES** a joint release | Earliest dated Emirates–GDRFA biometric project; Al Redha (then EVP & COO) quotation on investing in equipment, training and processes. |
+| S22 | GN: "Smart tunnels" at GITEX · `news/2017-10-08_gulfnews_smart-tunnel-gitex.md` | T2 | 2017-10-08 | Gulf News | Ali Al Shouk | INDEPENDENT · **ORIGINAL** (official "told Gulf News") | Maj. Khalid Al Felasi (GDRFA): "within 15 seconds" (a demonstration target); "co-ordinating with Emirates". |
+| S23 | GN: 20 more smart gates; 127 at DXB · `news/2018-02-07_gulfnews_dxb-smart-gates-127.md` | T2 | 2018-02-07 | Gulf News | not captured | INDEPENDENT · ⚑ **RESTATES** operator announcement | Airport-wide smart gates: "10-15 seconds"; only 17% uptake (Dubai Airports' Ibbitson). Not Emirates-specific. |
+| S24 | BU: Dubai airport debuts smart tunnels · `news/2018-10-11_biometricupdate_smart-tunnel-debut.md` | T2 | 2018-10-11 | Biometric Update | not captured | INDEPENDENT · ⚑ **RESTATES** AP | Smart Tunnel trial launch; al-Marri: "in development for four years". |
+| S25 | GN: Emirates to introduce facial, iris recognition · `news/2018-10-29_gulfnews_emirates-biometric-path-announced.md` | T2 | 2018-10-29 | Gulf News | Cleofe Maceda | INDEPENDENT · ⚑ **RESTATES** Emirates statement | Biometric path announced; "All biometric data will be stored with GDRFA… asked for their consent." |
+| S26 | GN: 10.7 million used smart gates in 2018 · `news/2018-12-25_gulfnews_smart-gates-10-7m.md` | T2 | 2018-12-25 | Gulf News | Ali Al Shouk | INDEPENDENT · reports official statement (coverage type UNCLEAR) | GDRFA: 10,684,980 users, 122 gates, 22.3% of passengers; target 45%. Airport-wide, not Emirates enrolment. |
+| S27 | GN: Emirates US CBP biometric boarding · `news/2019-09-21_gulfnews_cbp-biometric-boarding.md` | T2 | 2019-09-21 | Gulf News | not captured | INDEPENDENT · ⚑ **RESTATES** Emirates announcement | First airline outside the US with CBP approval; "two seconds or less"; Emirates "does not store any biometric records" (CBP model). |
+| S28 | Emirates release: integrated biometric path launched · `news/2020-10-23_emirates-release-integrated-biometric-path.md` | T2 | 2020-10-23 | Emirates via Dubai Media Office | Emirates | COMPANY · company release | Face + iris; touchpoints; Al Redha (COO) quotation on health and safety. |
+| S29 | AP: At Dubai airport, travelers' eyes become their passports · `news/2021-03-07_ap-voa_dubai-airport-iris-passports.md` | T2 | 2021-03-07 | AP (via VOA) | Associated Press | INDEPENDENT · **ORIGINAL** (international) | Iris rollout to all passengers (Feb 2021); privacy and surveillance concerns; Emirates privacy-statement retention wording; outside expert. |
+| S30 | KT: Emirates summer 2021 traffic and biometric usage · `news/2021-09-06_khaleejtimes_emirates-summer-biometric-usage.md` | T2 | 2021-09-06 | Khaleej Times | Team KT | INDEPENDENT · ⚑ **RESTATES** Emirates release | **Only pre-freeze usage figures:** 58,000+ lounge, 380,000 boarding (cumulative); 30+ cameras; testing "in 2019". |
+| S31 | Simple Flying: same release · `news/2021-09-06_simpleflying_emirates-summer-biometric-usage.md` | T2 | 2021-09-06 | Simple Flying | staff ("linnea") | INDEPENDENT · ⚑ **RESTATES** Emirates release | Second copy: "over 58,000" lounge, "over 380,000" boarding "to date". |
+| S32 | Emirates–GDRFA biometric data agreement · `news/2022-11-15_emirates-gdrfa-biometric-agreement.md` | T2 | 2022-11-15 | Emirates/GDRFA via Dubai Media Office | Emirates and GDRFA | COMPANY/GOVERNMENT · release | Signed by Al Marri and Al Redha; GDRFA "pre-populated biometric database"; consent for international visitors from 2023. |
+| S33 | The National: Abu Dhabi Terminal A biometrics · `news/2023-11-28_thenational_abu-dhabi-terminal-a-biometrics.md` | T2 | 2023-11-28 | The National | Deena Kamel | INDEPENDENT · **ORIGINAL** (media tour) | Competitor benchmark: 30 s bag drop, 10 s immigration, 3 s boarding (Abu Dhabi Airports' claims); auto-enrolment. |
+| S34 | The National: Abu Dhabi "smart travel", no prior registration · `news/2024-07-21_thenational_abu-dhabi-smart-travel.md` | T2 | 2024-07-21 | The National | Fareed Rahman | INDEPENDENT · ⚑ **RESTATES** government announcement | ICP data; no prior registration; 25 s to 7 s (ICP claim). |
+| S35 | BU: SITA–Hamad International MoU · `news/2017-10-05_biometricupdate_sita-hamad-mou.md` | T2 | 2017-10-05 | Biometric Update | Justin Lee | INDEPENDENT · ⚑ **RESTATES** SITA/HIA announcement | Doha benchmark: 2016 biometric exit pilot; airport-led model. |
+| S36 | KT: UAE airports biometrics and passenger demand · `news/2025-10-07_khaleejtimes_uae-airports-biometrics-sita-survey.md` | T2 | 2025-10-07 | Khaleej Times | Sahim Salim | INDEPENDENT · **ORIGINAL** feature (uses SITA/IATA survey data) | DXB Red Carpet corridor ("six seconds"); Zayed 25 s to 7 s; SITA and IATA passenger-attitude statistics. |
+| S37 | GN: Emirates Dh85m biometrics (same day as S06) · `news/2025-11-03_gulfnews_emirates-biometrics-dh85m.md` | T2 | 2025-11-03 | Gulf News | Anupam Varma | INDEPENDENT outlet · ⚑ **REPRODUCES** S06 | Second copy of S06 (registration rules; temporary GDRFAD profile). Not independent confirmation. |
 
 ---
 
@@ -157,6 +174,10 @@ and 3 Nov 2025 that states them was found, so neither may be used.
 | X08 | Khaleej Times: "Flydubai to lead move from DXB to DWC from early 2027" | 2026-09-10 | https://www.khaleejtimes.com/business/flydubai-to-lead-move-from-dxb-to-dwc-from-early-2027-says-dubai-airports-ceo | After the freeze date |
 | X09 | The National: "Al Maktoum Airport to undergo year of tests…" | 2026-11-17 | https://www.thenationalnews.com/business/aviation/2026/11/17/al-maktoum-airport-to-undergo-a-year-of-testing-before-first-passengers-arrive/ | After the freeze date |
 | X10 | Biometric Update: "Emirates unveils $23M facial recognition deployment…" (formerly S11) · `news/2025-11-04_biometricupdate_emirates-23m-deployment.md` | 2025-11-04 | https://www.biometricupdate.com/202511/emirates-unveils-23m-facial-recognition-deployment-with-200-cameras-at-dubai-intl | **After the freeze date (author decision 3).** It also largely restates S06 and adds an unsupported "entire facility" claim. The file is kept for the record only. |
+| X11 | Aerostack enrolment tracker (cited in the author's evidence table, row 1) | 2026-10-16 | not read | After the freeze date |
+| X12 | ADHRB report on the UAE PDPL (evidence table, row 24) | c. 2025-11 (date unconfirmed) | not read | Possibly after the freeze date; could not be found or dated |
+| X13 | Emirates biometrics web page and FAQ (evidence table, rows 15 and 22) | live page; undated | emirates.com (refused automated access) | Cannot be dated to before the freeze date. The registration and GDRFAD-profile details are in the dated 3 Nov 2025 release instead (S06, S37). |
+| X14 | Evidence table, section 4: SITA/HIA "Fast Pass" (2026); BU, Airport Technology and Aerospace Global News on the AED 85m launch (4–6 Nov 2025); GDRFA Red Carpet statistics (2026); AGBI Etihad timings (2026) | 2025-11-04 to 2026 | not read | After the freeze date (as the author's table states) |
 
 **Could not be read (not registered):** Aviation Week (login required); Aviation Business
 Middle East (HTTP 403); CNBC (HTTP 403); emirates.com originals (refused automated access).
@@ -164,8 +185,21 @@ Middle East (HTTP 403); CNBC (HTTP 403); emirates.com originals (refused automat
 Bloomberg, the FT, the BBC or CNN reporting specifically on **Emirates' biometric
 programme**. The international items found (S16–S18) cover the DWC decision, not biometrics.
 
+
+**Evidence-table sources not registered (could not be reached or found; 2026-12-14, second session pass):**
+Gulf Business 2018 (row 2; the "seven to 10 seconds" wording is unverified; S26 used instead);
+Dubai Airports release, 7 Feb 2018 (row 7; S23 used); Business Traveller, 29 Oct 2018 (row 9;
+S25 used); Future Travel Experience, Jul 2017 and Nov 2022 (rows 10 and 12; S21 and S32 used);
+Khaleej Times, 3 Nov 2025, Sahim Salim (row 4; S37 used); Reuters, 28 Apr 2024 (row 16; S16
+used); Etihad release, Nov 2024, and Abu Dhabi Media Office, Jul 2024 (row 26; S33 and S34
+used); SITA Smart Path PDF, 2020 (row 27; S35 used). **Not found at all, so not usable:**
+Zawya roundtable quotation (row 18, undated); the Khaleej Times paraphrase "helped the airline
+optimise its operations…" (row 19); Wired Middle East (row 23, undated). **Derivative, not
+registered:** ProPrivacy (row 21; repeats AP, S29).
 ---
 
-*Updated by `/add-sources`. Last updated: 2026-12-14 (Session 1, second pass). Registered by
+*Updated by `/add-sources`. Last updated: 2026-12-14 (Session 1, third pass: S21–S37 and X11–X14 added after the author's evidence table was cross-checked).*
+
+*Earlier note: second pass. Registered by
 an AI session (Claude Code) from captures it made itself. S11 was renumbered X10; IDs S12–S20
 are unchanged.*

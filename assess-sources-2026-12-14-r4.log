@@ -1,0 +1,69 @@
+# Source Assessment Report: Reassessment (r4)
+
+Generated: 2026-12-14 (Session 1, after the author's Perplexity evidence table was cross-checked)
+Case: Emirates: biometric passenger processing at DXB ahead of the planned move to DWC
+Freeze date: 2025-11-03 · Framing B · Author: Rafah Shlla
+Supersedes: `assess-sources-2026-12-14-r3.log` (kept as the audit trail)
+Cross-check detail: `evidence-crosscheck-2026-12-14.md`
+**Author and assessor were the same AI session; findings should be treated accordingly.**
+
+## What changed since r3
+
+- 17 pre-freeze sources registered (S21–S37), 4 exclusions added (X11–X14).
+- Excerpt check: 93 paragraphs across S21–S37 compared with the captured pages by script,
+  0 not found. Registry ↔ files: 36 eligible sources, all files present and registered.
+- **Correction:** historical biometric usage figures exist (Emirates, 6 Sep 2021: 58,000+
+  lounge uses, 380,000 boardings; S30, S31). Earlier assessments said no pre-freeze usage
+  data existed; that was wrong.
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (private full text) | 4 | S01, S02, S05, S06 |
+| T2 — Partial (public excerpts) | 32 | S03, S04, S07–S10, S12–S37 |
+| T3 — Referenced only | 0 | — |
+| **Total eligible** | **36** | Excluded: X01–X14 |
+
+## Coverage and independence
+
+- Independent ORIGINAL reporting (decision-2 rule): S01, S02, S03, S04, S08, S09, S10, S12,
+  S16, S22, S29, S33, S36 = **13 of 36 = 36%**. **Cap: none** (above one third), but only just:
+  two more company-derived sources would bring it below the line.
+- Restating or reproducing releases (⚑): S07, S15, S17, S18, S21, S23, S24, S25, S27, S30,
+  S31, S34, S35, S37 = 14. Company or government releases: S05, S06, S28, S32 = 4.
+  Vendor or industry body: S13, S14, S19, S20 = 4. S26 coverage type unclear (1).
+- Under the strictest reading (UAE dailies as UNKNOWN), independent original = S03, S04, S12,
+  S16, S29 = 5/36 = 14% (cap RED). The author's decision-2 rule is the one applied.
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Change | Summary |
+|-----------|-------|------|--------|---------|
+| Depth | 3/5 | YELLOW | — | Adds three dated Al Redha statements in releases (2017, 2020, 2022) but no new interview. Still no first-person account weighing DXB against DWC. |
+| Breadth | 4/5 | GREEN | — | Adds the Abu Dhabi (S33, S34) and Doha (S35) benchmarks, an international critical source on the biometric programme itself (AP 2021, S29) and passenger-attitude survey data (S36). Passenger and staff voices are still missing. |
+| Reliability | 3/5 | YELLOW | — (improved within the band) | The programme history 2017–2025 is now dated in multiple copies, and AP gives independent reporting on the programme. But the usage and investment figures are **company figures only**, and most new items restate releases. |
+| Completeness | 4/5 | GREEN | — | **Main Case:** a historical usage baseline (2021) and programme timeline now exist. **Supplement:** competitor models (opt-in vs auto-enrolment) are now documented. **Additional Sources:** ample. |
+| **Overall** | **3.5/5** | **YELLOW** | — | |
+
+## Minimum Viable Source Check
+
+| Requirement | Status |
+|-------------|--------|
+| T1 primary with protagonist voice | MET (S01, S02, private full texts) |
+| T1 financial source | MET (S05) |
+| 2+ news/industry from different publications | MET |
+
+## Bias Check
+
+- **Bias risk: MEDIUM.** Programme facts (cameras, AED 85m, the 2021 usage figures,
+  touchpoints) all originate with Emirates or GDRFA. Independent sources corroborate that the
+  programme exists and raise privacy concerns (S29, S12). They do not measure its outcomes.
+- **Missing perspectives:** passengers and staff (no direct evidence); a legal or regulatory
+  analysis of UAE data protection before the freeze date; the 2025 camera vendor.
+
+## Go / No-Go Recommendation
+
+**YELLOW: can proceed with caution.** The author has asked for the Additional Sources document
+next. That document can be fully sourced from the registry. Every company figure must be
+labelled as such, and the evidence gaps above must be stated rather than filled.
