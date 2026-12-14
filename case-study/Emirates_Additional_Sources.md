@@ -45,6 +45,7 @@ Agency names vary across sources. GDRFA has also been published as GDRFAD, and i
 | Passengers carried | 53.7 million (up 3%) | S05 |
 | Fleet at 31 March 2025 | 260 aircraft | S05 |
 | Investment in the lounge product in the year (for scale) | AED 63 million | S05 |
+| Derived: AED 85 million (S06) ÷ group investment | About 0.61% (author's arithmetic) | S05, S06 |
 
 ### 1B. Emirates' biometric program at DXB (company figures)
 
@@ -99,7 +100,7 @@ The opening date varies with the speaker and the definition: 2032 for phase 1, 2
 |---|---|---|
 | Abu Dhabi Terminal A (Nov 2023): bag drop, immigration, boarding | 30 s, 10 s and 3 s (Abu Dhabi Airports' claim), versus about one minute for immigration at the old terminal | S33 |
 | Abu Dhabi enrolment model | Auto-enrolment from government data. "eliminating the need for prior registration for departing passengers" (Jul 2024) | S33, S34 |
-| Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (ICP director-general); a 72% reduction by the author's arithmetic | S34 |
+| Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (ICP director-general); 72% less (author's arithmetic) | S34 |
 | Qatar (Hamad International Airport) | 2016 biometric exit pilot with SITA; "Smart Airport" vision launched May 2016 | S35 |
 | Orlando International (US) full facial-recognition deployment | $4 million for 30 international departure gates | S15 |
 | Biometric users worldwide (SITA, cited by Khaleej Times) | 155 million today; projected 1.27 billion by 2029 | S36 |
@@ -222,6 +223,7 @@ David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36
 
 | Date | Event | Source |
 |---|---|---|
+| 1986 | Adel Al Redha joins Emirates in the engineering department | S04 |
 | 2010 | Al Maktoum International opens with one terminal | S16 |
 | May 2016 | Hamad International Airport (Qatar) launches its "Smart Airport" vision; biometric exit pilot with SITA during 2016 | S35 |
 | May 2017 | "Together" initiative launched by Emirates, GDRFA, Dubai Airports, Dubai Customs and Dubai Police | S21 |
@@ -287,7 +289,7 @@ Format: speaker or author, "title," publication, date, a brief description, then
 - **[S26]** Al Shouk, Ali. "10.7 million used smart gates in Dubai in 2018." *Gulf News*, 25 Dec 2018. GDRFA figures for all airlines. <https://gulfnews.com/uae/107-million-used-smart-gates-in-dubai-in-2018-1.61112974>
 - **[S27]** "2 seconds: That's all it takes with Emirates biometric boarding." *Gulf News*, 21 Sep 2019. ⚑ Covers the US CBP model. <https://gulfnews.com/uae/2-seconds-thats-all-it-takes-with-emirates-biometric-boarding-1.66573434>
 - **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy. <https://www.voanews.com/a/middle-east_dubai-airport-travelers-eyes-become-their-passports/6202997.html>
-- **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only published usage figures before the freeze date. The figure of 568,000 in the same article refers to self-service kiosks, not biometrics (see S38). <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
+- **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only usage figures this research found before the freeze date. The figure of 568,000 in the same article refers to self-service kiosks, not biometrics (see S38). <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
 - **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures. <https://simpleflying.com/emirates-triples-summer-passengers/>
 - **[S38]** Emirates. [Release on airport innovations; headline not confirmed]. Emirates media centre, Sep 2021. The original behind S30 and S31, read by the author in a browser and transcribed from a screenshot. <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
 - **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read. <https://gulfnews.com/business/aviation/at-dubai-airport-your-face-is-your-boarding-pass-when-flying-emirates-1.500331626>

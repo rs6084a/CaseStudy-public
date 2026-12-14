@@ -3,7 +3,7 @@
 **Main Case Narrative**
 Author: Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026
 Case date: 3 November 2025. Events after this date are not included.
-Status: DRAFT IN PROGRESS. Sections 1–7 revised after the author's review; sections 8–9 drafted and awaiting review.
+Status: DRAFT IN PROGRESS. All sections drafted and revised after the author's review.
 
 *Reading conventions: bracketed codes such as [S06] refer to the numbered sources in the Additional Sources document, and the factual statements in each paragraph come from the sources cited there. Interpretation and calculations are the case author's own and are worded as such (for example, *by this case's calculation* or *the remarks leave open*).*
 
@@ -29,7 +29,7 @@ He expected the transition to be quick: "It might require, I think, a day or two
 
 He also described how passengers might move through the new airport. "When you walk through the immigration, you might be walking through a ring," he said. "You will not need to present your passport and you will not even see an attendant. The ring will be part of the infrastructure and design." He added: "Whatever movement you are undergoing will be linked with your biometric identification" [S02].
 
-Read together, the remarks describe a new airport with biometrics built into its design. They do not settle the question that matters most for the November investment. Al Redha's statement does not explicitly establish whether the cameras, software or customer registrations now in use at DXB will transfer to DWC. The November release offers one relevant detail: customers register by giving consent "for Emirates to use details stored in the UAE General Directorate of Identity and Foreigners Affairs database," a record held by Dubai's immigration authority, the GDRFA, rather than by Terminal 3 hardware [S06]. No source before the case date says whether those registrations would carry over to DWC.
+The remarks leave open the question that matters most for the November investment. Al Redha's statement does not explicitly establish whether the cameras, software or customer registrations now in use at DXB will transfer to DWC. The November release offers one relevant detail: customers register by giving consent "for Emirates to use details stored in the UAE General Directorate of Identity and Foreigners Affairs database," a record held by Dubai's immigration authority, the GDRFA, rather than by Terminal 3 hardware [S06].
 
 ## The Executive Behind the Transformation
 
@@ -67,7 +67,7 @@ The government's preparations for DWC are moving on their own track. In December
 
 Officials have been open about the uncertainty. In May 2025, Khalifa Al Zaffin of Dubai Aviation City Corporation said: "We are looking forward to be a borderless airport where people can move through without customs and immigration." He added: "That is the plan. How much of it we do at the test stage and how much we do at the later stages remains to be seen" [S10].
 
-With the first phase of DWC due by 2032 [S10], Emirates has several more years at DXB while the government and its suppliers design the new airport's systems. In this case's reading, that creates two risks the airline cannot yet measure: equipment at DXB that may not fit those systems, and slower service at DXB if it waits.
+With the first phase of DWC due by 2032 [S10], Emirates has several more years at DXB while the government and its suppliers design the new airport's systems.
 
 ## Competitors and Industry Signals
 
@@ -87,20 +87,20 @@ The evidence reviewed contains no reported misuse of Emirates' biometric data.
 
 ## The Decision
 
-Each of these threads leads back to Al Redha and the AED 85 million. He has argued that limited airport space makes automation necessary [S01]. He has also said the system at DWC "will be completely independent of what we have here" [S02]. Registrations rest on a government record [S06], a neighbour reports large time savings [S34], and critics question how biometric data is used [S12, S29]. The evidence available on 3 November 2025 does not show what Emirates should spend next at DXB. The case author sees three broad paths; none is attributed to Al Redha or to Emirates.
+Emirates has already invested the AED 85 million. What it spends next at DXB is the open question, and it falls within the areas Al Redha oversees. He has argued that limited airport space makes automation necessary [S01], and he has said the system at DWC "will be completely independent of what we have here" [S02]. The evidence available on 3 November 2025 does not settle the choice. Three broad paths stand out; none has been proposed by Al Redha or Emirates.
 
-The first is to keep expanding biometrics at DXB, adding gates, transfer points and registrations. This would protect service before DWC opens and answer competitors reporting measurable gains. The cost is more spending on equipment whose future at DWC no source confirms, in a programme with no adoption figures published since 2021 in the evidence reviewed.
+The first is to keep expanding biometrics at DXB, adding gates, transfer points and registrations. This would bring faster processing to more customers in the years before DWC opens and keep pace with regional rivals. The risk is more spending on equipment whose future at DWC no source confirms, in a programme whose current adoption the evidence reviewed does not show.
 
-The second is to limit new investment until DWC's technology requirements become clearer. It would reduce the risk of building twice and let the government and its suppliers set standards first. The cost is slower progress at DXB for several years, while a neighbouring airport already reports faster processing.
+The second is to limit new investment until DWC's technology requirements are clearer. This would reduce the risk of paying twice and let the government and its suppliers settle standards first. If rivals keep improving while Emirates waits, however, the delay could become a competitive disadvantage at its home hub.
 
-The third is a phased approach: spend only where passenger benefits can be measured and where an investment is more likely to remain useful at DWC, while holding back on equipment fixed to Terminal 3. Its appeal is balance. Its difficulty is that no source establishes which elements, if any, would transfer, and Emirates would need to measure benefits that, in the evidence reviewed, it has not yet reported.
+The third is a phased approach: invest only where passenger benefits can be measured and where spending is more likely to remain useful at DWC, while holding back on equipment fixed to Terminal 3. This would tie spending to evidence and limit exposure. But no source establishes which elements, if any, would transfer, and Emirates would need to track benefits that, in the evidence reviewed, it has not yet reported.
 
-In this case's reading, each path also carries the ethical question: the more customers register, the more Emirates' service depends on their trust and on a government partner's handling of their data.
+Each path also carries an ethical cost. The more customers register, the more Emirates' service depends on their trust and on a government partner's handling of their data.
 
 ## Discussion Questions
 
-1. The AED 85 million equals about 0.61% of the Group's 2024-25 investment. Is that a useful way to judge it? What else, such as useful life, transferability and adoption, would show whether it pays back before the move to DWC?
-2. The latest Emirates usage figures this case found date from 2021, while Abu Dhabi reports a 72% time reduction. What evidence should Al Redha require before approving further spending, and from whom?
-3. Which of the three paths would you choose, and what new evidence would change your mind?
-4. Is Emirates' dependence on the GDRFA's records a strategic risk or an advantage at DWC, and how should Emirates manage it?
-5. Automatic enrolment or opt-in: which better balances speed, consent and trust, and how should critics' and passengers' concerns shape Emirates' choice?
+1. The AED 85 million equals about 0.61% of the Group's 2024-25 investment. Why might that comparison understate or overstate the decision's importance? Which assumptions about useful life, transferability and adoption would most change your view of its return?
+2. The latest Emirates usage figures found for this case date from 2021, while Abu Dhabi reports a 72% cut in processing time. What evidence should Al Redha require before approving further spending, from whom, and how much uncertainty is acceptable?
+3. Choose one of the three paths and defend it against its strongest objection. What evidence, emerging within a year, would make you switch?
+4. Does Emirates' dependence on GDRFA records, while the GDRFA chooses its own partners for DWC, weaken the airline's position or reduce its risk? How would you structure that relationship before the move?
+5. Compare automatic enrolment with Emirates' opt-in model. Where should the line fall between convenience and control over personal data, and how would a data breach change your answer?
