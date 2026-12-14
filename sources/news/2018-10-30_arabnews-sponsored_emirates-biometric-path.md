@@ -11,7 +11,8 @@
 | Type | Company press release republished as sponsored content |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
 | Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (selected paragraphs; omissions marked […]) |
-| Tier | **T2** — excerpt held in repo; full text not stored (author's decision: excerpts only, repository will be public) |
+| Tier | **T2** — excerpt held in repo; full text not stored (author decision: excerpts only, repository will be public) |
+| Coverage type | FLAGGED: REPRODUCES a company press release (labelled corporate and sponsored content) |
 | Independence | COMPANY — sponsored/corporate content supplied by the case subject |
 | Freeze date (2025-11-03) | Pre-freeze |
 

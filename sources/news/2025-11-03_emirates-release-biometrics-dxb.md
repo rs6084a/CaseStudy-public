@@ -12,7 +12,8 @@
 | Type | Company press release — the case freeze-date event |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
 | Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (selected paragraphs; omissions marked […]) |
-| Tier | **T2** — excerpt held in repo; full text not stored (author's decision: excerpts only, repository will be public) |
+| Tier | **T1** — full text held privately by the author (`sources/private/`, git-ignored) for verification; this public file holds excerpts only (option A, 2026-12-14) |
+| Coverage type | Company release |
 | Independence | COMPANY — issued by the case subject (includes a statement by GDRFA Dubai, the government partner) |
 | Freeze date (2025-11-03) | Freeze-date event (3 Nov 2025) |
 

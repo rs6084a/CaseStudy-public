@@ -11,9 +11,10 @@
 | Type | Trade news report of the 3 Nov 2025 announcement |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
 | Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (selected paragraphs; omissions marked […]) |
-| Tier | **T2** — excerpt held in repo; full text not stored (author's decision: excerpts only, repository will be public) |
+| Tier | **T2** — excerpt held in repo; full text not stored (author decision: excerpts only, repository will be public) |
+| Coverage type | Largely RESTATES the 3 Nov 2025 release |
 | Independence | INDEPENDENT — biometrics trade publication; carries industry advertising; no stake in Emirates identified |
-| Freeze date (2025-11-03) | Published one day AFTER the freeze date; reports only the freeze-date announcement plus earlier background. AUTHOR DECISION: usable? |
+| Freeze date (2025-11-03) | **EXCLUDED from the case narrative** — published 2025-11-04, after the freeze date (author decision, 2026-12-14). Kept for the record only. |
 
 ## Notes for use
 

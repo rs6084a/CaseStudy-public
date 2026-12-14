@@ -13,7 +13,8 @@ PDF for how it is graded).
   `QUICKSTART-CLAUDE-CODE.md`).
 - Times marked "~" are approximate. **Correction (22:09 UTC):** several rows were first
   logged with estimated times that ran ahead of the system clock (up to ~22:55). They
-  were re-estimated against the clock; the order of events is unchanged.
+  were re-estimated against the clock; the order of events is unchanged. The same
+  happened again in the 22:09–22:15 block and was corrected the same way.
 - Each session has an opening entry, running notes added as we work, and a closing summary.
 - "Corrected / verified" records changes that **the author** made or confirmed, kept
   apart from what the AI only reported.
@@ -57,6 +58,13 @@ the starter-kit template, and no case work has been done yet.
 | ~22:04 | `/add-sources` | — | Checked two more industry sources for pre-freeze versions. The IATA One ID fact sheet is a **December 2026 edition** (excluded). The SITA biometrics white paper dates from about **October 2025** (added as S14, vendor/INTERESTED). Wrote **15 excerpt files** in `sources/transcripts`, `financial`, `news` and `reports`. Each has a provenance header (publisher, author, date, URL, access date, retrieval method, processing status, tier, independence, freeze-date status, usage notes) and paragraphs **copied by script from the captured text**, not retyped. Registered them as S01–S15 in `sources/Source_Registry.md` and listed **9 post-freeze exclusions** (X01–X09) with reasons. | The independence labels and the S11 freeze-date call are proposals for the author to confirm. |
 | ~22:06 | Excerpt checks | — | The 3 SITA passages, re-joined by hand from a two-column PDF, were checked against a separate plain-text extraction: all 3 found verbatim. A cross-check confirmed every file named in the registry exists and every excerpt file is registered. | Self-check only. |
 | ~22:08 | `/assess-sources` | — | Wrote `assess-sources-2026-12-14.log`. Depth 3, Breadth 3, Reliability 3, Completeness 3, so overall **3.0 YELLOW**. independent_share **67%** (no cap); **33% (YELLOW cap)** if the UAE dailies are treated as UNKNOWN. **The kit's T1 minimums are NOT MET** because of the excerpts-only decision, which the kit treats as blocking. | **Pending author decisions:** the T1 route (full press releases, annual report PDF, or a documented waiver); UAE press classification; S11; X05 background facts. |
+| ~22:09 | **Author decisions 1–4** | "1. Choose option A. Retain the two official Emirates press releases in full for private verification… 2. Assess UAE newspapers individually… Include international independent reporting where available. 3. Exclude S11… 4. Find original IATA sources published between 2022 and November 3, 2025… Exclude unsupported dates." | — | **Author decided** all four items as quoted. |
+| ~22:10 | IATA verification (decision 4) | — | Searched for IATA's own pre-freeze documents and read two in full: the **6 Dec 2022** release (Digitalization of Admissibility) and the **30 Oct 2024** release (digital identity proof of concept). Neither states the RP 1701p "effective Sep 2022" or RP 1701o "effective Oct 2023 / published Jun 2024" dates, and no other pre-freeze IATA source was found, so **both dates are excluded**. A search summary also called the fact sheet a "June 2025" edition; the copy actually retrieved is dated December 2026, and no June 2025 copy could be retrieved. | Supports correction 3 below. |
+| ~22:11 | International coverage (decision 2) | — | Asked to add 4 news sites to the "CaseStudy research" environment (**author approved**). Read the AP report (via VOA), Al Jazeera and Skift, all from April 2024 on the DWC decision. CNBC refused access (HTTP 403). **No pre-freeze international coverage of Emirates' biometric programme itself was found** (searched for Reuters, Bloomberg, the FT, the BBC and CNN). | |
+| ~22:12 | Private full texts (decision 1) | — | Wrote the full texts of S05 and S06 to `sources/private/` and added that folder to `.gitignore`. Confirmed with `git check-ignore` that both files are ignored. They have never been committed. | **Caveat:** this cloud session's disk is temporary. The author should keep their own copy (files sent in chat). |
+| ~22:13 | Registry and excerpts updated | — | Regenerated the excerpt headers (tier, coverage type, freeze status) by script, and confirmed by checksum that all 15 existing excerpt bodies are unchanged. Added S16–S20. Renumbered S11 as X10 (excluded). Assessed each UAE news item individually: S01, S02, S08, S09 and S10 are ORIGINAL reporting; S07 (sponsored), S15, S17 and S18 are flagged as reproducing or restating releases or official statements. | Independence and coverage labels are AI proposals for the author to confirm. |
+| ~22:14 | Reassessment | — | Wrote `assess-sources-2026-12-14-r2.log`: Depth 3, Breadth 4, Reliability 3, Completeness 4, so **3.5 YELLOW**. Independent original coverage 9/19 = **47%** (no cap). T1 financial: **MET**. T1 protagonist voice: **still NOT MET**; suggested fix: private full texts of S01 and S02. | Self-assessment. |
+| ~22:15 | Lesson recorded | "Please add the suggested lesson about search summaries to lessons_learned.md." | Appended a section to `lessons_learned.md`: "Search summaries are not sources" (with the three incidents as evidence) and "Check the checker before believing its alarm". | Added at the author's request. |
 
 ### Where AI helped
 
@@ -95,6 +103,18 @@ the starter-kit template, and no case work has been done yet.
   - The framing ("investing in an airport you are leaving") is the AI's synthesis.
     Al Redha has not been found linking biometrics to the DWC move himself, so the
     author must decide whether that link is his dilemma or the student's analysis.
+- **Research corrections: original claim, correction and supporting source (Session 1)**
+
+  | # | Original claim (where it came from) | Corrected information | Supporting source |
+  |---|---|---|---|
+  | 1 | Al Redha said: "If governments exchange data, then international passengers can use their own biometrics to move from one country to another." (web-search summary during scouting) | The quotation is by **Maj. Gen. Obaid Muhair bin Suroor, Deputy Director General, GDRFA**. Al Redha's own data-sharing quotation in the same article begins "If countries share data rather than relying on passengers…" | Khaleej Times, Waheed Abbas, 2023-09-19 (S01: `sources/transcripts/2023-09-19_khaleejtimes_alredha-ports-conference.md`) |
+  | 2 | IATA considers systems needing location-specific enrolment "out of line" with One ID recommendations (search summary; repeated in `scouting-report-2026-12-14.md`) | The IATA One ID page contains no such wording. Its FAQ says: "Should airports pause biometric projects until standards are complete? No. Keep experimenting and implementing, while ensuring systems are adjustable to stay compatible with the One ID end-state." That page is undated and was later excluded (X04). The pre-freeze IATA position is supported instead by S19 (2022) and S20 (2024), which stress interoperability and keeping manual options. | IATA One ID page, accessed 2026-12-14 (X04); IATA releases 2022-12-06 (S19) and 2024-10-30 (S20) |
+  | 3 | IATA's RP 1701p was "effective September 2022" and RP 1701o "effective October 2023, published June 2024" (search summaries; IATA fact sheet) | The only document stating these dates is the **December 2026** fact sheet (X05), which post-dates the freeze date. IATA's own pre-freeze release of 6 Dec 2022 confirms that the Digitalization of Admissibility Recommended Practice was **released** (announced) then, but gives no effective date. **Both dates are excluded as unsupported.** | IATA press release 2022-12-06 (S19); IATA fact sheet, Dec 2026 edition (X05, excluded) |
+
+  Corrections 1 and 2 were caught **before any drafting**. Correction 3 was caught when
+  the author asked for pre-freeze IATA sources. All three came from treating a search-tool
+  summary as if it were a source (see `lessons_learned.md`).
+
 - **Corrections to the AI's own earlier output (Session 1):**
   1. **Misattributed quotation.** A search summary credited Al Redha with "If governments
      exchange data, then international passengers can use their own biometrics…". The
@@ -137,6 +157,16 @@ the starter-kit template, and no case work has been done yet.
     benchmark for industry context.
   - **Excerpts-only storage** makes every registered source T2 under the kit's
     definitions, so the T1 minimum-source checks fail on storage, not on evidence.
+- **Open evidence gaps for the author to investigate independently (Perplexity), as of the r2 assessment:**
+  1. Emirates enrolment, adoption or usage figures for biometrics at DXB before 3 Nov 2025.
+  2. Who supplied and integrated the 2025 cameras, and on what contract terms.
+  3. Any pre-freeze statement on whether DXB biometric equipment or enrolments will move to DWC.
+  4. Al Redha's own words (before the freeze date) linking DXB investment to the DWC move.
+  5. Independent coverage of the 3 Nov 2025 announcement that is more than a restatement.
+  6. The UAE legal basis for airline use of GDRFA biometric data (consent, retention, PDPL scope).
+  7. Passenger or staff perspectives before the freeze date.
+  8. Biometric programmes at competing Gulf carriers and hubs before the freeze date.
+  9. Independent corroboration of the "since 2017" partnership claim (S06, a company claim) and of the earlier launch dates (2018 trials, Oct 2020 reveal).
 - `README.md` calls `VERIFICATION_PLEDGE.md` a required deliverable and `READING_A_CASE.md`
   required reading before drafting. Both are still to do.
 

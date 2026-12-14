@@ -446,3 +446,29 @@ and hands over a pre-filled link — it never posts. That is partly consent and 
 adoption: a mechanism needing a CLI and an authenticated account would have excluded most
 of this kit's actual users, who are professors and students rather than developers. **The
 lowest-friction path that still requires a human decision is usually a link.**
+
+---
+
+## Case: Emirates DXB biometrics — 2026-12-14 (author: Rafah Shlla; Session 1)
+
+**1. Search summaries are not sources.** A web-search tool answers with a model-written
+summary of the pages it found. The summary reads like a finding, but it is a paraphrase
+of a paraphrase, and it can attribute, embellish or invent. In one session it produced
+three errors, all caught only by reading the full page:
+(a) it credited a quotation to the case protagonist that the article gives to a GDRFA
+official; (b) it reported that IATA treats location-specific biometric enrolment as "out
+of line" with One ID, wording that is not on the IATA page, which actually advises *not*
+pausing biometric projects; (c) it presented standards dates ("effective September 2022",
+"effective October 2023") whose only source turned out to be a December 2026 fact sheet,
+with no IATA document from before the freeze date to support them. Lesson: a search
+summary can tell you *where to look*; it can never be cited, quoted or used as a date.
+Every "fact" from a summary must be read in the full text, captured to a file in
+`sources/`, and cited from that file. This is the kit's chain-of-custody rule ("the raw
+capture is the source") seen from the search side.
+
+**2. Check the checker before believing its alarm.** The first quotation-tracing script
+written in this session reported 73 of 95 quotations "not found". The quotations were
+fine; the script was matching across separate quotations and keeping Markdown
+blockquote markers. The fix went into the script, not the document. Lesson: the
+kit's question ("if this check were broken, what would it print?") applies to false
+alarms too. A broken checker can fail loudly as easily as silently.

@@ -12,7 +12,8 @@
 | Type | Annual results release (summary of the 2024-25 Annual Report; the full Annual Report PDF was NOT read) |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
 | Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (selected paragraphs; omissions marked […]) |
-| Tier | **T2** — excerpt held in repo; full text not stored (author's decision: excerpts only, repository will be public) |
+| Tier | **T1** — full text held privately by the author (`sources/private/`, git-ignored) for verification; this public file holds excerpts only (option A, 2026-12-14) |
+| Coverage type | Company release |
 | Independence | COMPANY — issued by the case subject |
 | Freeze date (2025-11-03) | Pre-freeze (last full-year results before 3 Nov 2025) |
 

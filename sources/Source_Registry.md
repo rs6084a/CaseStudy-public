@@ -12,22 +12,24 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 15 | Partial text, search-derived, or paywalled |
+| T1 — Primary | 2 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S05, S06) |
+| T2 — Partial | 17 | Verbatim excerpts with full citations in the public repo |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **15** | |
-| *Excluded (after the freeze date)* | *9* | *Read during research; not usable in the case (see the end of this file)* |
+| **Total eligible** | **19** | |
+| *Excluded* | *10* | *X01–X10: after the freeze date, read during research (see the end of this file)* |
 
-> **Why every source is T2.** The author chose, on 2026-12-14, to store **excerpts with full
-> citations** rather than full texts, because the repository will be made public at
-> submission. Each file in `sources/` holds the relevant paragraphs copied verbatim from the
-> captured page text, with a provenance header. **Only text inside an excerpt file can be
-> quoted.** Anything else from the same article must be re-checked against the live URL
-> before use. The full texts were read in full on 2026-12-14 (see
-> `research-brief-2026-12-14.md`).
+> **Storage policy (author decisions, 2026-12-14).** Public repository: **verbatim excerpts,
+> citations, dates and URLs** only. The two official Emirates releases (S05, S06) are also
+> kept **in full in `sources/private/`**, which is git-ignored, for private verification
+> (option A). **Only text inside an excerpt file, or the private full texts, can be
+> quoted.**
 >
-> **Freeze date: 2025-11-03.** Sources published after that date are excluded from the
-> narrative to avoid hindsight bias.
+> **Freeze date: 2025-11-03.** Nothing published after that date enters the narrative.
+>
+> **Coverage type** (author decision 2): each news item is assessed individually.
+> **ORIGINAL** means the outlet reported, interviewed or added context itself.
+> **RESTATES/REPRODUCES** means it mainly repeats an official release or statement; these
+> are flagged and **not counted as independent coverage**.
 
 ### Tier Definitions
 
@@ -63,12 +65,12 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ## Primary Interviews & Transcripts
 
-| # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
-|---|--------|------|------|----------|--------------|------------|-------------|
-| S01 | Khaleej Times (Waheed Abbas): remarks at the Global Conference for Shaping Future Policies of Ports, Dubai | T2 | 2023-09-19 | Adel Al Redha; Maj. Gen. Obaid Muhair bin Suroor (GDRFA); Miguel Leitmann (Vision-Box) | INDEPENDENT of Emirates (UAE daily; no stake identified) | `transcripts/2023-09-19_khaleejtimes_alredha-ports-conference.md` | **Protagonist voice, on record:** data sharing between countries, "90 per cent automaton" (sic), limited check-in infrastructure. VERBATIM/EXTRACTED excerpt. ⚠ The "If governments exchange data…" quotation belongs to Maj. Gen. Obaid, not Al Redha. |
-| S02 | Khaleej Times (Waheed Abbas): ForsaTEK 2025 fireside chat | T2 | 2025-06-23 | Adel Al Redha | INDEPENDENT of Emirates (UAE daily); the venue was an Emirates Group event | `transcripts/2025-06-23_khaleejtimes_alredha-forsatek-dwc.md` | **Protagonist voice, on record:** move to DWC in "a day or two, maximum, three days"; "The system there will be completely independent of what we have here"; the biometric "ring" vision for DWC. VERBATIM/EXTRACTED excerpt. "(DXB)" and "(Al Maktoum)" appear inside the quotation marks as printed. |
-| S03 | Simple Flying (Sumit Singh): "Exclusive Interview: How Emirates Is Adapting With COVID-19" | T2 | 2020-11-06 | Adel Al Redha (interview) | INDEPENDENT (aviation news site) | `transcripts/2020-11-06_simpleflying_alredha-interview.md` | Biometric pathway revealed in Oct 2020 (facial plus iris), Vision-Box chosen after trials, staff on hand. **Mostly reporter paraphrase**; the only direct quotes are about mobile apps. No edit note found. |
-| S04 | The Fintech Times (Richie Santosdiaz): interview with Al Redha on legacy systems | T2 | 2024-10-17 | Adel Al Redha (interview) | INDEPENDENT (trade publication) | `transcripts/2024-10-17_fintechtimes_alredha-interview.md` | Remit now includes IT and technology (paraphrase); replacing legacy systems (one direct quote); bespoke over off-the-shelf systems. Mostly paraphrase. |
+| # | Source | Tier | Date | Speakers | Independence · Coverage | Local File | Key Content |
+|---|--------|------|------|----------|------------------------|------------|-------------|
+| S01 | Khaleej Times (Waheed Abbas): Global Conference for Shaping Future Policies of Ports, Dubai | T2 | 2023-09-19 | Adel Al Redha; Maj. Gen. Obaid Muhair bin Suroor (GDRFA); Miguel Leitmann (Vision-Box) | INDEPENDENT · **ORIGINAL** (reporter at a public conference, several speakers) | `transcripts/2023-09-19_khaleejtimes_alredha-ports-conference.md` | **Protagonist voice:** data sharing between countries; "90 per cent automaton" (sic); limited check-in infrastructure. ⚠ "If governments exchange data…" is Maj. Gen. Obaid's quotation, not Al Redha's. |
+| S02 | Khaleej Times (Waheed Abbas): ForsaTEK 2025 fireside chat | T2 | 2025-06-23 | Adel Al Redha | INDEPENDENT · **ORIGINAL** (live event; the venue was hosted by Emirates Group) | `transcripts/2025-06-23_khaleejtimes_alredha-forsatek-dwc.md` | **Protagonist voice:** DWC move in "a day or two, maximum, three days"; "The system there will be completely independent of what we have here"; the biometric "ring" vision. |
+| S03 | Simple Flying (Sumit Singh): "Exclusive Interview: How Emirates Is Adapting With COVID-19" | T2 | 2020-11-06 | Adel Al Redha | INDEPENDENT · **ORIGINAL** interview | `transcripts/2020-11-06_simpleflying_alredha-interview.md` | Biometric pathway revealed Oct 2020; Vision-Box; mostly paraphrase (direct quotes only about mobile apps). |
+| S04 | The Fintech Times (Richie Santosdiaz): legacy systems interview | T2 | 2024-10-17 | Adel Al Redha | INDEPENDENT · **ORIGINAL** interview | `transcripts/2024-10-17_fintechtimes_alredha-interview.md` | Remit includes IT and technology (paraphrase); replacing legacy systems (one direct quote). |
 
 ---
 
@@ -76,21 +78,23 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
-| S05 | Emirates Group 2024-25 results release (via Dubai Media Office) | T2 | 2025-05-08 | Annual results release (financial year ended 31 Mar 2025). **The full Annual Report PDF was not read.** | COMPANY | `financial/2025-05-08_emirates-group-results-2024-25.md` | Group: revenue AED 145.4bn; PBT AED 22.7bn; cash AED 53.4bn; investment AED 14.0bn. Airline: revenue AED 127.9bn; PBT AED 21.2bn; PAT AED 19.1bn; 53.7m passengers; seat factor 78.9%; 260 aircraft. First year of UAE corporate tax (9%). |
+| S05 | Emirates Group 2024-25 results release (via Dubai Media Office) | **T1 (private full text)** | 2025-05-08 | Results release; **the full Annual Report PDF was not read** | COMPANY | `financial/2025-05-08_emirates-group-results-2024-25.md` (+ private full text) | Group revenue AED 145.4bn; PBT AED 22.7bn; investment AED 14.0bn. Airline revenue AED 127.9bn; PBT AED 21.2bn; 53.7m passengers; 260 aircraft. First corporate-tax year (9%). |
 
 ---
 
 ## News Coverage
 
-| # | Source | Tier | Date | Publication | Author | Independence | Key Content |
-|---|--------|------|------|-------------|--------|--------------|-------------|
-| S06 | "Speedy, Seamless, Secure – Emirates invests in innovative facial recognition technology across Dubai International (DXB)" · `news/2025-11-03_emirates-release-biometrics-dxb.md` | T2 | 2025-11-03 | Emirates release, via Dubai Media Office | Emirates | COMPANY (includes a GDRFA statement) | **Freeze-date event.** AED 85m; 200+ cameras at T3; touchpoints; eligibility (18+, Skywards, consent); matching against the GDRFA database; Al Redha quotation ("Since 2017…"). No adoption data, no vendor, no mention of DWC. |
-| S07 | "Emirates unveils first integrated 'biometric path'" · `news/2018-10-30_arabnews-sponsored_emirates-biometric-path.md` | T2 | 2018-10-30 | Arab News (**corporate and sponsored content**) | Emirates | COMPANY (sponsored) | Biometric path trials; Smart Tunnel trials from 2018-10-10; Al Redha (as EVP & COO) quotation. |
-| S08 | ATM 2024: Emirates to move to DWC "in one go" · `news/2024-05-07_gulfnews_atm2024-in-one-go.md` | T2 | 2024-05-07 | Gulf News | not captured | INDEPENDENT of Emirates (UAE daily) | Sheikh Ahmed: "It will happen in one go…"; "8 to 10 years for construction". **"By 2034" is in the headline only.** |
-| S09 | DWC contracts awarded · `news/2025-04-29_gulfnews_atm2025-dwc-contracts.md` | T2 | 2025-04-29 | Gulf News | not captured | INDEPENDENT of Emirates (UAE daily) | Contracts awarded; operational readiness (ORAT) programme; 12 months of staff training; reporter: "current plan is to open the new terminal in 2033". |
-| S10 | DWC Phase 1 ready by 2032 · `news/2025-05-08_khaleejtimes_dwc-phase1-2032.md` | T2 | 2025-05-08 | Khaleej Times | not captured | INDEPENDENT of Emirates (UAE daily) | Phase 1 (150m capacity) by 2032 (DACC); Al Zaffin on a "borderless airport… remains to be seen". |
-| S11 | "Emirates unveils $23M facial recognition deployment…" · `news/2025-11-04_biometricupdate_emirates-23m-deployment.md` | T2 | 2025-11-04 | Biometric Update | not captured | INDEPENDENT (trade press) | **One day after the freeze date** (it reports the freeze-date event): author to decide whether to use it. Supplier not named; claims expansion to "the entire facility", which is not in S06. |
-| S15 | Orlando MCO biometric deployment cost $4m · `news/2019-03-12_biometricupdate_orlando-4m-deployment.md` | T2 | 2019-03-12 | Biometric Update | not captured | INDEPENDENT (figures from the airport operator) | Cost benchmark: US$4m for 30 gates plus federal inspection areas; "less than 2 seconds… 99 percent match rate" (operator's claim). |
+| # | Source | Tier | Date | Publication | Author | Independence · Coverage | Key Content |
+|---|--------|------|------|-------------|--------|------------------------|-------------|
+| S06 | "Speedy, Seamless, Secure…" · `news/2025-11-03_emirates-release-biometrics-dxb.md` (+ private full text) | **T1 (private full text)** | 2025-11-03 | Emirates release via Dubai Media Office | Emirates | COMPANY · company release | **Freeze-date event.** AED 85m; 200+ cameras; touchpoints; eligibility; GDRFA matching; Al Redha quotation. No adoption data, no vendor, no mention of DWC. |
+| S07 | "Emirates unveils first integrated 'biometric path'" · `news/2018-10-30_arabnews-sponsored_emirates-biometric-path.md` | T2 | 2018-10-30 | Arab News | Emirates | COMPANY · ⚑ **REPRODUCES a press release** (corporate and sponsored content) | Biometric path trials; Smart Tunnel trials from 2018-10-10; Al Redha (EVP & COO) quotation. |
+| S08 | ATM 2024: "in one go" · `news/2024-05-07_gulfnews_atm2024-in-one-go.md` | T2 | 2024-05-07 | Gulf News | not captured | INDEPENDENT · **ORIGINAL** (remarks to reporters) | Sheikh Ahmed: "It will happen in one go…"; "8 to 10 years for construction". "By 2034" is in the headline only. |
+| S09 | DWC contracts awarded · `news/2025-04-29_gulfnews_atm2025-dwc-contracts.md` | T2 | 2025-04-29 | Gulf News | not captured | INDEPENDENT · **ORIGINAL** ("confirmed to Gulf News") | Contracts awarded; ORAT programme; 12 months of staff training; reporter: terminal opening planned for 2033. |
+| S10 | DWC Phase 1 by 2032 · `news/2025-05-08_khaleejtimes_dwc-phase1-2032.md` | T2 | 2025-05-08 | Khaleej Times | not captured | INDEPENDENT · **ORIGINAL** (remarks at The Airport Show) | Phase 1 (150m capacity) by 2032 (DACC); "borderless airport… remains to be seen". |
+| S15 | Orlando MCO deployment cost $4m · `news/2019-03-12_biometricupdate_orlando-4m-deployment.md` | T2 | 2019-03-12 | Biometric Update | not captured | INDEPENDENT · ⚑ **RESTATES** an airport-operator article | Benchmark: US$4m for 30 gates plus federal inspection areas (operator's figures). |
+| S16 | AP: Dubai to move its airport to a $35B facility within 10 years · `news/2024-04-28_ap-voa_dubai-airport-move-35bn.md` | T2 | 2024-04-28 | Associated Press (via VOA) | AP | INDEPENDENT · **ORIGINAL** (international wire; adds context) | **International coverage** of the DWC decision: "within the next 10 years"; ~$35bn; DXB traffic history; capacity constraints; earlier moves halted by the 2009 crisis. |
+| S17 | Al Jazeera: $35bn terminal · `news/2024-04-29_aljazeera_dubai-35bn-terminal.md` | T2 | 2024-04-29 | Al Jazeera | staff | INDEPENDENT · ⚑ **largely RESTATES** official statements | Official announcement wording; Dubai Airports statement. |
+| S18 | Skift: Dubai begins work on the world's largest airport · `news/2024-04-28_skift_dubai-worlds-largest-airport.md` | T2 | 2024-04-28 | Skift | Peden Doma Bhutia | INDEPENDENT · ⚑ **RESTATES** the government announcement | "Within the next 10 years"; AED 128bn ($35bn); 260m capacity. |
 
 ---
 
@@ -98,9 +102,16 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publisher | Independence | Local File | Key Data |
 |---|--------|------|------|-----------|--------------|------------|----------|
-| S12 | "UAE: Mass Surveillance Threatens Rights, COP28 Outcome" | T2 | 2023-11-30 | Human Rights Watch | INDEPENDENT of Emirates; ADVOCACY position | `reports/2023-11-30_hrw_uae-mass-surveillance-cop28.md` | Critical perspective: face and iris capture at DXB smart gates (GDRFA); Oyoon camera network. **Not about Emirates' own system.** |
-| S13 | IDEMIA Public Security and GDRFA DWC MoU | T2 | 2024-12-11 | IDEMIA (vendor release) | INTERESTED (vendor announcing its own deal) | `reports/2024-12-11_idemia_gdrfa-dwc-mou.md` | GDRFA, not Emirates, partners on DWC biometrics; scope from check-in to boarding and border; airport "in five to seven years". |
-| S14 | "Face the Future": SITA biometrics white paper | T2 | c. 2025-10 (PDF created 2025-10-15) | SITA (vendor) | INTERESTED (sells airport biometrics) | `reports/2025-10_sita-biometrics-white-paper.md` | Industry framing: by 2026, >50% of airports plan biometrics and 70% of airlines expect biometric ID; One ID and ICAO DTC; IATA 2023 survey: 75% prefer biometrics. |
+| S12 | "UAE: Mass Surveillance Threatens Rights, COP28 Outcome" | T2 | 2023-11-30 | Human Rights Watch | INDEPENDENT (advocacy position) · **ORIGINAL** | `reports/2023-11-30_hrw_uae-mass-surveillance-cop28.md` | Critical view: face and iris capture at DXB smart gates (GDRFA); Oyoon camera network. Not about Emirates' own system. |
+| S13 | IDEMIA Public Security and GDRFA DWC MoU | T2 | 2024-12-11 | IDEMIA | INTERESTED (vendor's own deal) | `reports/2024-12-11_idemia_gdrfa-dwc-mou.md` | GDRFA, not Emirates, partners on DWC biometrics; "five to seven years". |
+| S14 | SITA biometrics white paper | T2 | c. 2025-10 | SITA | INTERESTED (sells airport biometrics) | `reports/2025-10_sita-biometrics-white-paper.md` | By 2026, >50% of airports and 70% of airlines plan biometrics (SITA); One ID and ICAO DTC; IATA 2023 survey 75%. |
+| S19 | IATA press release: Recommended Practice on Digitalization of Admissibility | T2 | 2022-12-06 | IATA | INTERESTED (trade association promoting its standard; Emirates is a member) | `reports/2022-12-06_iata_digitalization-of-admissibility.md` | **Verified historical standard:** RP on Digitalization of Admissibility *released* Dec 2022 under One ID; passenger data control; interoperable with ICAO DTC; manual opt-out kept. |
+| S20 | IATA press release: Hong Kong–Tokyo fully digital travel proof of concept | T2 | 2024-10-30 | IATA | INTERESTED (as S19) | `reports/2024-10-30_iata_digital-identity-poc.md` | "One ID standards already in place" (Oct 2024); interoperability across wallets and issuers; manual processing retained. |
+
+**IATA dates excluded as unsupported (author decision 4):** "RP 1701p effective September
+2022" and "RP 1701o Contactless Travel effective October 2023, published June 2024". Both
+appear only in the December 2026 fact sheet (X05). No IATA source published between 2022
+and 3 Nov 2025 that states them was found, so neither may be used.
 
 ---
 
@@ -131,36 +142,29 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ---
 
-## Excluded: published after the freeze date (2025-11-03)
-
-These sources were read in full during research on 2026-12-14. They are **not to be used in
-the case narrative**, because they post-date the freeze date. They are listed so the
-exclusion is visible and reversible.
+## Excluded (not for the case narrative)
 
 | # | Source | Date | URL | Why excluded |
 |---|--------|------|-----|--------------|
-| X01 | Airways: "COO Interview: Emirates' Al Redha on DAS2025 Orders" | 2025-11-23 | https://www.airwaysmag.com/new-post/coo-interview-adel-al-redha-emirates | Published 20 days after the freeze date (it describes his remit; S04 covers the IT part of it before the freeze date) |
+| X01 | Airways: "COO Interview: Emirates' Al Redha on DAS2025 Orders" | 2025-11-23 | https://www.airwaysmag.com/new-post/coo-interview-adel-al-redha-emirates | After the freeze date |
 | X02 | IATA opinion: "What's Holding Back Digital Travel?" (Louise Cairney) | 2025-11-17 | https://www.iata.org/en/pressroom/opinions/whats-holding-back-digital-travel/ | After the freeze date |
-| X03 | Biometric Update: IATA DIPIP study (with AtkinsRéalis) | 2025-11-18 | https://www.biometricupdate.com/202511/iata-replace-physical-airport-barriers-with-biometric-digital-id-to-save-costs | A study published after the freeze date |
-| X04 | IATA One ID programme page | accessed 2026-12-14; undated | https://www.iata.org/en/programs/passenger/one-id/ | The live page cannot be dated to before the freeze date |
-| X05 | IATA One ID fact sheet (December 2026 edition) | 2026-12 | https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet-one-id | December 2026 edition. Its *historical* facts (RP1701p effective Sep 2022; RP1701o effective Oct 2023, published Jun 2024) predate the freeze date; the author decides whether they may be used as background |
-| X06 | Gulf News: GDRFA Smart Gates H1 2026 statistics | 2026-07-06 | https://gulfnews.com/business/aviation/dubai-smart-gates-process-94-million-travellers-in-6-months-1.500598379 | Data from after the freeze date |
-| X07 | Emirates Group 2025-26 results release | 2026-05-07 | https://mediaoffice.ae/en/news/2026/may/07-05/emirates-group-achieves-record-profit-in-2025-26 | Results after the freeze date (including the February 2026 disruption) |
-| X08 | Khaleej Times: "Flydubai to lead move from DXB to DWC from early 2027" | 2026-09-10 | https://www.khaleejtimes.com/business/flydubai-to-lead-move-from-dxb-to-dwc-from-early-2027-says-dubai-airports-ceo | After the freeze date (the "staged transition" statement) |
-| X09 | The National: "Al Maktoum Airport to undergo year of tests…" | 2026-11-17 | https://www.thenationalnews.com/business/aviation/2026/11/17/al-maktoum-airport-to-undergo-a-year-of-testing-before-first-passengers-arrive/ | After the freeze date (DXB as a "test" platform; parallel operation) |
-
-**Consequence of the exclusions:** the "in one go" versus "staged" timeline conflict and the
-"DXB as test bed" argument (both from 2026) are out of the case. Before the freeze date,
-the only timeline tension is 2032 (Phase 1 completion) versus 2033 (a reporter's opening
-estimate) versus a headline "2034", alongside Emirates' own "in one go" (2024) and
-"1–3 days" (2025).
+| X03 | Biometric Update: IATA DIPIP study (with AtkinsRéalis) | 2025-11-18 | https://www.biometricupdate.com/202511/iata-replace-physical-airport-barriers-with-biometric-digital-id-to-save-costs | After the freeze date |
+| X04 | IATA One ID programme page | accessed 2026-12-14; undated | https://www.iata.org/en/programs/passenger/one-id/ | Cannot be dated to before the freeze date |
+| X05 | IATA One ID fact sheet (December 2026 edition) | 2026-12 | https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet-one-id | After the freeze date. Its RP effective dates are unsupported by any pre-freeze source and are **excluded** (author decision 4) |
+| X06 | Gulf News: GDRFA Smart Gates H1 2026 statistics | 2026-07-06 | https://gulfnews.com/business/aviation/dubai-smart-gates-process-94-million-travellers-in-6-months-1.500598379 | After the freeze date |
+| X07 | Emirates Group 2025-26 results release | 2026-05-07 | https://mediaoffice.ae/en/news/2026/may/07-05/emirates-group-achieves-record-profit-in-2025-26 | After the freeze date |
+| X08 | Khaleej Times: "Flydubai to lead move from DXB to DWC from early 2027" | 2026-09-10 | https://www.khaleejtimes.com/business/flydubai-to-lead-move-from-dxb-to-dwc-from-early-2027-says-dubai-airports-ceo | After the freeze date |
+| X09 | The National: "Al Maktoum Airport to undergo year of tests…" | 2026-11-17 | https://www.thenationalnews.com/business/aviation/2026/11/17/al-maktoum-airport-to-undergo-a-year-of-testing-before-first-passengers-arrive/ | After the freeze date |
+| X10 | Biometric Update: "Emirates unveils $23M facial recognition deployment…" (formerly S11) · `news/2025-11-04_biometricupdate_emirates-23m-deployment.md` | 2025-11-04 | https://www.biometricupdate.com/202511/emirates-unveils-23m-facial-recognition-deployment-with-200-cameras-at-dubai-intl | **After the freeze date (author decision 3).** It also largely restates S06 and adds an unsupported "entire facility" claim. The file is kept for the record only. |
 
 **Could not be read (not registered):** Aviation Week (login required); Aviation Business
-Middle East (HTTP 403); emirates.com originals (refused automated access; the Dubai Media
-Office copies were used for S05 and S06).
+Middle East (HTTP 403); CNBC (HTTP 403); emirates.com originals (refused automated access).
+**International coverage searched for but not found before the freeze date:** Reuters,
+Bloomberg, the FT, the BBC or CNN reporting specifically on **Emirates' biometric
+programme**. The international items found (S16–S18) cover the DWC decision, not biometrics.
 
 ---
 
-*Updated by `/add-sources`. Last updated: 2026-12-14 (Session 1). Registered by an AI
-session (Claude Code) from captures it made itself. Independence and freeze-date calls are
-proposals for the author to confirm.*
+*Updated by `/add-sources`. Last updated: 2026-12-14 (Session 1, second pass). Registered by
+an AI session (Claude Code) from captures it made itself. S11 was renumbered X10; IDs S12–S20
+are unchanged.*

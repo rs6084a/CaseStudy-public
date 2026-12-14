@@ -26,10 +26,10 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Source Quality
 
-**Source Registry**: 15 registered (T1: 0 | T2: 15 | T3: 0); 9 excluded as post-freeze (X01–X09)
-**Storage**: verbatim excerpts with full citations (author's decision; the repository will be public)
-**Last Assessment**: 2026-12-14 (`assess-sources-2026-12-14.log`)
-**Assessment Result**: YELLOW on the evidence (3.0/5; independent_share 67%, no cap). The kit's T1 minimums are NOT MET because of excerpt-only storage. This is blocking until the author chooses: store full press releases, add the annual report PDF, or waive.
+**Source Registry**: 19 eligible (T1: 2 held privately | T2: 17 | T3: 0); 10 excluded (X01–X10)
+**Storage**: public repo holds verbatim excerpts and citations; S05 and S06 full texts are in `sources/private/` (git-ignored)
+**Last Assessment**: 2026-12-14 r2 (`assess-sources-2026-12-14-r2.log`)
+**Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 47%, no cap. T1 financial MET; **T1 protagonist voice NOT MET**. Proposed fix: private full texts of S01 and S02, or a waiver.
 
 ## Verification Debt
 
@@ -45,10 +45,9 @@ See `verification-debt.yaml` for details.
 
 ## Open Questions
 
-- T1 resolution (assessment item 1: a, b or c)
-- Whether to treat UAE dailies as INDEPENDENT or UNKNOWN (moves the independence cap to YELLOW)
-- Whether S11 (published 2025-11-04, one day after the freeze date) is usable
-- Whether the historical One ID facts in X05 may be used as background in the Supplement
+- T1 protagonist voice: private full texts of S01 and S02, or a waiver
+- Evidence gaps for the author's own research (listed in `ai-usage-log.md`)
+- Resolved 2026-12-14: option A; UAE press assessed per article; S11 excluded (now X10); unsupported IATA dates excluded
 
 ## Next Steps
 

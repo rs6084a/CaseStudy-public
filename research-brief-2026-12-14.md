@@ -19,6 +19,9 @@ Maktoum International Airport (DWC)?
 > #18 and #20. The findings that depend on them (Dubai Airports' "staged transition", "DXB as
 > test bed", the H1 2026 Smart Gate figures and the IATA FAQ) are therefore **out of the
 > case**. This brief stays as a research record; it is not a citable source.
+> **Second update:** S11 (#19) was also excluded (now X10). S16–S20 (AP, Al Jazeera, Skift,
+> IATA 2022 and IATA 2024) were added. The IATA FAQ quoted in section 2.5 is undated and is
+> **not** usable in the case (X04).
 
 ---
 

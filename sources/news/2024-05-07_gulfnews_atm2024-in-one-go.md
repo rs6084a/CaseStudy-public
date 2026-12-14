@@ -11,8 +11,9 @@
 | Type | News report of media remarks at Arabian Travel Market 2024 |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
 | Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (selected paragraphs; omissions marked […]) |
-| Tier | **T2** — excerpt held in repo; full text not stored (author's decision: excerpts only, repository will be public) |
-| Independence | INDEPENDENT of Emirates — UAE daily; no commercial stake identified (UAE domestic press environment) |
+| Tier | **T2** — excerpt held in repo; full text not stored (author decision: excerpts only, repository will be public) |
+| Coverage type | ORIGINAL reporting — remarks made to reporters at Arabian Travel Market 2024 |
+| Independence | INDEPENDENT of Emirates — UAE daily; no commercial stake identified |
 | Freeze date (2025-11-03) | Pre-freeze |
 
 ## Notes for use
