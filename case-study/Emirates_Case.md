@@ -3,7 +3,7 @@
 **Main Case Narrative**
 Author: Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026
 Case date: 3 November 2025. Events after this date are not included.
-Status: DRAFT IN PROGRESS. Sections 1–5 reviewed by the author; section 6 drafted and awaiting review.
+Status: DRAFT IN PROGRESS. Sections 1–6 revised after the author's review; section 7 drafted and awaiting review.
 
 *Reading conventions: bracketed codes such as [S06] refer to the numbered sources in the Additional Sources document, and the factual statements in each paragraph come from the sources cited there. Interpretation and calculations are the case author's own and are worded as such (for example, *by this case's calculation* or *the remarks leave open*).*
 
@@ -71,8 +71,16 @@ With the first phase of DWC due by 2032 [S10], Emirates has several more years a
 
 ## Competitors and Industry Signals
 
-The clearest comparison is in Abu Dhabi, where Abu Dhabi Airports and Etihad Airways installed biometric systems when the new terminal at Zayed International opened in November 2023 [S34]. There, enrolment is automatic for UAE nationals and residents and for any traveller who had passed through a UAE airport in the previous seven years [S33]. From July 2024, departing passengers needed no prior registration, and the airport's chief information officer, Andrew Murphy, said: "By 2025, we aim to expand these systems across all security and operations touchpoints and other airlines" [S34]. Qatar's Hamad International Airport piloted biometric exit checks in 2016 [S35]; this case found no pre-freeze source on Qatar Airways' own plans.
+The clearest comparison is in Abu Dhabi, where Abu Dhabi Airports and Etihad Airways installed biometric systems when the new terminal at Zayed International opened in November 2023 [S34]. There, enrolment is automatic for UAE nationals and residents and for any traveller who had passed through a UAE airport in the previous seven years [S33]. A July 2024 project removed the need for prior registration for departing passengers. Saeed Al Khaili, director general at the ICP, whose data the system uses, said it "reduces the time to serve travellers from 25 seconds to just seven seconds" [S34]. By this case's calculation, that is a 72% reduction, as reported by a government official rather than measured independently. This case found no comparable figure from Emirates; its November 2025 release said only that the system "reduces processing time significantly" [S06].
 
 A 2025 paper by SITA, which sells this technology, said "70% of airlines expect to have biometric ID management in place" by 2026, and that the industry is aware "of the long-term costs of not doing so" [S14].
 
-In this case's reading, the models trade off differently. Automatic enrolment removes the sign-up step that limits an opt-in service, but it relies on government records, and the sources do not say how consent works there. Emirates' opt-in model makes consent explicit but leaves use dependent on sign-ups. For the DXB decision, rivals raise the cost of standing still, yet Abu Dhabi also shows a terminal designed around biometrics from the start, which is what Al Redha described for DWC [S02].
+In this case's reading, the models trade off differently. Automatic enrolment removes the sign-up step but relies on government records, and the sources do not say how consent works there. Emirates' opt-in model makes consent explicit but leaves use dependent on sign-ups. For the DXB decision, a neighbour reporting measurable gains raises the cost of standing still.
+
+## The Privacy Question
+
+An opt-in service depends on customers choosing to sign up. Emirates customers register individually and consent to the airline's use of details held in the GDRFA database [S06]. In 2021, AP reported that Emirates' biometric privacy statement said other personal data "can be processed in other Emirates' systems" [S29].
+
+A senior GDRFA official told AP the immigration office "completely protects" passengers' personal data so that "no third party can see it" [S29]. Critics see wider risk. In 2023, Human Rights Watch said participants arriving for the COP28 climate conference in Dubai would face "intrusive government surveillance," citing face and iris scans from the airport's smart gates; its criticism concerned the government's gates, not Emirates' own system [S12]. AP reported experts' warning that, without more information on data use and storage, the technology raises the possibility of misuse. Jonathan Frankle of MIT said: "Any kind of surveillance technology raises red flags, regardless of what kind of country it's in" [S29]. By contrast, IATA's 2024 survey found 86% willing to share personal information in advance to speed up immigration [S36].
+
+The evidence reviewed contains no reported misuse of Emirates' biometric data. In this case's reading, the risk is still commercial as well as ethical: Emirates asks customers to trust a system whose records sit with a government partner it does not control.
