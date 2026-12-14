@@ -1,0 +1,61 @@
+# AI Usage Log
+
+A running record of how AI tools were used to build this case study: the prompts used,
+what the AI did, where it helped, and where its output was corrected or verified.
+This log is a required deliverable (see `README.md`, and see the Assignment Instructions
+PDF for how it is graded).
+
+**Conventions**
+
+- Times are recorded in **UTC**, taken from the session's system clock. The cloud
+  session's clock has no local time zone, so convert to your own time zone if needed.
+- **Tool:** Claude Code, running as a remote cloud session (the Claude Code path,
+  `QUICKSTART-CLAUDE-CODE.md`).
+- Each session has an opening entry, running notes added as we work, and a closing summary.
+- "Corrected / verified" records changes that **the author** made or confirmed, kept
+  apart from what the AI only reported.
+
+---
+
+## Session 1: 2026-12-14
+
+**Started:** 2026-12-14, 21:10 UTC
+**Where we left off:** This is the first session. The repository was just created from
+the starter-kit template, and no case work has been done yet.
+
+### Plan for today
+
+1. Get the repository into this working session and confirm it contains the starter kit.
+2. Have the AI read `README.md` and `CLAUDE.md` / `AGENTS.md` so it understands the project
+   structure and its role.
+3. Start this AI usage log.
+4. *To confirm with the author:* choose the next workflow step. Following `README.md` and
+   `WORKFLOW.md`, that is: read `READING_A_CASE.md` (required before drafting), then
+   either scout candidate topics (`/scout-case`) or, if the topic is already chosen,
+   configure the case (`/setup-case`).
+
+### Running log
+
+| Time (UTC) | Action | Key prompt (paraphrased unless quoted) | AI contribution | Author correction / verification |
+|---|---|---|---|---|
+| ~21:00 | Repository setup | "Clone the repository rs6084a/CaseStudy into this session." | Attached the GitHub repo to the cloud session and made a shallow clone to `/home/user/casestudy` at commit `95e9d57` ("Initial commit"). Registered the repo so its `CLAUDE.md` instructions load automatically. | None needed. The clone worked on the first try. |
+| ~21:05 | Repository inventory | "List all the files and folders in my CaseStudy repository and confirm whether it contains Professor Silverman's Agentic AI Case Study Starter Kit." | Listed every file and folder. Confirmed the repo is the **Agentic AI Case Study Development Starter Kit v4.5.0**, a fresh copy: `case-study/` and the `sources/` subfolders are empty, and `case-config.yaml` is not filled in yet. | **Open item (attribution).** `CITATION.cff` and `LICENSE` credit the kit to **Leif Ulstrup**, developed for ITEC-617 at American University's Kogod School of Business. "Rob Silverman" appears only as a beginner tester of v3.0.0. So the AI could **not** confirm the description "Professor Silverman's kit" from the files. Author to confirm against the course materials (Canvas / Assignment PDF). |
+| ~21:10 | Orientation | "Please read README.md and CLAUDE.md so you understand the project structure and your role." | Read `README.md`, `CLAUDE.md` and `AGENTS.md`. Main points: the AI acts as an assistant and the author stays accountable; the AI hands judgment calls back to the author; it logs unsourced claims in `verification-debt.yaml`; it follows the strict quotation rules; documents are written in the order set by `documents.required` in `case-config.yaml`; and a self-review is disclosed as such. | None yet. |
+| ~21:10 | Created this log | Asked the AI to create `ai-usage-log.md`, add today's entry, keep it updated through the session, and summarize at the end. | Created this file, using the structure suggested in the quickstart's "running log" prompt. | Author to review the format and say if the course expects a different one. |
+
+### Where AI helped
+
+- It found the kit's real authorship and version quickly from metadata files
+  (`CITATION.cff`, `LICENSE`, `TEMPLATE_VERSION`), which a skim of the README would miss.
+- It confirmed the project state (an unstarted template) so we know where the workflow begins.
+
+### Issues flagged by the AI (for the author's judgment)
+
+- The kit's credited author (Leif Ulstrup) does not match the description in the request
+  ("Professor Silverman's kit"). Not yet resolved.
+- `README.md` calls `VERIFICATION_PLEDGE.md` a required deliverable and `READING_A_CASE.md`
+  required reading before drafting. Both are still to do.
+
+### Closing summary
+
+*To be completed at the end of the session.*
