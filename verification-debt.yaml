@@ -13,5 +13,7 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-02-23"
+last_updated: "2026-12-14"
+# Session 1: no documents drafted yet, so no open items. Research-stage corrections are
+# recorded in ai-usage-log.md and research-brief-2026-12-14.md, section 4.
 items: []

@@ -1,0 +1,159 @@
+# Source Assessment Report
+
+Generated: 2026-12-14 (Session 1)
+Case: Emirates: biometric passenger processing at DXB ahead of the planned move to DWC
+Freeze date: 2025-11-03 · Framing B · Author: Rafah Shlla
+Assessed by: the same AI session (Claude Code) that found, captured and registered every
+source. **Author and assessor were the same session; findings should be treated
+accordingly.**
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 0 | none (the author chose to store excerpts only) |
+| T2 — Partial | 15 | S01–S15 (verbatim excerpts with full citations) |
+| T3 — Referenced only | 0 | none |
+| **Total** | **15** | 9 more read but excluded as post-freeze (X01–X09) |
+
+## Source Type Distribution
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary interviews and appearances (protagonist) | 4 (S01–S04) | 0 | 4 | 0 |
+| Financial documents | 1 (S05) | 0 | 1 | 0 |
+| News coverage (incl. 2 company releases) | 8 (S06–S11, S15) | 0 | 8 | 0 |
+| Industry, vendor and advocacy reports | 3 (S12–S14) | 0 | 3 | 0 |
+| Other | 0 | | | |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 3/5 | YELLOW | Two dated, on-record appearances with direct quotations on biometrics and the DWC move (S01, S02), plus company statements (S06, S07). **No first-person account of weighing DXB spending against DWC.** S03 and S04 are mostly paraphrase. |
+| Breadth | 3/5 | YELLOW | Executive, company, government (GDRFA, DACC), vendors (IDEMIA, SITA) and a critic (HRW) are present. Passengers, staff, competitors and privacy regulators are missing. The industry-standards voice (IATA) is lost to the freeze date apart from SITA's citations of it. |
+| Reliability | 3/5 | YELLOW | Every source is dated and attributable, and none is EDITED or ASR. Key facts are cross-checked: AED 85m (S06, S11) and the timeline (S08–S10). But **T1 = 0**, the project facts rest on one company release (S06), and the UAE dailies report mainly official statements. |
+| Completeness | 3/5 | YELLOW | **Additional Sources:** sufficient (quotations, figures, timeline, bibliography). **Main Case:** protagonist, freeze-date event and tension present; no outcome data (expected at a freeze date). **Supplement:** industry context thin before the freeze (SITA, IDEMIA, Orlando benchmark). |
+| **Overall** | **3.0/5** | **YELLOW** | Before the minimum-viable gate and the independence cap. See below. |
+
+## Source Integrity
+
+| Source | Tier | Independence | Specific interest | Processing |
+|--------|------|--------------|-------------------|------------|
+| S01 Khaleej Times 2023-09-19 | T2 | INDEPENDENT* | UAE daily; none identified | VERBATIM text, EXTRACTED excerpt |
+| S02 Khaleej Times 2025-06-23 | T2 | INDEPENDENT* | UAE daily; the event was hosted by Emirates | VERBATIM, EXTRACTED excerpt |
+| S03 Simple Flying 2020-11-06 | T2 | INDEPENDENT | none identified | VERBATIM, EXTRACTED excerpt (mostly paraphrase) |
+| S04 The Fintech Times 2024-10-17 | T2 | INDEPENDENT | none identified | VERBATIM, EXTRACTED excerpt (mostly paraphrase) |
+| S05 Emirates Group results 2024-25 | T2 | COMPANY | case subject | VERBATIM, EXTRACTED excerpt |
+| S06 Emirates biometrics release 2025-11-03 | T2 | COMPANY | case subject (with GDRFA) | VERBATIM, EXTRACTED excerpt |
+| S07 Arab News 2018-10-30 | T2 | COMPANY | sponsored content | VERBATIM, EXTRACTED excerpt |
+| S08 Gulf News 2024-05-07 | T2 | INDEPENDENT* | UAE daily | VERBATIM, EXTRACTED excerpt |
+| S09 Gulf News 2025-04-29 | T2 | INDEPENDENT* | UAE daily | VERBATIM, EXTRACTED excerpt |
+| S10 Khaleej Times 2025-05-08 | T2 | INDEPENDENT* | UAE daily | VERBATIM, EXTRACTED excerpt |
+| S11 Biometric Update 2025-11-04 | T2 | INDEPENDENT | trade press with industry advertising | VERBATIM, EXTRACTED excerpt |
+| S12 Human Rights Watch 2023-11-30 | T2 | INDEPENDENT | advocacy position, no commercial stake | VERBATIM, EXTRACTED excerpt |
+| S13 IDEMIA 2024-12-11 | T2 | INTERESTED | vendor announcing its own deal | VERBATIM, EXTRACTED excerpt |
+| S14 SITA white paper c. 2025-10 | T2 | INTERESTED | sells airport biometrics | EXTRACTED (PDF) excerpt |
+| S15 Biometric Update 2019-03-12 | T2 | INDEPENDENT | figures supplied by the airport operator | VERBATIM, EXTRACTED excerpt |
+
+\* "INDEPENDENT" means no stake in Emirates was identified. Emirates is owned by the Dubai
+government's Investment Corporation of Dubai, and these are UAE outlets reporting largely
+official statements. **The author should decide whether to treat them as UNKNOWN**
+(sensitivity test below).
+
+- **Independent sources: 10 of 15, so independent_share = 67%. Cap: none.**
+- **Sensitivity:** if the five UAE-daily items (S01, S02, S08, S09, S10) are reclassified
+  as UNKNOWN, independent_share = 5/15 = 33.3%. That is not *above* one third, so the
+  **cap becomes YELLOW**, and the outcome and impact layer stays blocked. Excluding S11
+  as well gives 4/14 = 29% (YELLOW).
+- **Sources that cannot support verbatim quotation (EDITED or ASR):** 0. But S03 and S04
+  are mostly paraphrase; only their few marked direct quotations are quotable.
+- **Integrity flags:** (1) In S01, one quotation is easily misattributed (Maj. Gen.
+  Obaid's, not Al Redha's); a search summary already made this mistake once. (2) S11
+  asserts an expansion "to the entire facility" that its source (S06) does not contain.
+  (3) S06 and S05 were read via the Dubai Media Office, not emirates.com; the original
+  wording has not been compared.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | **NOT MET (strict)** | S01 and S02 carry his on-record words, but as T2 excerpts. Every span intended for quotation is held verbatim in the excerpt files. |
+| T1 financial source | **NOT MET** | S05 is a T2 excerpt of a results *release*. The full 2024-25 Annual Report has not been read. |
+| 2+ news/industry from different publications | MET | Gulf News, Khaleej Times, Biometric Update, Simple Flying, The Fintech Times, plus HRW, SITA and IDEMIA. |
+
+**Both NOT MET items follow from the excerpts-only storage decision, not from missing
+evidence.** The kit treats them as blocking. See the recommendation.
+
+## Bias Check
+
+- Company-generated sources: 3 of 15 (20%). Vendor sources: 2 of 15 (13%).
+- Independent sources: 10 of 15 (67%), or 33% under the sensitivity test.
+- **Bias risk: MEDIUM.** The source mix is balanced, but **every fact about the project
+  itself** (cost, cameras, touchpoints, eligibility) comes from one company release (S06).
+  S11 only restates it.
+- **Missing perspectives:** passengers or customers; front-line staff; competitors (other
+  Gulf carriers); a privacy regulator or independent privacy analysis specific to Emirates'
+  system; the 2025 camera vendor; Dubai Airports (operator) before the freeze date.
+
+## Strengths
+
+- Two dated, on-record protagonist statements that speak directly to the case question
+  (S02: DWC "system there will be completely independent"; S01: "Technology is available
+  but we are not collaborating").
+- A clean freeze-date event (S06) with a precise investment figure and a full description
+  of how the process works.
+- The relocation timeline is documented by three different officials before the freeze
+  date (S08–S10).
+- A government counterpart is present (GDRFA statements in S01, S06 and S13), which
+  supports the "Emirates does not control the DWC biometric stack" analysis.
+- A critical voice (S12), labelled as advocacy.
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (blocking under the kit's rules)
+1. **T1 protagonist voice and T1 financial source.** Choose one:
+   (a) Store the **full text** of the two company releases (S05, S06). They are issued for
+       publication, so the copyright concern is lower than for news articles. This would
+       give T1 financial and T1 company sources, but not T1 *protagonist voice*.
+   (b) Obtain and store the full **Emirates Group Annual Report 2024-25 PDF** (T1
+       financial). emirates.com refuses automated downloads, so it may need to be
+       downloaded by hand and dropped into `sources/financial/`.
+   (c) **Waive** the T1 requirement on the record, accepting verbatim excerpts as
+       adequate, since every quotable span is held. This is the author's call; it should
+       be noted in `VERIFICATION_PLEDGE.md`.
+
+### MEDIUM PRIORITY
+2. **Pre-freeze industry-standards source** for the Technical Supplement: for example an
+   IATA One ID document or press release dated before Nov 2025, an ICAO Digital Travel
+   Credential publication, or a SITA IT Insights report (2024). Or decide whether the
+   *historical* facts in X05 (RP dates from 2022–2024) may be used.
+3. **Independent coverage of the 3 Nov 2025 announcement** beyond restatement, for
+   example by Reuters, the FT or Bloomberg (none found so far).
+4. **Decide on S11** (published one day after the freeze date).
+
+### NICE TO HAVE
+5. A passenger or staff perspective dated before the freeze date (forums are low-tier;
+   trade surveys are better).
+6. A pre-freeze Gulf competitor comparison (for example, other Gulf carriers' biometric
+   programmes).
+
+## Go / No-Go Recommendation
+
+**YELLOW on the evidence; RED (blocking) on the kit's T1 rule until the author resolves
+item 1.**
+
+The dimensions average 3.0 (YELLOW) and the independence share does not cap the gate
+(67%), though it would cap at YELLOW if the UAE dailies are treated as UNKNOWN. The
+evidence can support the **reasoning narrative** of the Main Case (what was decided at the
+freeze date, what the protagonist has said, and the timeline) and the **Additional
+Sources** document. It cannot support any **outcome or impact claim** about the biometric
+system, because no such data exists before the freeze date. That should be presented as a
+deliberate gap in the case, not filled. The Supplement is the weakest document until
+item 2 is addressed.
+
+## Suggested Next Steps
+1. Author decides item 1 (a, b or c).
+2. Author decides the UAE-press independence classification and S11.
+3. Optionally run `/coach-case` on the Supplement gap (pre-freeze IATA/ICAO/SITA sources).
+4. Then `/write-document`, starting with Additional Sources (first in `documents.required`).

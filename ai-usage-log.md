@@ -11,6 +11,9 @@ PDF for how it is graded).
   session's clock has no local time zone, so convert to your own time zone if needed.
 - **Tool:** Claude Code, running as a remote cloud session (the Claude Code path,
   `QUICKSTART-CLAUDE-CODE.md`).
+- Times marked "~" are approximate. **Correction (22:09 UTC):** several rows were first
+  logged with estimated times that ran ahead of the system clock (up to ~22:55). They
+  were re-estimated against the clock; the order of events is unchanged.
 - Each session has an opening entry, running notes added as we work, and a closing summary.
 - "Corrected / verified" records changes that **the author** made or confirmed, kept
   apart from what the AI only reported.
@@ -47,8 +50,13 @@ the starter-kit template, and no case work has been done yet.
 | ~21:30 | Merged log into `main` | "Please merge the branch claude/ai-usage-log into main, preserving all commits. Confirm that the AI usage log is saved on main." | Fast-forwarded `main` to `cd6a39e`, so all three log commits are kept with no merge commit, and pushed. Confirmed through the GitHub API that `main` on GitHub points to `cd6a39e` and that its copy of `ai-usage-log.md` matches the local file byte for byte. | Merge chosen by the author. |
 | ~21:35 | **Topic selected and scouted** | "Run /scout-case for Emirates Airlines, focusing on its biometric digital transformation at Dubai International Airport. Evaluate Adel Al Redha as the protagonist, available financial data, executive interviews, independent sources and strategic challenges… Wait for my approval before drafting." | Ran the `scout-case` procedure with about 10 web searches. Wrote `scouting-report-2026-12-14.md` with scores (Depth 2, Breadth 3, Reliability 3, Completeness 3, Tension 4), verdict **VIABLE WITH WORK**, two candidate framings, risks, and a 10-item starter source list. | **Author decision:** Emirates DXB biometrics, with Al Redha as protagonist. Scouting results are *estimates*; nothing has been checked against primary documents yet. |
 | ~21:45 | **Research to close the gaps (Framing B)** | "Let's proceed with Framing B and close the research gaps before running /setup-case. Focus on whether Emirates should continue investing in biometric technology at Dubai International Airport given its planned relocation to Al Maktoum International Airport… Clearly distinguish verified facts from our strategic interpretation. Avoid attributing undocumented opinions or decisions to the protagonist…" | Ran 8 more web searches. Delegated full-page reads to 6 helper agents, which **all failed** because the session's network blocked news sites (recorded as NOT RUN, nothing substituted). With the author's approval, created a personal environment, "CaseStudy research", allowing 20 named sites. Then fetched and read **22 sources in full** and wrote `research-brief-2026-12-14.md`, which separates verified facts (section 2) from AI interpretation (section 5). | **Author approved** the network change. **Author's framing:** B. Brief not yet reviewed by the author. |
-| ~22:10 | Automated quotation check | (No prompt. The AI checked its own brief.) | Wrote a script to trace every quotation in the brief to the fetched page text. **The first version was broken:** it matched across separate quotations and reported 73 of 95 spans "not found". The AI fixed the script rather than the brief. Second run: 52 quotations examined, 50 found verbatim, 2 false matches across separate quotations, and 1 title differing only in capitalisation (corrected). | **Self-check only:** the author and the verifier are the same AI session. |
-| ~22:15 | Corrected the scouting report | — | Added a correction notice to the top of `scouting-report-2026-12-14.md`, leaving the original errors visible rather than silently rewriting them. | See "Corrections" below. |
+| ~21:55 | Automated quotation check | (No prompt. The AI checked its own brief.) | Wrote a script to trace every quotation in the brief to the fetched page text. **The first version was broken:** it matched across separate quotations and reported 73 of 95 spans "not found". The AI fixed the script rather than the brief. Second run: 52 quotations examined, 50 found verbatim, 2 false matches across separate quotations, and 1 title differing only in capitalisation (corrected). | **Self-check only:** the author and the verifier are the same AI session. |
+| ~21:58 | Corrected the scouting report | — | Added a correction notice to the top of `scouting-report-2026-12-14.md`, leaving the original errors visible rather than silently rewriting them. | See "Corrections" below. |
+| ~22:00 | **Author decisions recorded** | "I approve the research brief as the basis for /setup-case… Use November 3, 2025, as the case freeze date to avoid hindsight bias. Proceed with Framing B… Store relevant excerpts, complete citations, publication dates and URLs… Set documents.required to additional_sources, main_case and supplement only…" | — | **Author decided:** brief approved; freeze date 2025-11-03; Framing B with the dilemma in the narrator's voice; excerpts-only storage; Teaching Note skipped; word ranges 1,500–3,000 / 500–1,500 / 3,000–5,000 per the professor's updated instructions (2026-12-12). |
+| ~22:02 | `/setup-case` | (as above, plus author name and course details) | Wrote `case-config.yaml` (company, topic, case question, protagonist and freeze-date title, freeze date, framing, course, instructor, author, required documents, word targets at the range midpoints, the ranges themselves, excerpt storage) and `PROJECT_CONTEXT.md`, and updated `verification-debt.yaml`. Session length is set to the kit default of 80 minutes because none was given. | The AI has **not** seen the professor's 2026-12-12 instructions; the settings follow the author's summary of them. The author should check `case-config.yaml` against the PDF. |
+| ~22:04 | `/add-sources` | — | Checked two more industry sources for pre-freeze versions. The IATA One ID fact sheet is a **December 2026 edition** (excluded). The SITA biometrics white paper dates from about **October 2025** (added as S14, vendor/INTERESTED). Wrote **15 excerpt files** in `sources/transcripts`, `financial`, `news` and `reports`. Each has a provenance header (publisher, author, date, URL, access date, retrieval method, processing status, tier, independence, freeze-date status, usage notes) and paragraphs **copied by script from the captured text**, not retyped. Registered them as S01–S15 in `sources/Source_Registry.md` and listed **9 post-freeze exclusions** (X01–X09) with reasons. | The independence labels and the S11 freeze-date call are proposals for the author to confirm. |
+| ~22:06 | Excerpt checks | — | The 3 SITA passages, re-joined by hand from a two-column PDF, were checked against a separate plain-text extraction: all 3 found verbatim. A cross-check confirmed every file named in the registry exists and every excerpt file is registered. | Self-check only. |
+| ~22:08 | `/assess-sources` | — | Wrote `assess-sources-2026-12-14.log`. Depth 3, Breadth 3, Reliability 3, Completeness 3, so overall **3.0 YELLOW**. independent_share **67%** (no cap); **33% (YELLOW cap)** if the UAE dailies are treated as UNKNOWN. **The kit's T1 minimums are NOT MET** because of the excerpts-only decision, which the kit treats as blocking. | **Pending author decisions:** the T1 route (full press releases, annual report PDF, or a documented waiver); UAE press classification; S11; X05 background facts. |
 
 ### Where AI helped
 
@@ -64,6 +72,9 @@ the starter-kit template, and no case work has been done yet.
   have here"; Dubai Airports' CEO describing DXB as a test bed for DWC technology; the
   IATA FAQ advising airports not to pause biometric projects; and an arithmetic error in
   a GDRFA statistic (a "60 per cent" reduction that works out to about 73%).
+- Building the excerpt files by script (copying paragraphs from captured text rather than
+  retyping them) means each stored quotation traces byte for byte to a capture, the
+  chain of custody the kit asks for.
 
 ### Issues flagged by the AI (for the author's judgment)
 
@@ -119,6 +130,13 @@ the starter-kit template, and no case work has been done yet.
     content.
   - **Self-verification:** every source was found, read and checked by the same AI
     session. An independent check is still needed.
+  - **Freeze-date consequences:** setting the freeze date to 2025-11-03 excludes 9
+    sources read in research. That removes the 2026 "staged transition" statement, the
+    "DXB as test bed" argument, the 2026 Smart Gate statistics and the IATA material. The
+    Technical Supplement now has only vendor sources (SITA, IDEMIA) and a US cost
+    benchmark for industry context.
+  - **Excerpts-only storage** makes every registered source T2 under the kit's
+    definitions, so the T1 minimum-source checks fail on storage, not on evidence.
 - `README.md` calls `VERIFICATION_PLEDGE.md` a required deliverable and `READING_A_CASE.md`
   required reading before drafting. Both are still to do.
 

@@ -12,6 +12,14 @@ Maktoum International Airport (DWC)?
 > view. Nothing here has been checked by anyone other than the AI that gathered it (see
 > section 8).
 
+> **Status update (later on 2026-12-14).** The author approved this brief and set the
+> freeze date to **2025-11-03**. Of the 22 sources in section 6, 14 are registered as S01–S15
+> in `sources/Source_Registry.md` (the SITA white paper was added as S14). The other 8, and
+> the IATA fact sheet, are **excluded as post-freeze** (X01–X09): #3, #8, #13, #14, #16, #17,
+> #18 and #20. The findings that depend on them (Dubai Airports' "staged transition", "DXB as
+> test bed", the H1 2026 Smart Gate figures and the IATA FAQ) are therefore **out of the
+> case**. This brief stays as a research record; it is not a citable source.
+
 ---
 
 ## 1. Bottom line
