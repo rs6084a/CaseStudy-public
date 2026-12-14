@@ -16,7 +16,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Writing. Additional Sources drafted (2026-12-14); **awaiting the author's review before the Main Case.**
+**Phase**: Writing. Additional Sources and Main Case drafted (2026-12-14); **awaiting the author's review of the Main Case before the Supplement.**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
 - [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,795 words by `wc -w` (3,170 excluding tables), URLs added per the professor's instructions (`case-study/Emirates_Additional_Sources.md`); awaiting author review
@@ -51,5 +51,5 @@ See `verification-debt.yaml` for details.
 ## Next Steps
 
 1. Author reviews the Additional Sources draft
-2. On approval: Main Case (1,500–3,000 words), with the between-document gate
+2. On approval of the Main Case: Supplement (500–1,500 words), with the between-document gate
 3. Then the Supplement (500–1,500 words); then verification by a fresh session
