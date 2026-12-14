@@ -17,7 +17,8 @@ last_updated: "2026-12-14"
 # Session 1 (2026-12-14): Additional Sources drafted. The draft contains no claims from AI
 # general knowledge that are left unsourced (two found during self-review were removed:
 # "Doha" and an unqualified "only source" claim). The items below are verification tasks
-# the author should close before submission. Research-stage corrections are recorded in
+# the author should close before submission. AUTHOR INSTRUCTION (2026-12-14): all four
+# stay open until the author personally confirms each one; the AI must not close them. Research-stage corrections are recorded in
 # ai-usage-log.md and evidence-crosscheck-2026-12-14.md.
 items:
   - claim: "Announced spend per camera is at most about AED 425,000 (AED 85m / 200)"
