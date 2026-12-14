@@ -1,0 +1,76 @@
+# Source Assessment Report: Reassessment (r3)
+
+Generated: 2026-12-14 (Session 1, after the author's decision on the protagonist voice)
+Case: Emirates: biometric passenger processing at DXB ahead of the planned move to DWC
+Freeze date: 2025-11-03 · Framing B · Author: Rafah Shlla
+Supersedes: `assess-sources-2026-12-14-r2.log` (kept as the audit trail; all r2 content
+not listed below still stands)
+**Author and assessor were the same AI session; findings should be treated accordingly.**
+
+## What changed since r2
+
+- **Author decision (2026-12-14):** keep private full-text copies of S01 and S02 for
+  verification, excluded from GitHub commits. **No waiver.**
+- Wrote `sources/private/2023-09-19_khaleejtimes_alredha-ports-conference_FULL.md`
+  (S01, 651 words) and `sources/private/2025-06-23_khaleejtimes_alredha-forsatek-dwc_FULL.md`
+  (S02, 485 words) from the pages captured earlier in this session.
+- **Check run:** every article line in both files was compared with the captured page
+  text. S01: 20 lines checked, 0 not found. S02: 15 lines checked, 0 not found. Removed
+  material (navigation, share widgets, "Recommended For You", promos, author bio) is
+  listed in each file's header.
+- `git check-ignore` confirms both files are ignored by `sources/private/` in `.gitignore`.
+- Public excerpt files for S01 and S02: tier line updated; the excerpt bodies were
+  checked by checksum and are unchanged.
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (private full text) | 4 | S01, S02, S05, S06 |
+| T2 — Partial (public excerpts) | 15 | S03, S04, S07–S10, S12–S20 |
+| T3 — Referenced only | 0 | — |
+| **Total eligible** | **19** | Excluded: X01–X10 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Change | Summary |
+|-----------|-------|------|--------|---------|
+| Depth | 3/5 | YELLOW | — | Full text adds context around the quotations (e.g. the S01 attribution of each speaker is now checkable in place), but no new protagonist material. Still no first-person account of weighing DXB against DWC. |
+| Breadth | 4/5 | GREEN | — | Unchanged. |
+| Reliability | 3/5 | YELLOW | — (improved within the band) | Four T1 sources; two are now independent original reporting. **Every project fact still rests on S06 alone.** |
+| Completeness | 4/5 | GREEN | — | Unchanged. |
+| **Overall** | **3.5/5** | **YELLOW** | — | |
+
+Note: a tier change improves *access* (the full text can be checked), not the *evidence*
+itself. The scores therefore do not move.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | **MET** | S01 and S02 (Khaleej Times, independent original reporting of two public appearances), held privately in full. The quotations are as reported by the journalist, not a transcript. |
+| T1 financial source | MET | S05 (results release, not the audited Annual Report). |
+| 2+ news/industry from different publications | MET | Unchanged from r2. |
+
+## Bias Check
+
+Unchanged from r2: **MEDIUM**. Independent original coverage 9/19 (47%), no cap.
+
+## Go / No-Go Recommendation
+
+**YELLOW: can proceed with caution.** All three kit minimums are met. Outcome and impact
+claims about Emirates' biometric system remain blocked (no pre-freeze adoption data).
+Whether to proceed is the author's call; the author has said drafting waits for their
+own Perplexity research.
+
+## Caveats
+
+- This cloud session's disk is temporary; the private files exist only here and in the
+  copies sent to the author.
+- The private texts were taken from pages captured on 2026-12-14; the live pages may
+  differ (S01 shows an update dated 2023-09-20).
+
+## Suggested Next Steps
+1. The author completes independent research on the evidence gaps (Perplexity).
+2. New pre-freeze sources are registered via the add-sources procedure, then reassess.
+3. On the author's approval: `/write-document`, starting with Additional Sources.

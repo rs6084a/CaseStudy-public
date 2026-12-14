@@ -12,8 +12,8 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 2 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S05, S06) |
-| T2 — Partial | 17 | Verbatim excerpts with full citations in the public repo |
+| T1 — Primary | 4 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S01, S02, S05, S06) |
+| T2 — Partial | 15 | Verbatim excerpts with full citations in the public repo |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
 | **Total eligible** | **19** | |
 | *Excluded* | *10* | *X01–X10: after the freeze date, read during research (see the end of this file)* |
@@ -21,7 +21,8 @@ Central registry of all source materials for the case study, with quality tier c
 > **Storage policy (author decisions, 2026-12-14).** Public repository: **verbatim excerpts,
 > citations, dates and URLs** only. The two official Emirates releases (S05, S06) are also
 > kept **in full in `sources/private/`**, which is git-ignored, for private verification
-> (option A). **Only text inside an excerpt file, or the private full texts, can be
+> (option A). The protagonist's two on-record appearances (S01, S02) are kept there too
+> (author decision, 2026-12-14; no waiver). **Only text inside an excerpt file, or the private full texts, can be
 > quoted.**
 >
 > **Freeze date: 2025-11-03.** Nothing published after that date enters the narrative.
@@ -67,8 +68,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Speakers | Independence · Coverage | Local File | Key Content |
 |---|--------|------|------|----------|------------------------|------------|-------------|
-| S01 | Khaleej Times (Waheed Abbas): Global Conference for Shaping Future Policies of Ports, Dubai | T2 | 2023-09-19 | Adel Al Redha; Maj. Gen. Obaid Muhair bin Suroor (GDRFA); Miguel Leitmann (Vision-Box) | INDEPENDENT · **ORIGINAL** (reporter at a public conference, several speakers) | `transcripts/2023-09-19_khaleejtimes_alredha-ports-conference.md` | **Protagonist voice:** data sharing between countries; "90 per cent automaton" (sic); limited check-in infrastructure. ⚠ "If governments exchange data…" is Maj. Gen. Obaid's quotation, not Al Redha's. |
-| S02 | Khaleej Times (Waheed Abbas): ForsaTEK 2025 fireside chat | T2 | 2025-06-23 | Adel Al Redha | INDEPENDENT · **ORIGINAL** (live event; the venue was hosted by Emirates Group) | `transcripts/2025-06-23_khaleejtimes_alredha-forsatek-dwc.md` | **Protagonist voice:** DWC move in "a day or two, maximum, three days"; "The system there will be completely independent of what we have here"; the biometric "ring" vision. |
+| S01 | Khaleej Times (Waheed Abbas): Global Conference for Shaping Future Policies of Ports, Dubai | **T1 (private full text)** | 2023-09-19 | Adel Al Redha; Maj. Gen. Obaid Muhair bin Suroor (GDRFA); Miguel Leitmann (Vision-Box) | INDEPENDENT · **ORIGINAL** (reporter at a public conference, several speakers) | `transcripts/2023-09-19_khaleejtimes_alredha-ports-conference.md` (+ private full text) | **Protagonist voice:** data sharing between countries; "90 per cent automaton" (sic); limited check-in infrastructure. ⚠ "If governments exchange data…" is Maj. Gen. Obaid's quotation, not Al Redha's. |
+| S02 | Khaleej Times (Waheed Abbas): ForsaTEK 2025 fireside chat | **T1 (private full text)** | 2025-06-23 | Adel Al Redha | INDEPENDENT · **ORIGINAL** (live event; the venue was hosted by Emirates Group) | `transcripts/2025-06-23_khaleejtimes_alredha-forsatek-dwc.md` (+ private full text) | **Protagonist voice:** DWC move in "a day or two, maximum, three days"; "The system there will be completely independent of what we have here"; the biometric "ring" vision. |
 | S03 | Simple Flying (Sumit Singh): "Exclusive Interview: How Emirates Is Adapting With COVID-19" | T2 | 2020-11-06 | Adel Al Redha | INDEPENDENT · **ORIGINAL** interview | `transcripts/2020-11-06_simpleflying_alredha-interview.md` | Biometric pathway revealed Oct 2020; Vision-Box; mostly paraphrase (direct quotes only about mobile apps). |
 | S04 | The Fintech Times (Richie Santosdiaz): legacy systems interview | T2 | 2024-10-17 | Adel Al Redha | INDEPENDENT · **ORIGINAL** interview | `transcripts/2024-10-17_fintechtimes_alredha-interview.md` | Remit includes IT and technology (paraphrase); replacing legacy systems (one direct quote). |
 

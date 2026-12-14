@@ -65,6 +65,10 @@ the starter-kit template, and no case work has been done yet.
 | ~22:13 | Registry and excerpts updated | — | Regenerated the excerpt headers (tier, coverage type, freeze status) by script, and confirmed by checksum that all 15 existing excerpt bodies are unchanged. Added S16–S20. Renumbered S11 as X10 (excluded). Assessed each UAE news item individually: S01, S02, S08, S09 and S10 are ORIGINAL reporting; S07 (sponsored), S15, S17 and S18 are flagged as reproducing or restating releases or official statements. | Independence and coverage labels are AI proposals for the author to confirm. |
 | ~22:14 | Reassessment | — | Wrote `assess-sources-2026-12-14-r2.log`: Depth 3, Breadth 4, Reliability 3, Completeness 4, so **3.5 YELLOW**. Independent original coverage 9/19 = **47%** (no cap). T1 financial: **MET**. T1 protagonist voice: **still NOT MET**; suggested fix: private full texts of S01 and S02. | Self-assessment. |
 | ~22:15 | Lesson recorded | "Please add the suggested lesson about search summaries to lessons_learned.md." | Appended a section to `lessons_learned.md`: "Search summaries are not sources" (with the three incidents as evidence) and "Check the checker before believing its alarm". | Added at the author's request. |
+| ~22:16 | Gap list and research questions | — | Gave the author 7 remaining evidence gaps and 9 specific questions for independent Perplexity research (keep only results dated on or before 3 Nov 2025; open each source rather than relying on the summary). Committed and pushed `af91ea5` to `main`. | |
+| ~22:20 | Author decision: protagonist voice | "Keep private full-text copies of S01 and S02 for verification, excluding them from GitHub commits. Do not issue a waiver. Continue maintaining the AI usage log." | Wrote the full texts of S01 (651 words) and S02 (485 words) to `sources/private/` from the pages captured earlier. **Check:** compared every article line with the captured text: 20/20 and 15/15 lines found, 0 altered. `git check-ignore` confirms both are ignored. Updated the registry (T1: 4, T2: 15) and the tier lines of the two public excerpt files (bodies unchanged by checksum). | **Author decided; no waiver.** Same disk caveat as before: files sent to the author to keep. |
+| ~22:22 | Reassessment r3 | — | Wrote `assess-sources-2026-12-14-r3.log`. All three kit minimums are now **MET**. Scores unchanged at **3.5 YELLOW**: the tier change improves access, not the evidence. Bias risk still MEDIUM (project facts rest on S06 alone). | Self-assessment. |
+| ~22:23 | Pause for author research | "I will now conduct independent research using Perplexity and return with my findings." | No drafting started. Waiting for the author's findings. | |
 
 ### Where AI helped
 
@@ -172,4 +176,22 @@ the starter-kit template, and no case work has been done yet.
 
 ### Closing summary
 
-*To be completed at the end of the session.*
+*Written 2026-12-14 ~22:24 UTC, when the author paused to research independently. If
+work resumes in this session, later rows are added above and this summary is updated.*
+
+**Completed in Session 1**
+- Repository cloned; `ai-usage-log.md` created and merged into `main` (history preserved, fast-forward only).
+- `/scout-case` (VIABLE WITH WORK), Framing B research brief, and three research corrections found and logged.
+- `/setup-case`: `case-config.yaml` configured (freeze date 2025-11-03; three required documents; word ranges per the professor's 2026-12-12 instructions, as reported by the author).
+- `/add-sources`: 19 eligible sources registered with verbatim excerpts; 10 excluded with reasons.
+- Private full texts (git-ignored, never committed) for S01, S02, S05 and S06.
+- `/assess-sources` three times: 3.0 YELLOW, then 3.5 YELLOW (r2), then 3.5 YELLOW with all kit minimums met (r3).
+- Lessons added to `lessons_learned.md`.
+
+**What the author decided or corrected:** attribution (instructor vs kit author); Framing B; the freeze date; option A storage; per-article assessment of UAE press; S11 exclusion; IATA dates excluded unless supported; private full texts of S01 and S02 with no waiver.
+
+**Next session**
+1. The author's Perplexity findings: register pre-freeze sources (excerpts plus registry), then reassess.
+2. Read `READING_A_CASE.md`; confirm the reconstructed titles of S16, S18 and S20.
+3. On the author's approval: `/write-document` for Additional Sources, then Main Case, then Supplement, with a gate check after each.
+4. `VERIFICATION_PLEDGE.md` before submission, ideally verified by a fresh session (not this one).

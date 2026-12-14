@@ -26,10 +26,10 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Source Quality
 
-**Source Registry**: 19 eligible (T1: 2 held privately | T2: 17 | T3: 0); 10 excluded (X01–X10)
-**Storage**: public repo holds verbatim excerpts and citations; S05 and S06 full texts are in `sources/private/` (git-ignored)
-**Last Assessment**: 2026-12-14 r2 (`assess-sources-2026-12-14-r2.log`)
-**Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 47%, no cap. T1 financial MET; **T1 protagonist voice NOT MET**. Proposed fix: private full texts of S01 and S02, or a waiver.
+**Source Registry**: 19 eligible (T1: 4 held privately | T2: 15 | T3: 0); 10 excluded (X01–X10)
+**Storage**: public repo holds verbatim excerpts and citations; S01, S02, S05 and S06 full texts are in `sources/private/` (git-ignored)
+**Last Assessment**: 2026-12-14 r3 (`assess-sources-2026-12-14-r3.log`)
+**Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 47%, no cap. All three kit minimums MET (T1 protagonist voice via private full texts of S01 and S02; no waiver).
 
 ## Verification Debt
 
@@ -45,12 +45,11 @@ See `verification-debt.yaml` for details.
 
 ## Open Questions
 
-- T1 protagonist voice: private full texts of S01 and S02, or a waiver
 - Evidence gaps for the author's own research (listed in `ai-usage-log.md`)
-- Resolved 2026-12-14: option A; UAE press assessed per article; S11 excluded (now X10); unsupported IATA dates excluded
+- Resolved 2026-12-14: private full texts of S01 and S02, no waiver; option A; UAE press assessed per article; S11 excluded (now X10); unsupported IATA dates excluded
 
 ## Next Steps
 
-1. Author resolves the open questions above
+1. Author completes independent Perplexity research on the evidence gaps; register any new pre-freeze sources and reassess
 2. Optional: `/coach-case` for a pre-freeze industry-standards source (Supplement)
 3. `/write-document`: Additional Sources first, then Main Case, then Supplement

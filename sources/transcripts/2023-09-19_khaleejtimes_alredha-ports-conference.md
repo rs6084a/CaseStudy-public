@@ -11,7 +11,7 @@
 | Type | News report of on-record conference remarks (Global Conference for Shaping Future Policies of Ports, Madinat Jumeirah, Dubai, 19 Sep 2023) |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
 | Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (selected paragraphs; omissions marked […]) |
-| Tier | **T2** — excerpt held in repo; full text not stored (author decision: excerpts only, repository will be public) |
+| Tier | **T1** — full text held privately by the author (`sources/private/`, git-ignored) for verification; this public file holds excerpts only (author decision, 2026-12-14; no waiver) |
 | Coverage type | ORIGINAL reporting — reporter present at a public conference; quotes several speakers (Emirates, GDRFA, Vision-Box); not a press-release reproduction |
 | Independence | INDEPENDENT of Emirates — staff reporter at a UAE daily; no commercial stake identified |
 | Freeze date (2025-11-03) | Pre-freeze |
