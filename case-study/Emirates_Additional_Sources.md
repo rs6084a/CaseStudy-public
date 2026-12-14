@@ -1,0 +1,323 @@
+# Emirates at Dubai International: Biometric Investment Ahead of the Move to Al Maktoum
+
+## Additional Sources and Data
+
+**Author:** Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026 · Instructor: Professor Silverman
+**Case freeze date:** 3 November 2025. Nothing published after this date is used.
+**Status:** DRAFT for author review (2026-12-14). Compiled with AI assistance (Claude Code); see `ai-usage-log.md`.
+
+---
+
+## How to Use This Document
+
+This file is the evidence base for the main case and the technical supplement. It contains four exhibits:
+
+1. a sourced data table;
+2. attributed quotations, organized by theme;
+3. a chronological timeline;
+4. an annotated bibliography.
+
+Bracketed codes such as [S06] refer to entries in the annotated bibliography (Exhibit 4) and to `sources/Source_Registry.md`. Each code points to a verbatim excerpt file in the repository.
+
+Four conventions apply throughout:
+
+- **Quotation marks mean the speaker's published words.** Each quotation is copied from the excerpt file named. Square brackets mark an editorial correction; an ellipsis (…) marks an omission within a single passage. Where a publication paraphrased a speaker, the paraphrase is reported without quotation marks.
+- **Company figures are labelled as company figures.** Every number about Emirates' biometric program comes from Emirates or its government partner, the General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). No independent audit, survey or measurement of the program was found.
+- **Coverage type is stated.** Several newspaper articles restate press releases (marked ⚑ in Exhibit 4). Two copies of one release corroborate its wording, not its claims.
+- **Facts are separated from interpretation.** Exhibits 1–3 report what sources say. The closing section, *What the Evidence Does Not Show*, identifies gaps. Neither section speculates about decisions Emirates or Adel Al Redha had not announced by the freeze date.
+
+Agency names vary across sources. GDRFA has also been published as GDRFAD, and in 2025 as the "General Directorate of Identity and Foreigners Affairs – Dubai." These names refer to the same Dubai immigration authority.
+
+---
+
+## Exhibit 1: Sourced Data Table
+
+### 1A. Emirates Group and Emirates airline, financial year to 31 March 2025 (company results release)
+
+| Metric | Value | Source |
+|---|---|---|
+| Group revenue | AED 145.4 billion (US$39.6 billion), up 6% | S05 |
+| Group profit before tax | AED 22.7 billion (US$6.2 billion), up 18% | S05 |
+| Group profit after the first year of UAE corporate tax (9%) | AED 20.5 billion (US$5.6 billion) | S05 |
+| Group investment in aircraft, facilities, equipment, companies and technology | AED 14.0 billion (US$3.8 billion) | S05 |
+| Airline revenue | AED 127.9 billion (US$34.9 billion), up 6% | S05 |
+| Airline profit after tax; margin | AED 19.1 billion (US$5.2 billion); 14.9% | S05 |
+| Passengers carried | 53.7 million (up 3%) | S05 |
+| Fleet at 31 March 2025 | 260 aircraft | S05 |
+| Investment in the lounge product in the year (for scale) | AED 63 million | S05 |
+
+### 1B. Emirates' biometric program at DXB (company figures)
+
+| Date | Metric | Value | What it measures | Source |
+|---|---|---|---|---|
+| Jun 2017 | Planned completion of the first two joint projects | "within the next 12 -18 months" | A plan, not an outcome | S21 |
+| Oct 2020 | Touchpoints at launch | Select check-in desks in Terminal 3; immigration gates including a "smart tunnel"; the Concourse B premium lounge; select boarding gates | Scope of deployment | S28 |
+| Sep 2021 | Biometric cameras in operation | "over 30" | Installed base of the earlier system | S30, S31 |
+| Sep 2021 | Customers who used biometric lounge access | "Over 58,000" (cumulative) | Historical usage, not enrolment | S30, S31 |
+| Sep 2021 | Biometric boardings | "380,000" (S30) or "over 380,000 people … to date" (S31) | Historical usage. Whether this counts boardings or individuals is not stated. | S30, S31 |
+| Nov 2025 | Investment announced | AED 85 million | Scope not stated (capital only, one phase, or cumulative) | S06 |
+| Nov 2025 | Biometric cameras in Terminal 3 | "more than 200" | Installed base of the expansion | S06 |
+| Nov 2025 | Recognition range | "from one metre away" | Company claim | S06 |
+| Nov 2025 | Lounge entry points with facial recognition | Five, at Concourse B | Scope | S06 |
+| Nov 2025 | Gates with biometric boarding | "Some" on Concourses A, B and C | Scope (not quantified) | S06 |
+| Nov 2025 | Eligibility | Age 18 or older; Emirates Skywards membership; individual registration; consent to use GDRFA data | Registration rules | S06 |
+| Nov 2025 | Enrolment or usage of the expansion | **Not disclosed** | n/a | S06 |
+| Derived | Announced spend per camera | At most about AED 425,000 (AED 85 million ÷ 200; there are "more than 200" cameras, so the true figure is lower) | Author's arithmetic. The release does not say what AED 85 million covers. | S06 |
+
+### 1C. Airport-wide immigration technology at DXB (GDRFA and Dubai Airports figures; all airlines)
+
+| Date | Metric | Value | Source |
+|---|---|---|---|
+| Oct 2017 | Smart Tunnel design target (GITEX demonstration) | "within 15 seconds" | S22 |
+| Feb 2018 | Smart gates at DXB; transaction time; share of passengers using them | 127 gates; "10-15 seconds"; "only 17 per cent" | S23 |
+| Dec 2018 | Smart gate users in 2018; gates; share of passengers | 10,684,980; 122 gates; 22.3% | S26 |
+| Sep 2019 | Identity check at US-bound boarding (US CBP system) | "two seconds or less" (company claim) | S27 |
+| Mar 2021 | Iris-enabled procedures (GDRFA official) | "around five to six seconds" | S29 |
+| Oct 2025 | DXB "Red Carpet Smart Corridor" | "as little as six seconds"; "up to 10 people at once" | S36 |
+
+The 2018 gate counts differ between February (127) and December (122). The sources do not explain the difference.
+
+### 1D. The move to Al Maktoum International (DWC)
+
+| Metric | Value | Source |
+|---|---|---|
+| Project cost | AED 128 billion ($35 billion); "nearly $35 billion" | S18, S16 |
+| Relocation horizon (Apr 2024) | "within the next 10 years" | S16, S18 |
+| Ultimate capacity | 260 million passengers a year | S09, S10, S17, S18 |
+| First-phase capacity; completion | 150 million passengers; "by 2032" (reporter's summary of a Dubai Aviation City Corporation announcement) | S10 |
+| Current plan for opening the new terminal (Apr 2025) | 2033 (reporter's statement) | S09 |
+| Emirates' transfer (May 2024) | "in one go" (Sheikh Ahmed); "by 2034" appears in the reporter's lead paragraph, not in his quoted words | S08 |
+| Emirates' transfer window (Jun 2025) | "a day or two, maximum, three days" (Al Redha) | S02 |
+| DXB passengers, 2023 | 86.9 million | S16 |
+| Distance from DXB to DWC | About 45 km | S16 |
+
+The opening date varies with the speaker and the definition: 2032 for phase 1, 2033 for the terminal opening, and 2034 in Gulf News's paraphrase. The case should name the source each time rather than pick one date.
+
+### 1E. Benchmarks and passenger attitudes
+
+| Item | Value | Source |
+|---|---|---|
+| Abu Dhabi Terminal A (Nov 2023): bag drop, immigration, boarding | 30 s, 10 s and 3 s (Abu Dhabi Airports' claim), versus about one minute for immigration at the old terminal | S33 |
+| Abu Dhabi enrolment model | Auto-enrolment from government data. "eliminating the need for prior registration for departing passengers" (Jul 2024) | S33, S34 |
+| Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (ICP director-general) | S34 |
+| Qatar (Hamad International Airport) | 2016 biometric exit pilot with SITA; "Smart Airport" vision launched May 2016 | S35 |
+| Orlando International (US) full facial-recognition deployment | $4 million for 30 international departure gates | S15 |
+| Biometric users worldwide (SITA, cited by Khaleej Times) | 155 million today; projected 1.27 billion by 2029 | S36 |
+| Travellers who have never used biometrics (SITA) | Down from 41% to 31% in a year | S36 |
+| Travellers willing to share information to speed up immigration | 86% (IATA 2024 Global Passenger Survey); 83% (IATA, 2022) | S36, S19 |
+| Industry plans (SITA) | "By 2026, over 50% of airports plan to implement biometrics at check-in and bag drop and 70% of airlines expect to have biometric ID management in place" | S14 |
+
+The attitude data are global vendor and industry-association figures. None measures Emirates passengers.
+
+---
+
+## Exhibit 2: Attributed Quotations by Theme
+
+Al Redha's title changed over the period. The sources give him as Executive Vice President and Chief Operations Officer in 2017–2018, Chief Operating Officer in 2020–2023, and Deputy President and Chief Operating Officer in 2024–2025.
+
+### Theme A: Why Emirates invests in biometrics, in Al Redha's words
+
+On airport capacity, at a public conference on 19 September 2023 [S01]:
+> "The number of check-in counters will not increase as airport infrastructure is limited. The only way to address this issue is to walk through seamless operations. Seamless operations come with reliable technology. But we are not there yet. In the future, we should be relying on 90 per cent automaton [automation] and 10 per cent on human interaction."
+
+On the pandemic rationale, at the October 2020 launch (company release) [S28]:
+> "…now it is more vital than before to make use of technology and implement products, and introduce processes that focuses not only on fast tracking customers, but more importantly on health and safety during their travel journey."
+
+On the 2025 expansion (company release, 3 November 2025) [S06]:
+> "With our latest Biometrics Path development, Emirates has invested in further innovations to enhance the customer travel experience, providing remarkable speed, efficiency, and accuracy at Terminal 3 in Dubai International Airport."
+
+In a November 2020 interview, Simple Flying reported **in paraphrase** that Al Redha said many passengers view the process as more efficient and faster [S03]. The same article reported that Emirates chose Vision-Box after trials. Neither statement is a direct quotation.
+
+### Theme B: Partnership with government, and the cost of change
+
+Al Redha, June 2017 (joint stakeholder announcement) [S21]:
+> "Even if it means investing in equipment, training and changing operational processes, all partners are keen to embrace new technologies and thinking, if it benefits the end-users."
+
+Al Redha, October 2018 (Arab News; sponsored content reproducing an Emirates release) [S07]:
+> "These ground breaking initiatives are a result of close collaboration with our stakeholders — particularly GDRFA who have been instrumental in the program to bring the biometric path to fruition."
+
+Al Redha, November 2025 (company release) [S06]:
+> "Since 2017, we have been working in collaboration with the General Directorate of Identity and Foreigners Affairs – Dubai to upgrade our equipment and implement the latest technologies…"
+
+Lt Gen Mohammed Ahmed Al Marri, Director General, GDRFA, November 2025 [S06]:
+> "Our partnership with Emirates continues this path of excellence, reflecting the spirit of collaboration that defines Dubai's government and private sectors."
+
+### Theme C: Data sharing and interoperability
+
+Al Redha, 19 September 2023 [S01]:
+> "If countries share data rather than relying on passengers, exit or entry of passengers will be easier and faster. There is a need to use facial recognition so the passenger himself becomes the identity at every touch point. … Technology is available but we are not collaborating. There should be a system to communicate with each other."
+
+At the same conference, Maj. Gen. Obaid Muhair bin Suroor, Deputy Director General of GDRFA, said (this quotation is **his, not Al Redha's**) [S01]:
+> "If governments exchange data, then international passengers can use their own biometrics to move from one country to another."
+
+The 2022 agreement describes the data model in release prose [S32]: travellers are identified "using biometric recognition technologies and the GDRFA pre-populated biometric database."
+
+### Theme D: The move to DWC and the next system
+
+Al Redha, ForsaTEK fireside chat, 23 June 2025 [S02]:
+> "There will be a short period of time where we're going to migrate from here (DXB) to there (Al Maktoum). The system there will be completely independent of what we have here. The operation of it might be done overnight."
+
+> "It might require, I think, a day or two, maximum, three days."
+
+> "When you walk through the immigration, you might be walking through a ring. You will not need to present your passport and you will not even see an attendant."
+
+*Interpretive caution:* "(DXB)" and "(Al Maktoum)" appear inside the quotation marks as printed and are probably the reporter's insertions. The word "system" could refer to the whole operation or to its technology. None of the 2025 statements says whether biometric equipment or customer enrolments at DXB will carry over to DWC.
+
+Sheikh Ahmed bin Saeed Al Maktoum, Chairman and Chief Executive, Emirates Airline and Group, 7 May 2024 [S08]:
+> "It will happen in one go. I think you will wake up one day with the terminal open and tested, and you will see your Emirates flights from Dubai Al Maktoum."
+
+Sheikh Ahmed, outlook statement in the 2024-25 results release [S05]:
+> "Work is already underway at the new Al Maktoum International airport (DWC) and broader development around Dubai South."
+
+Sheikh Mohammed bin Rashid Al Maktoum, Ruler of Dubai, 28 April 2024 [S16]:
+> "Dubai will be the world's airport, its port, its urban hub and its new global center."
+
+Khalifa Al Zaffin, Dubai Aviation City Corporation, May 2025 [S10]:
+> "We are looking forward to be a borderless airport where people can move through without customs and immigration. … How much of it we do at the test stage and how much we do at the later stages remains to be seen."
+
+On DWC biometrics, IDEMIA's December 2024 release on its agreement with GDRFA (vendor prose, not a person's quotation) states [S13]:
+> "Advanced biometric identification solutions will be implemented for passenger identity verification and processing from check-in to boarding, including border control."
+
+The partner for DWC biometrics named in this release is **GDRFA**, not Emirates.
+
+### Theme E: Consent, data custody and privacy
+
+Emirates statement, October 2018 [S25]:
+> "All biometric data will be stored with GDRFA, and customers invited to participate in the trials will be asked for their consent."
+
+Gulf News reported in September 2019, in its own words, that for US-bound boarding "Emirates does not store any biometric records of its customers — all the data is managed securely by CBP" [S27].
+
+Associated Press, 7 March 2021 (independent international reporting) [S29]:
+> "But like all facial recognition technology, the program adds to fears of vanishing privacy in the country, which has faced international criticism for targeting journalists and human rights activists."
+
+AP reported that Emirates' privacy statement retains data "as long as it is reasonably necessary for the purposes for which it was collected" and that other personal data "can be processed in other Emirates' systems" [S29]. AP was quoting the privacy statement as it stood in 2021.
+
+Maj. Gen. Obaid Mehayer Bin Suroor (AP's spelling), as reported by AP [S29]: Dubai's immigration office "completely protects" passengers' personal data so that "no third party can see it."
+
+Jonathan Frankle, a doctoral student in artificial intelligence at MIT, quoted by AP [S29]:
+> "Any kind of surveillance technology raises red flags, regardless of what kind of country it's in."
+
+Human Rights Watch, 30 November 2023 (advocacy organization) [S12]:
+> Authorities will capture the face and iris scans of those who participate in an optional program at Dubai International Airport known as “smart gates.”
+
+### Theme F: Competitors and passenger expectations
+
+Andrew Murphy, Chief Information Officer, Abu Dhabi Airports, November 2023 [S33]:
+> "We don't at any point take the data, we leave the data with them, but we use it for operational purposes for safety and security."
+
+Saeed Al Khaili, Director General, ICP, as reported July 2024 [S34]:
+> "The Biometric Smart Travel project reduces the time to serve travellers from 25 seconds to just seven seconds…"
+
+David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36]:
+> "Passengers aren’t resisting change. They’ve already changed."
+
+---
+
+## Exhibit 3: Chronological Timeline
+
+| Date | Event | Source |
+|---|---|---|
+| 2010 | Al Maktoum International opens with one terminal | S16 |
+| May 2016 | Hamad International Airport (Qatar) launches its "Smart Airport" vision; biometric exit pilot with SITA during 2016 | S35 |
+| May 2017 | "Together" initiative launched by Emirates, GDRFA, Dubai Airports, Dubai Customs and Dubai Police | S21 |
+| 27 Jun 2017 | Two Terminal 3 projects announced: facial recognition linked to UAE Wallet, and new smart gates | S21 |
+| 8 Oct 2017 | GDRFA demonstrates the Smart Tunnel at GITEX and says it is "co-ordinating with Emirates" | S22 |
+| 7 Feb 2018 | DXB reaches 127 smart gates | S23 |
+| 10 Oct 2018 | Smart Tunnel trials begin at Terminal 3. GDRFA says the project took four years to develop. | S24, S25 |
+| 29–30 Oct 2018 | Emirates announces its "biometric path" (face and iris), with data to be stored with GDRFA and consent required | S25, S07 |
+| 25 Dec 2018 | GDRFA reports 10.7 million smart gate users in 2018 | S26 |
+| 2019 | Emirates later dates the start of its biometric testing to 2019 | S30, S31 |
+| 21 Sep 2019 | Emirates receives US CBP approval for biometric boarding on US flights | S27 |
+| 23 Oct 2020 | Integrated biometric path launched; the pandemic is cited as a rationale | S28 |
+| 6 Nov 2020 | Simple Flying interview with Al Redha (Vision-Box named as the selected vendor, in paraphrase) | S03 |
+| Feb–Mar 2021 | Iris program offered to all passengers; AP reports privacy concerns | S29 |
+| 6 Sep 2021 | Emirates reports 58,000+ lounge and 380,000 biometric boarding uses, with 30+ cameras | S30, S31 |
+| 15 Nov 2022 | Emirates–GDRFA biometric data agreement signed by Al Marri and Al Redha; consent for international visitors from 2023 | S32 |
+| 6 Dec 2022 | IATA releases its Digitalization of Admissibility recommended practice (One ID) | S19 |
+| 19 Sep 2023 | Al Redha says "Technology is available but we are not collaborating" | S01 |
+| Nov 2023 | Abu Dhabi opens Terminal A with biometrics and auto-enrolment | S33 |
+| 30 Nov 2023 | HRW criticizes UAE surveillance, including DXB face and iris capture | S12 |
+| 28 Apr 2024 | Dubai approves the AED 128 billion DWC terminal; DXB operations to move "within the next 10 years" | S16, S17, S18 |
+| 7 May 2024 | Sheikh Ahmed: the Emirates move to DWC will happen "in one go" | S08 |
+| 21 Jul 2024 | Abu Dhabi announces Smart Travel with no prior registration for departing passengers | S34 |
+| 17 Oct 2024 | Al Redha interview on replacing legacy IT systems | S04 |
+| 30 Oct 2024 | IATA fully digital travel proof of concept | S20 |
+| 11 Dec 2024 | IDEMIA and GDRFA sign an MoU on biometrics for DWC | S13 |
+| 29 Apr 2025 | DWC contracts awarded; terminal opening planned for 2033 | S09 |
+| 8 May 2025 | Record Emirates Group results. DWC phase 1 announced for completion by 2032. | S05, S10 |
+| 23 Jun 2025 | Al Redha: DWC system "completely independent" of DXB; migration in up to three days; the "ring" vision | S02 |
+| Oct 2025 | SITA white paper; Khaleej Times on UAE airport biometrics and the DXB Red Carpet corridor | S14, S36 |
+| **3 Nov 2025** | **Emirates announces AED 85 million for 200+ biometric cameras in Terminal 3 (case freeze date)** | S06, S37 |
+
+The program's start date depends on the source. It is 2017 for the collaboration (S21, S06), 2018 for trials (S25), 2019 for testing (S30) and 2020 for the launch (S28). Each date measures something different.
+
+---
+
+## Exhibit 4: Annotated Bibliography
+
+Format: speaker or author, "title," publication, date, then a note. ⚑ marks a restatement or reproduction of a release, which does not count as independent confirmation. Full URLs and access dates (all 14 December 2026) are in each excerpt file and in `sources/Source_Registry.md`.
+
+### Protagonist appearances and interviews
+
+- **[S01]** Abbas, Waheed. "Dubai travel: Emirates passengers to 'walk' through check-in, immigration with new smart passage." *Khaleej Times*, 19 Sep 2023. Original reporting from a public ports conference. Gives Al Redha's direct quotations on capacity and data sharing, and records the GDRFA quotation that is sometimes misattributed to him.
+- **[S02]** Abbas, Waheed. "Emirates says full shift from DXB will take up to 3 days once Al Maktoum Airport is ready." *Khaleej Times*, 23 Jun 2025. Original reporting of the ForsaTEK fireside chat, an event hosted by Emirates Group. It is the only pre-freeze source found in which Al Redha discusses DWC systems.
+- **[S03]** Singh, Sumit. "Exclusive Interview: How Emirates Is Adapting With COVID-19." *Simple Flying*, 6 Nov 2020. An interview reported mostly in paraphrase. Its biometric content (passenger perceptions, the Vision-Box selection) cannot be quoted as his words.
+- **[S04]** Santosdiaz, Richie. "From Legacy Systems to Blockchain: Emirates' Digital Shift Explained by COO Adel Al Redha." *The Fintech Times*, 17 Oct 2024. An interview, mostly paraphrase. Covers his IT remit and the replacement of legacy systems.
+
+### Company and government releases
+
+- **[S05]** Emirates Group. "Emirates Group achieves record profit of AED 22.7 bn (US$ 6.2 bn) in 2024-25." Dubai Media Office, 8 May 2025. The results release, not the audited annual report.
+- **[S06]** Emirates. "Speedy, Seamless, Secure – Emirates invests in innovative facial recognition technology across Dubai International (DXB)." Dubai Media Office, 3 Nov 2025. The freeze-date event. Contains no adoption data, no vendor and no mention of DWC.
+- **[S21]** "Soon, no more manual passport checks at Dubai airport Terminal 3." *Khaleej Times*, 27 Jun 2017. ⚑ A joint stakeholder release. It is the earliest dated record of the collaboration.
+- **[S28]** Emirates. "Emirates launches integrated biometric path at the airport for added convenience." Dubai Media Office, 23 Oct 2020. The launch release.
+- **[S32]** Emirates and GDRFA. "Emirates and GDRFA sign landmark biometric data agreement." Dubai Media Office, 15 Nov 2022. The formal data agreement. It describes the "pre-populated" GDRFA database.
+
+### News coverage of the program
+
+- **[S07]** "Emirates unveils first integrated 'biometric path'." *Arab News*, 30 Oct 2018. ⚑ Sponsored content reproducing a release.
+- **[S22]** Al Shouk, Ali. "'Smart tunnels' to speed up airport checks in Dubai." *Gulf News*, 8 Oct 2017. Original reporting, with GDRFA's 15-second target.
+- **[S23]** "20 more smart gates open at Dubai airport." *Gulf News*, 7 Feb 2018. ⚑ Covers the airport-wide gates.
+- **[S24]** "Dubai airport debuts smart tunnels for passport control." *Biometric Update*, 11 Oct 2018. ⚑ Restates AP. Source of "four years" of development.
+- **[S25]** Maceda, Cleofe. "Emirates to introduce facial, iris recognition technology to flyers." *Gulf News*, 29 Oct 2018. ⚑ Contains the consent and storage statement.
+- **[S26]** Al Shouk, Ali. "10.7 million used smart gates in Dubai in 2018." *Gulf News*, 25 Dec 2018. GDRFA figures for all airlines.
+- **[S27]** "2 seconds: That's all it takes with Emirates biometric boarding." *Gulf News*, 21 Sep 2019. ⚑ Covers the US CBP model.
+- **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy.
+- **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only published usage figures before the freeze date. The figure of 568,000 in the same article is ambiguous and is not used.
+- **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures.
+- **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read.
+
+### The DWC decision
+
+- **[S08]** "ATM 2024: Dubai's Emirates to transition operations to Al Maktoum International 'in one go' by 2034, says Sheikh Ahmed." *Gulf News*, 7 May 2024. Original reporting of Sheikh Ahmed's remarks.
+- **[S09]** "Dubai's DWC mega $35 billion airport moving forward with contract awards: Emirates Chairman." *Gulf News*, 29 Apr 2025. Original reporting; gives the 2033 opening plan.
+- **[S10]** "Dubai's new airport: First phase of Al Maktoum International to be ready by 2032." *Khaleej Times*, 8 May 2025. Original reporting of Dubai Aviation City Corporation statements.
+- **[S16]** Associated Press. "Dubai to move international airport to $35B facility in 10 years." VOA News, 28 Apr 2024. Independent international reporting. The title is taken from the URL and must be confirmed before citing.
+- **[S17]** "Dubai announces $35bn construction of world's largest airport terminal." *Al Jazeera*, 29 Apr 2024. ⚑ Largely restates official statements.
+- **[S18]** Bhutia, Peden Doma. "Dubai Begins Work on World's Largest Airport Project." *Skift*, 28 Apr 2024. ⚑ The title is reconstructed and must be confirmed before citing.
+
+### Industry, vendor, advocacy and benchmark sources
+
+- **[S12]** Human Rights Watch. "UAE: Mass Surveillance Threatens Rights, COP28 Outcome." 30 Nov 2023. An advocacy position.
+- **[S13]** IDEMIA Public Security. "IPS and GDRFA Dubai sign strategic partnership for new Al Maktoum Airport." 11 Dec 2024. Vendor material (INTERESTED).
+- **[S14]** SITA. "Face the Future — Get it right: SITA biometrics white paper." c. Oct 2025. Vendor material (INTERESTED).
+- **[S15]** "Orlando International Airport's full deployment of Biometric Entry and Exit cost $4 million." *Biometric Update*, 12 Mar 2019. ⚑ A US cost benchmark.
+- **[S19]** IATA. "Arriving at the Airport 'Ready to Fly' is Closer to Reality with New Industry Standards." 6 Dec 2022. Industry body.
+- **[S20]** IATA. Release on the Hong Kong–Tokyo fully digital travel proof of concept. 30 Oct 2024. Industry body. The title is descriptive and must be confirmed before citing.
+- **[S33]** Kamel, Deena. "Biometric technology introduced at Abu Dhabi's new airport terminal." *The National*, 28 Nov 2023. Original reporting from a media tour.
+- **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates a government announcement.
+- **[S35]** Lee, Justin. "SITA, Hamad International Airport to trial biometric passenger processing solutions." *Biometric Update*, 5 Oct 2017. ⚑ Restates a SITA and HIA announcement.
+- **[S36]** Salim, Sahim. "Travel without queues, documents: UAE airports already offer what global passengers want." *Khaleej Times*, 7 Oct 2025. An original feature that uses SITA and IATA survey data.
+
+**Excluded:** sources published after 3 November 2025 (X01–X03, X05–X11, X14); the undated IATA One ID page (X04); a possibly post-freeze ADHRB report (X12); and the undated live Emirates FAQ (X13). Three quotations from the author's Perplexity research could not be located and are not used: a Zawya quotation attributed to Al Redha, a Khaleej Times paraphrase and a Wired Middle East passage.
+
+---
+
+## What the Evidence Does Not Show (as of 3 November 2025)
+
+1. **Enrolment or adoption of the 2025 expansion.** The only usage figures (September 2021) describe the earlier, roughly 30-camera system.
+2. **Measured outcomes.** Processing-time reductions are claims or targets. No baseline, audit or return-on-investment figure was published.
+3. **Transfer to DWC.** No source states whether DXB equipment or customer enrolments will be reused. The 2025 release ties registration to the GDRFA database rather than to Terminal 3 hardware, but says nothing about DWC. Al Redha's "completely independent" remark does not mention biometrics.
+4. **The 2025 vendor.** It is unnamed. Vision-Box is named, in paraphrase, only for the 2020 system.
+5. **Legal basis.** No pre-freeze legal analysis of airline use of GDRFA biometric data was found.
+6. **Passenger and staff voices.** None were found beyond global surveys and company paraphrase.
+7. **Independent confirmation of program figures.** Every number about the program originates with Emirates or GDRFA.

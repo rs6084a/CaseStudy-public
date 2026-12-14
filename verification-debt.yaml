@@ -14,6 +14,29 @@
 #     status: unverified
 #     date_added: "2026-02-23"
 last_updated: "2026-12-14"
-# Session 1: no documents drafted yet, so no open items. Research-stage corrections are
-# recorded in ai-usage-log.md and research-brief-2026-12-14.md, section 4.
-items: []
+# Session 1 (2026-12-14): Additional Sources drafted. The draft contains no claims from AI
+# general knowledge that are left unsourced (two found during self-review were removed:
+# "Doha" and an unqualified "only source" claim). The items below are verification tasks
+# the author should close before submission. Research-stage corrections are recorded in
+# ai-usage-log.md and evidence-crosscheck-2026-12-14.md.
+items:
+  - claim: "Announced spend per camera is at most about AED 425,000 (AED 85m / 200)"
+    document: "Additional Sources (Exhibit 1B)"
+    source_needed: "None; this is the author's arithmetic on S06. Labelled as derived in the text. Confirm the author wants to keep it."
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "380,000 biometric boardings (S30) / 'over 380,000 people' (S31), as of Sep 2021"
+    document: "Additional Sources (Exhibits 1B, 3)"
+    source_needed: "The emirates.com release of 6 Sep 2021 (could not be read automatically), to confirm the wording and whether the figure counts boardings or people"
+    status: flagged
+    date_added: "2026-12-14"
+  - claim: "Titles of S16 (AP via VOA) and S20 (IATA) are taken from the URL or are descriptive"
+    document: "Additional Sources (Exhibit 4)"
+    source_needed: "Open each page in a browser and confirm the headline"
+    status: unverified
+    date_added: "2026-12-14"
+  - claim: "Wording of S05, S06, S28 and S32 as published by the Dubai Media Office matches the emirates.com originals"
+    document: "Additional Sources (all exhibits)"
+    source_needed: "Manual comparison with the emirates.com media-centre pages (refused automated access)"
+    status: unverified
+    date_added: "2026-12-14"

@@ -16,10 +16,10 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Setup complete, sources registered and assessed. **Awaiting the author's approval before drafting.**
+**Phase**: Writing. Additional Sources drafted (2026-12-14); **awaiting the author's review before the Main Case.**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
-- [ ] Additional Sources (3,000–5,000 words) — not started
+- [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,774 words (`case-study/Emirates_Additional_Sources.md`); awaiting author review
 - [ ] Main Case (1,500–3,000 words) — not started
 - [ ] Supplement (500–1,500 words) — not started
 - Teaching Note — optional; skipped
@@ -33,7 +33,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Verification Debt
 
-**Open Items**: 0 (no drafting yet)
+**Open Items**: 4 (2 flagged, 2 unverified) after the Additional Sources draft
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made
@@ -50,6 +50,6 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Draft Additional Sources (in progress, 2026-12-14); stop for author review
-2. Optional: `/coach-case` for a pre-freeze industry-standards source (Supplement)
-3. `/write-document`: Additional Sources first, then Main Case, then Supplement
+1. Author reviews the Additional Sources draft
+2. On approval: Main Case (1,500–3,000 words), with the between-document gate
+3. Then the Supplement (500–1,500 words); then verification by a fresh session
