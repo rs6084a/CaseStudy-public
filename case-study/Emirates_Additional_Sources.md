@@ -53,8 +53,8 @@ Agency names vary across sources. GDRFA has also been published as GDRFAD, and i
 | Jun 2017 | Planned completion of the first two joint projects | "within the next 12 -18 months" | A plan, not an outcome | S21 |
 | Oct 2020 | Touchpoints at launch | Select check-in desks in Terminal 3; immigration gates including a "smart tunnel"; the Concourse B premium lounge; select boarding gates | Scope of deployment | S28 |
 | Sep 2021 | Biometric cameras in operation | "over 30" | Installed base of the earlier system | S30, S31 |
-| Sep 2021 | Customers who used biometric lounge access | "Over 58,000" (cumulative) | Historical usage, not enrolment | S30, S31 |
-| Sep 2021 | Biometric boardings | "380,000" (S30) or "over 380,000 people … to date" (S31) | Historical usage. Whether this counts boardings or individuals is not stated. | S30, S31 |
+| Sep 2021 | Customers who used biometric lounge access | "over 58,000 customers" (cumulative, "Since implementation") | Historical usage, not enrolment | S38, S30, S31 |
+| Sep 2021 | Customers who used biometric gates to board | "more than 380,000 customers" (cumulative) | Historical usage, not enrolment. Repeat use and unique individuals are not addressed. | S38, S30, S31 |
 | Nov 2025 | Investment announced | AED 85 million | Scope not stated (capital only, one phase, or cumulative) | S06 |
 | Nov 2025 | Biometric cameras in Terminal 3 | "more than 200" | Installed base of the expansion | S06 |
 | Nov 2025 | Recognition range | "from one metre away" | Company claim | S06 |
@@ -231,7 +231,7 @@ David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36
 | 23 Oct 2020 | Integrated biometric path launched; the pandemic is cited as a rationale | S28 |
 | 6 Nov 2020 | Simple Flying interview with Al Redha (Vision-Box named as the selected vendor, in paraphrase) | S03 |
 | Feb–Mar 2021 | Iris program offered to all passengers; AP reports privacy concerns | S29 |
-| 6 Sep 2021 | Emirates reports 58,000+ lounge and 380,000 biometric boarding uses, with 30+ cameras | S30, S31 |
+| 6 Sep 2021 | Emirates reports that 58,000+ customers used biometric lounge access and 380,000+ used biometric boarding, with 30+ cameras | S38, S30, S31 |
 | 15 Nov 2022 | Emirates–GDRFA biometric data agreement signed by Al Marri and Al Redha; consent for international visitors from 2023 | S32 |
 | 6 Dec 2022 | IATA releases its Digitalization of Admissibility recommended practice (One ID) | S19 |
 | 19 Sep 2023 | Al Redha says "Technology is available but we are not collaborating" | S01 |
@@ -282,8 +282,9 @@ Format: speaker or author, "title," publication, date, a brief description, then
 - **[S26]** Al Shouk, Ali. "10.7 million used smart gates in Dubai in 2018." *Gulf News*, 25 Dec 2018. GDRFA figures for all airlines. <https://gulfnews.com/uae/107-million-used-smart-gates-in-dubai-in-2018-1.61112974>
 - **[S27]** "2 seconds: That's all it takes with Emirates biometric boarding." *Gulf News*, 21 Sep 2019. ⚑ Covers the US CBP model. <https://gulfnews.com/uae/2-seconds-thats-all-it-takes-with-emirates-biometric-boarding-1.66573434>
 - **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy. <https://www.voanews.com/a/middle-east_dubai-airport-travelers-eyes-become-their-passports/6202997.html>
-- **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only published usage figures before the freeze date. The figure of 568,000 in the same article is ambiguous and is not used. <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
+- **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only published usage figures before the freeze date. The figure of 568,000 in the same article refers to self-service kiosks, not biometrics (see S38). <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
 - **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures. <https://simpleflying.com/emirates-triples-summer-passengers/>
+- **[S38]** Emirates. [Release on airport innovations and the resumption of travel; headline not confirmed, possibly "Emirates carried 15.8 million passengers as the largest international airline in 2020"]. Emirates media centre, Sep 2021 (date not visible in the copy read). The original release behind S30 and S31. It was read by the author in a browser, because the site refuses automated access, and transcribed from the author's screenshot. It gives "more than 380,000 customers" for biometric boarding and ties the 568,000 figure to self-service kiosks. <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
 - **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read. <https://gulfnews.com/business/aviation/at-dubai-airport-your-face-is-your-boarding-pass-when-flying-emirates-1.500331626>
 
 ### The DWC decision

@@ -26,10 +26,10 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Source Quality
 
-**Source Registry**: 36 eligible (T1: 4 held privately | T2: 32 | T3: 0); 14 excluded (X01–X14)
+**Source Registry**: 37 eligible (T1: 4 held privately | T2: 33 | T3: 0); 14 excluded (X01–X14)
 **Storage**: public repo holds verbatim excerpts and citations; S01, S02, S05 and S06 full texts are in `sources/private/` (git-ignored)
 **Last Assessment**: 2026-12-14 r4 (`assess-sources-2026-12-14-r4.log`); evidence cross-check in `evidence-crosscheck-2026-12-14.md`
-**Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 13/36 = 36%, no cap (marginal). Historical usage figures found (Sep 2021); no enrolment or 2025-expansion data. All three kit minimums MET (T1 protagonist voice via private full texts of S01 and S02; no waiver).
+**Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 13/36 = 36% at r4; 13/37 = 35% after S38 (a company source) was added, no cap (marginal). Historical usage figures found (Sep 2021); no enrolment or 2025-expansion data. All three kit minimums MET (T1 protagonist voice via private full texts of S01 and S02; no waiver).
 
 ## Verification Debt
 

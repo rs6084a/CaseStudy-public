@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 4 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S01, S02, S05, S06) |
-| T2 — Partial | 32 | Verbatim excerpts with full citations in the public repo |
+| T2 — Partial | 33 | Verbatim excerpts with full citations in the public repo |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total eligible** | **36** | |
+| **Total eligible** | **37** | |
 | *Excluded* | *14* | *X01–X14: after the freeze date, undated, or unverifiable (see the end of this file)* |
 
 > **Storage policy (author decisions, 2026-12-14).** Public repository: **verbatim excerpts,
@@ -113,6 +113,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S35 | BU: SITA–Hamad International MoU · `news/2017-10-05_biometricupdate_sita-hamad-mou.md` | T2 | 2017-10-05 | Biometric Update | Justin Lee | INDEPENDENT · ⚑ **RESTATES** SITA/HIA announcement | Doha benchmark: 2016 biometric exit pilot; airport-led model. |
 | S36 | KT: UAE airports biometrics and passenger demand · `news/2025-10-07_khaleejtimes_uae-airports-biometrics-sita-survey.md` | T2 | 2025-10-07 | Khaleej Times | Sahim Salim | INDEPENDENT · **ORIGINAL** feature (uses SITA/IATA survey data) | DXB Red Carpet corridor ("six seconds"); Zayed 25 s to 7 s; SITA and IATA passenger-attitude statistics. |
 | S37 | GN: Emirates Dh85m biometrics (same day as S06) · `news/2025-11-03_gulfnews_emirates-biometrics-dh85m.md` | T2 | 2025-11-03 | Gulf News | Anupam Varma | INDEPENDENT outlet · ⚑ **REPRODUCES** S06 | Second copy of S06 (registration rules; temporary GDRFAD profile). Not independent confirmation. |
+| S38 | Emirates media-centre release on airport innovations (original of S30/S31) · `news/2021-09-06_emirates-release-airport-innovations-original.md` | T2 | 2021-09 (date not visible; S30/S31 dated 2021-09-06) | Emirates | Company | COMPANY · ORIGINAL | Added 2026-12-14 from the **author's screenshot** (emirates.com refuses automated access); transcribed by the AI from the image. Settles 380,000 = "customers" who "used biometric gates to board"; 568,000 = self-service kiosks, not biometrics. |
 
 ---
 
