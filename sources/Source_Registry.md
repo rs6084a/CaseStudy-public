@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 4 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S01, S02, S05, S06) |
-| T2 — Partial | 34 | Verbatim excerpts with full citations in the public repo |
+| T2 — Partial | 35 | Verbatim excerpts with full citations in the public repo |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total eligible** | **38** | |
+| **Total eligible** | **39** | |
 | *Excluded* | *14* | *X01–X14: after the freeze date, undated, or unverifiable (see the end of this file)* |
 
 > **Storage policy (author decisions, 2026-12-14).** Public repository: **verbatim excerpts,
@@ -115,6 +115,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S37 | GN: Emirates Dh85m biometrics (same day as S06) · `news/2025-11-03_gulfnews_emirates-biometrics-dh85m.md` | T2 | 2025-11-03 | Gulf News | Anupam Varma | INDEPENDENT outlet · ⚑ **REPRODUCES** S06 | Second copy of S06 (registration rules; temporary GDRFAD profile). Not independent confirmation. |
 | S38 | Emirates media-centre release on airport innovations (original of S30/S31) · `news/2021-09-06_emirates-release-airport-innovations-original.md` | T2 | 2021-09 (date not visible; S30/S31 dated 2021-09-06) | Emirates | Company | COMPANY · ORIGINAL | Added 2026-12-14 from the **author's screenshot** (emirates.com refuses automated access); transcribed by the AI from the image. Settles 380,000 = "customers" who "used biometric gates to board"; 568,000 = self-service kiosks, not biometrics. |
 | S39 | IATA Global Passenger Survey 2024 Highlights, pp. 14–15 · `reports/2024-10_iata_global-passenger-survey-2024-highlights.md` | T2 | 2024-10 (PDF created 2024-10-30) | IATA | IATA | INTERESTED (industry body) · ORIGINAL | Located by the author's ChatGPT research; fetched and verified by this session. 73% want biometrics instead of passports and boarding passes; 58% name data breaches as a concern; 46% used biometrics; N = 13,487. Primary source replacing the secondary 86% figure (S36) in the Main Case. |
+| S40 | IATA press release: 2025 industry financial outlook (2 Jun 2025) · `reports/2025-06-02_iata_industry-outlook-2025.md` | T2 | 2025-06-02 | IATA | Willie Walsh (quoted) | INTERESTED (industry body) · ORIGINAL | For the Technical Supplement: 2025 forecasts of revenue $979bn, net profit $36.0bn, 3.7% margin, $7.20 per passenger, 4.99bn travellers; Middle East 8.7% margin, highest per-passenger profit, capacity limited by aircraft delivery delays. Forecasts, not results. |
 
 ---
 
@@ -124,7 +125,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|-----------|--------------|------------|----------|
 | S12 | "UAE: Mass Surveillance Threatens Rights, COP28 Outcome" | T2 | 2023-11-30 | Human Rights Watch | INDEPENDENT (advocacy position) · **ORIGINAL** | `reports/2023-11-30_hrw_uae-mass-surveillance-cop28.md` | Critical view: face and iris capture at DXB smart gates (GDRFA); Oyoon camera network. Not about Emirates' own system. |
 | S13 | IDEMIA Public Security and GDRFA DWC MoU | T2 | 2024-12-11 | IDEMIA | INTERESTED (vendor's own deal) | `reports/2024-12-11_idemia_gdrfa-dwc-mou.md` | GDRFA, not Emirates, partners on DWC biometrics; "five to seven years". |
-| S14 | SITA biometrics white paper | T2 | c. 2025-10 | SITA | INTERESTED (sells airport biometrics) | `reports/2025-10_sita-biometrics-white-paper.md` | By 2026, >50% of airports and 70% of airlines plan biometrics (SITA); One ID and ICAO DTC; IATA 2023 survey 75%. |
+| S14 | SITA biometrics white paper | T2 | c. 2025-10 | SITA | INTERESTED (sells airport biometrics) | `reports/2025-10_sita-biometrics-white-paper.md` | By 2026, >50% of airports and 70% of airlines plan biometrics (SITA); One ID and ICAO DTC; IATA 2023 survey 75%. Excerpts added 2026-12-14 for the Supplement: enrolment token, 1:1 matching, liveness, interoperability claim, algorithm-bias concern. |
 | S19 | IATA press release: Recommended Practice on Digitalization of Admissibility | T2 | 2022-12-06 | IATA | INTERESTED (trade association promoting its standard; Emirates is a member) | `reports/2022-12-06_iata_digitalization-of-admissibility.md` | **Verified historical standard:** RP on Digitalization of Admissibility *released* Dec 2022 under One ID; passenger data control; interoperable with ICAO DTC; manual opt-out kept. |
 | S20 | IATA press release: Hong Kong–Tokyo fully digital travel proof of concept | T2 | 2024-10-30 | IATA | INTERESTED (as S19) | `reports/2024-10-30_iata_digital-identity-poc.md` | "One ID standards already in place" (Oct 2024); interoperability across wallets and issuers; manual processing retained. |
 

@@ -42,3 +42,9 @@ items:
     source_needed: "Manual comparison with the emirates.com media-centre pages (refused automated access)"
     status: unverified
     date_added: "2026-12-14"
+  - claim: "General definitions marked † in the Supplement (biometrics, verification 1:1, identification 1:N, liveness detection, ePassport, DTC description, ORAT description), and the 1:1 / 1:N distinction in section 2"
+    document: "Technical Supplement (sections 2 and 6)"
+    source_needed: "A pre-freeze technical reference (e.g. a standards body or government biometrics explainer) confirming each definition; written by the AI from general knowledge and marked † in the text"
+    status: unverified
+    date_added: "2026-12-14"
+

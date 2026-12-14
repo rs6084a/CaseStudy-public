@@ -34,3 +34,42 @@ The two main global initiatives, supported by many providers, are IATA’s One I
 […]
 
 IATA’s 2023 Global Passenger Survey reported that fully 75% of passengers said they preferred to use biometric data over traditional passports and boarding passes.
+
+[…]
+
+> **Added 2026-12-14** (for the Technical Supplement), from the same PDF, pp. 9–10 and 12, 31 and 33. Line breaks from the PDF columns are joined with spaces; wording unchanged.
+
+Concerns have been voiced over the historical accuracy of biometric algorithms, and the potential for built-in biases – particularly concerning passengers of different ethnicities or ages.
+
+[…]
+
+It needs to be integrated with existing systems, hardware and operational processes. It also needs to comply with local regulations and legislation.
+
+[…]
+
+But algorithms have improved dramatically in the past decade, with a 20-fold accuracy improvement between 2014 and 2018 alone.
+
+[…]
+
+Biometrically enabled travel is made possible by the creation of a secure, encrypted digital token.
+
+After enrolling, the passenger can then use their face as their identity at each touch point through the airport, without needing to show travel documents – either paper or on their mobile.
+
+This token is created at enrolment by combining a passenger’s ID, biometric, and itinerary – a process that takes only a few seconds.
+
+[…]
+
+Once the facial scan is matched successfully with the stored biometrics in the official identity document (such as an ePassport), a unique secure digital travel ID is created.
+
+[…]
+
+This means these travel tokens are not only accepted for use at a single airport but can be used at any additional airport along the passenger journey where Smart Path exists.
+
+[…]
+
+Capture A live selfie with facial liveness detection.
+
+[…]
+
+Match The selfie to the ID image with industry-leading 1:1 accuracy.
+

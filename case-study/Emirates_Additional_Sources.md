@@ -10,23 +10,16 @@
 
 ## How to Use This Document
 
-This file is the evidence base for the main case and the technical supplement. It contains four exhibits:
+This file is the evidence base for the main case and the technical supplement. It contains four exhibits: a sourced data table, attributed quotations organized by theme, a chronological timeline and an annotated bibliography. Bracketed codes such as [S06] refer to Exhibit 4 and to `sources/Source_Registry.md`; each points to a verbatim excerpt file in the repository.
 
-1. a sourced data table;
-2. attributed quotations, organized by theme;
-3. a chronological timeline;
-4. an annotated bibliography.
+Conventions:
 
-Bracketed codes such as [S06] refer to entries in the annotated bibliography (Exhibit 4) and to `sources/Source_Registry.md`. Each code points to a verbatim excerpt file in the repository.
+- **Quotation marks mean the speaker's published words,** copied from the excerpt file named. Square brackets mark a correction; an ellipsis (…) marks an omission within one passage. Paraphrase is never placed in quotation marks.
+- **Company figures are labelled as such.** Every number about Emirates' biometric program comes from Emirates or its government partner, Dubai's General Directorate of Residency and Foreigners Affairs (GDRFA). No independent audit or measurement was found.
+- **Coverage type is stated.** Articles that restate a release are marked ⚑; two copies of one release corroborate its wording, not its claims.
+- **Facts are separated from interpretation.** Exhibits 1–3 report what sources say; *What the Evidence Does Not Show* identifies gaps.
 
-Four conventions apply throughout:
-
-- **Quotation marks mean the speaker's published words.** Each quotation is copied from the excerpt file named. Square brackets mark an editorial correction; an ellipsis (…) marks an omission within a single passage. Where a publication paraphrased a speaker, the paraphrase is reported without quotation marks.
-- **Company figures are labelled as company figures.** Every number about Emirates' biometric program comes from Emirates or its government partner, the General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). No independent audit, survey or measurement of the program was found.
-- **Coverage type is stated.** Several newspaper articles restate press releases (marked ⚑ in Exhibit 4). Two copies of one release corroborate its wording, not its claims.
-- **Facts are separated from interpretation.** Exhibits 1–3 report what sources say. The closing section, *What the Evidence Does Not Show*, identifies gaps. Neither section speculates about decisions Emirates or Adel Al Redha had not announced by the freeze date.
-
-Agency names vary across sources. GDRFA has also been published as GDRFAD, and in 2025 as the "General Directorate of Identity and Foreigners Affairs – Dubai." These names refer to the same Dubai immigration authority.
+GDRFA also appears as GDRFAD and, in 2025, as the "General Directorate of Identity and Foreigners Affairs – Dubai." All refer to the same authority.
 
 ---
 
@@ -92,7 +85,7 @@ The 2018 gate counts differ between February (127) and December (122). The sourc
 | DXB passengers, 2023 | 86.9 million | S16 |
 | Distance from DXB to DWC | About 45 km | S16 |
 
-The opening date varies with the speaker and the definition: 2032 for phase 1, 2033 for the terminal opening, and 2034 in Gulf News's paraphrase. The case should name the source each time rather than pick one date.
+Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gulf News's paraphrase). Name the source each time.
 
 ### 1E. Benchmarks and passenger attitudes
 
@@ -106,17 +99,28 @@ The opening date varies with the speaker and the definition: 2032 for phase 1, 2
 | Biometric users worldwide (SITA, cited by Khaleej Times) | 155 million today; projected 1.27 billion by 2029 | S36 |
 | Travellers who have never used biometrics (SITA) | Down from 41% to 31% in a year | S36 |
 | Passengers who want to use biometric data instead of passports and boarding passes (IATA 2024 Global Passenger Survey, N = 13,487) | 73% | S39 |
-| Passengers naming "Data breaches" among their biggest concerns about biometrics (same survey) | 58% | S39 |
+| Passengers naming "Data breaches" among their biggest concerns about biometrics (same survey) | 58%; lack of information on data use 43% | S39 |
+| Passengers who used biometrics at the airport in 2024 (same survey) | 46% | S39 |
+| Biometric algorithm accuracy (SITA claim) | "20-fold accuracy improvement between 2014 and 2018" | S14 |
 | Travellers willing to share information to speed up immigration | 86% (per Khaleej Times; IATA's own deck, S39 p. 13, gives 86% for obtaining a visa before travel, so not used); 83% (IATA, 2022) | S36, S19 |
 | Industry plans (SITA) | "By 2026, over 50% of airports plan to implement biometrics at check-in and bag drop and 70% of airlines expect to have biometric ID management in place" | S14 |
 
 The attitude data are global vendor and industry-association figures. None measures Emirates passengers.
 
+### 1F. Airline industry economics (IATA forecast for 2025, published 2 June 2025)
+
+| Metric | Value | Source |
+|---|---|---|
+| Industry revenue; net profit; net margin | $979 billion; $36.0 billion; 3.7% | S40 |
+| Net profit per passenger (per segment) | $7.20 | S40 |
+| Travellers | 4.99 billion | S40 |
+| Middle East carriers: net margin; profit per passenger | 8.7% (highest of any region); $27.2 | S40 |
+
 ---
 
 ## Exhibit 2: Attributed Quotations by Theme
 
-Al Redha's title changed over the period. The sources give him as Executive Vice President and Chief Operations Officer in 2017–2018, Chief Operating Officer in 2020–2023, and Deputy President and Chief Operating Officer in 2024–2025.
+Al Redha's titles: Executive Vice President and Chief Operations Officer (2017–2018), Chief Operating Officer (2020–2023), Deputy President and Chief Operating Officer (2024–2025).
 
 ### Theme A: Why Emirates invests in biometrics, in Al Redha's words
 
@@ -129,7 +133,7 @@ On the pandemic rationale, at the October 2020 launch (company release) [S28]:
 On the 2025 expansion (company release, 3 November 2025) [S06]:
 > "With our latest Biometrics Path development, Emirates has invested in further innovations to enhance the customer travel experience, providing remarkable speed, efficiency, and accuracy at Terminal 3 in Dubai International Airport."
 
-In a November 2020 interview, Simple Flying reported **in paraphrase** that Al Redha said many passengers view the process as more efficient and faster [S03]. The same article reported that Emirates chose Vision-Box after trials. Neither statement is a direct quotation.
+Simple Flying reported **in paraphrase** (November 2020) that Al Redha said many passengers find the process faster, and that Emirates chose Vision-Box after trials [S03].
 
 ### Theme B: Partnership with government, and the cost of change
 
@@ -164,7 +168,7 @@ Al Redha, ForsaTEK fireside chat, 23 June 2025 [S02]:
 
 > "When you walk through the immigration, you might be walking through a ring. You will not need to present your passport and you will not even see an attendant."
 
-*Interpretive caution:* "(DXB)" and "(Al Maktoum)" appear inside the quotation marks as printed and are probably the reporter's insertions. The word "system" could refer to the whole operation or to its technology. None of the 2025 statements says whether biometric equipment or customer enrolments at DXB will carry over to DWC.
+*Interpretive caution:* "(DXB)" and "(Al Maktoum)" appear inside the quotation marks as printed and are probably the reporter's insertions. None of the 2025 statements says whether biometric equipment or customer enrolments at DXB will carry over to DWC.
 
 Sheikh Ahmed bin Saeed Al Maktoum, Chairman and Chief Executive, Emirates Airline and Group, 7 May 2024 [S08]:
 > "It will happen in one go. I think you will wake up one day with the terminal open and tested, and you will see your Emirates flights from Dubai Al Maktoum."
@@ -256,13 +260,13 @@ David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36
 | Oct 2025 | SITA white paper; Khaleej Times on UAE airport biometrics and the DXB Red Carpet corridor | S14, S36 |
 | **3 Nov 2025** | **Emirates announces AED 85 million for 200+ biometric cameras in Terminal 3 (case freeze date)** | S06, S37 |
 
-The program's start date depends on the source. It is 2017 for the collaboration (S21, S06), 2018 for trials (S25), 2019 for testing (S30) and 2020 for the launch (S28). Each date measures something different.
+The start date depends on the milestone: 2017 for collaboration (S21, S06), 2018 for trials (S25), 2019 for testing (S38) and 2020 for launch (S28).
 
 ---
 
 ## Exhibit 4: Annotated Bibliography
 
-Format: speaker or author, "title," publication, date, a brief description, then the URL read. All URLs were accessed on 14 December 2026. ⚑ marks a restatement or reproduction of a release, which does not count as independent confirmation. Where a press release was read on the Dubai Media Office site, the emirates.com original could not be opened automatically.
+Format: author, "title," publication, date, description, URL (all accessed 14 December 2026). ⚑ marks a restatement of a release, not independent confirmation. Releases read on the Dubai Media Office site are copies; the emirates.com originals could not be opened automatically.
 
 ### Protagonist appearances and interviews
 
@@ -312,6 +316,7 @@ Format: speaker or author, "title," publication, date, a brief description, then
 - **[S19]** IATA. "Arriving at the Airport 'Ready to Fly' is Closer to Reality with New Industry Standards." 6 Dec 2022. Industry body. <https://www.iata.org/en/pressroom/2022-releases/2022-12-06-05/>
 - **[S20]** IATA. Release on the Hong Kong–Tokyo fully digital travel proof of concept. 30 Oct 2024. Industry body. The title is descriptive and must be confirmed before citing. <https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/>
 - **[S39]** IATA. "IATA Global Passenger Survey 2024 Highlights." Oct 2024. Industry body (INTERESTED). Pages 14–15: biometric preference and concerns; N = 13,487. Located by the author's ChatGPT research. <https://www.iata.org/contentassets/43e93463336d4fadae5c474d2874aa46/gps-2024-highlights.pdf>
+- **[S40]** IATA. "Airline Profitability to Strengthen Slightly in 2025 Despite Headwinds." Press release, 2 Jun 2025. Industry body (INTERESTED). 2025 forecasts used in the Supplement. <https://www.iata.org/en/pressroom/2025-releases/2025-06-02-01/>
 - **[S33]** Kamel, Deena. "Biometric technology introduced at Abu Dhabi's new airport terminal." *The National*, 28 Nov 2023. Original reporting from a media tour. <https://www.thenationalnews.com/business/aviation/2023/11/28/biometrics-technology-makes-flying-a-breeze-at-abu-dhabis-new-airport-terminal/>
 - **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates a government announcement. <https://www.thenationalnews.com/business/aviation/2024/07/21/abu-dhabi-to-roll-out-smart-travel-at-zayed-airport-without-need-for-travel-documents/>
 - **[S35]** Lee, Justin. "SITA, Hamad International Airport to trial biometric passenger processing solutions." *Biometric Update*, 5 Oct 2017. ⚑ Restates a SITA and HIA announcement. <https://www.biometricupdate.com/201710/sita-hamad-international-airport-to-trial-biometric-passenger-processing-solutions>
@@ -323,9 +328,9 @@ Format: speaker or author, "title," publication, date, a brief description, then
 
 ## What the Evidence Does Not Show (as of 3 November 2025)
 
-1. **Enrolment or adoption of the 2025 expansion.** The only usage figures (September 2021) describe the earlier, roughly 30-camera system.
+1. **Enrolment or adoption of the 2025 expansion.** The only usage figures found (September 2021) describe the earlier, roughly 30-camera system.
 2. **Measured outcomes.** Processing-time reductions are claims or targets. No baseline, audit or return-on-investment figure was published.
-3. **Transfer to DWC.** No source states whether DXB equipment or customer enrolments will be reused. The 2025 release ties registration to the GDRFA database rather than to Terminal 3 hardware, but says nothing about DWC. Al Redha's "completely independent" remark does not mention biometrics.
+3. **Transfer to DWC.** No source states whether DXB equipment or enrolments will be reused. The 2025 release ties registration to the GDRFA database, not Terminal 3 hardware, but is silent on DWC. Al Redha's "completely independent" remark does not mention biometrics.
 4. **The 2025 vendor.** It is unnamed. Vision-Box is named, in paraphrase, only for the 2020 system.
 5. **Legal basis.** No pre-freeze legal analysis of airline use of GDRFA biometric data was found.
 6. **Passenger and staff voices.** None were found beyond global surveys and company paraphrase.
