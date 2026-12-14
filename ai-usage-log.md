@@ -44,18 +44,38 @@ the starter-kit template, and no case work has been done yet.
 | ~21:10 | Created this log | Asked the AI to create `ai-usage-log.md`, add today's entry, keep it updated through the session, and summarize at the end. | Created this file, using the structure suggested in the quickstart's "running log" prompt. | Author to review the format and say if the course expects a different one. |
 | ~21:15 | First save to GitHub | No prompt from the author. A session hook asked for untracked files to be committed and pushed. | Committed `ai-usage-log.md` on a new branch, `claude/ai-usage-log`, and pushed it to GitHub. `main` is unchanged. | Author to decide whether to merge this branch into `main` (via a pull request) or have later work pushed straight to `main`. |
 | ~21:20 | Attribution resolved | "Professor Silverman is my instructor, and Leif Ulstrup is the starter kit's author. Please mark the attribution issue as resolved. Commit and push ai-usage-log.md…" | Updated the attribution row and the flagged-issues list, then committed and pushed this file. | **Author verified:** the kit's authorship versus the course instructor. Next step: the author is choosing the case company. The AI is waiting for that choice before running setup. |
+| ~21:30 | Merged log into `main` | "Please merge the branch claude/ai-usage-log into main, preserving all commits. Confirm that the AI usage log is saved on main." | Fast-forwarded `main` to `cd6a39e`, so all three log commits are kept with no merge commit, and pushed. Confirmed through the GitHub API that `main` on GitHub points to `cd6a39e` and that its copy of `ai-usage-log.md` matches the local file byte for byte. | Merge chosen by the author. |
+| ~21:35 | **Topic selected and scouted** | "Run /scout-case for Emirates Airlines, focusing on its biometric digital transformation at Dubai International Airport. Evaluate Adel Al Redha as the protagonist, available financial data, executive interviews, independent sources and strategic challenges… Wait for my approval before drafting." | Ran the `scout-case` procedure with about 10 web searches. Wrote `scouting-report-2026-12-14.md` with scores (Depth 2, Breadth 3, Reliability 3, Completeness 3, Tension 4), verdict **VIABLE WITH WORK**, two candidate framings, risks, and a 10-item starter source list. | **Author decision:** Emirates DXB biometrics, with Al Redha as protagonist. Scouting results are *estimates*; nothing has been checked against primary documents yet. |
 
 ### Where AI helped
 
 - It found the kit's real authorship and version quickly from metadata files
   (`CITATION.cff`, `LICENSE`, `TEMPLATE_VERSION`), which a skim of the README would miss.
 - It confirmed the project state (an unstarted template) so we know where the workflow begins.
+- Scouting turned up useful leads quickly: the AED 85m November 2025 rollout, the
+  DXB-to-DWC move timeline (and a conflict over it between officials), and IATA One ID
+  guidance that discourages location-only biometric enrolment. Together these suggest a
+  real strategic tension.
 
 ### Issues flagged by the AI (for the author's judgment)
 
 - ~~The kit's credited author (Leif Ulstrup) does not match the description in the request
   ("Professor Silverman's kit").~~ **Resolved:** Professor Silverman is the instructor and
   Leif Ulstrup is the kit's author (author's clarification, Session 1).
+- **Scouting limits the author should know about:**
+  - The search tool returns *summaries* of web pages, not full text. No source has
+    been opened and read in full, so dates, titles and figures in the scouting report
+    are as reported and must be checked when sources are added.
+  - Al Redha's voice on biometrics comes mostly from Emirates press releases. Only one
+    actual interview (around 2020) touches the topic.
+  - No enrolment or adoption figures for Emirates' system were found. Processing-time
+    figures found online refer to GDRFA border gates or come from unreliable blogs, so
+    the AI excluded them.
+  - The critical sources (HRW, IFEX, Euronews) cover UAE surveillance generally, not
+    Emirates' system specifically.
+  - The framing ("investing in an airport you are leaving") is the AI's synthesis.
+    Al Redha has not been found linking biometrics to the DWC move himself, so the
+    author must decide whether that link is his dilemma or the student's analysis.
 - `README.md` calls `VERIFICATION_PLEDGE.md` a required deliverable and `READING_A_CASE.md`
   required reading before drafting. Both are still to do.
 
