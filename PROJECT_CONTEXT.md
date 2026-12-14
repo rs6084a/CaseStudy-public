@@ -16,7 +16,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Writing. Additional Sources and Main Case drafted (2026-12-14); **All three documents drafted. Next: independent verification by a fresh session (prompt in `verification-handoff-prompt.md`), then disclaimers, pledge, export. Verification debt: items 1–4 open (author to confirm), item 5 resolved.**
+**Phase**: Writing. Additional Sources and Main Case drafted (2026-12-14); **All three documents drafted. Next: independent verification by a fresh session (prompt in `verification-handoff-prompt.md`), then disclaimers, pledge, export. Verification debt: item 1 resolved (claim removed by the author), item 5 resolved; items 2–4 carry AI-assisted (ChatGPT) confirmation but stay open for the author's personal check.**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
 - [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,795 words by `wc -w` (3,170 excluding tables), URLs added per the professor's instructions (`case-study/Emirates_Additional_Sources.md`); awaiting author review

@@ -11,7 +11,10 @@ You are the **independent verifier** for an MBA case study package in this repos
 1. Read `AGENTS.md`, especially *Who Verifies*, *Verify a frozen tree, and re-verify after fixing* and *A Check That Cannot Run Must Say So*. Then read `.claude/skills/verify-all.md` and the skills it calls.
 2. Run `git log -1 --format='%H %s'` on `main` and record the commit SHA in your report header. Verify exactly that commit.
 3. **Freeze the tree.** Record the word count (`wc -w`) of every file in `case-study/` in your report header. Re-check the counts at the end. If any changed, declare the report void and say so.
-4. **Do not edit** any document, source file, registry, log or `verification-debt.yaml`. **Do not close verification-debt items**: the author closes items 1–4 personally. Item 5 was closed by the authoring session; re-check it.
+4. **Do not edit** any document, source file, registry, log or `verification-debt.yaml`. **Do not close verification-debt items.** Their status:
+   - Item 1 was resolved by the author removing the claim.
+   - Items 2–4 carry AI-assisted (ChatGPT) verification notes but stay open for the author's personal confirmation. Treat those notes as leads to re-check, not as evidence.
+   - Item 5 was closed by the authoring session; re-check it.
 
 ## 2. What is in the package
 
@@ -24,7 +27,8 @@ You are the **independent verifier** for an MBA case study package in this repos
 
 **Known limits you must account for (report them; do not work around them silently):**
 - Full texts of S01, S02, S05 and S06 are held privately by the author in `sources/private/`, which is git-ignored and **not in your clone**. Verify those sources against their public excerpt files and, where the network allows, the live URL. Say which method you used for each.
-- S38 was transcribed by the authoring session from the author's screenshot of emirates.com (not in the repo). emirates.com refuses automated access. Treat S38 as unverified unless you can read the page.
+- S38 was transcribed by the authoring session from the author's screenshot of emirates.com (not in the repo). Its headline and date (6 Sep 2021) come from the author's ChatGPT cross-check. emirates.com refuses automated access, so treat S38 as unverified unless you can read the page.
+- The headlines of S16, S20 and S38 and the comparison of the Dubai Media Office copies (S05, S06, S28, S32) with the emirates.com originals were checked by ChatGPT via the author, not by a human and not by you. Re-check them where you can.
 - The session network allows only certain hosts. If a URL cannot be fetched, report it as **NOT RUN** for that item, never as passed.
 
 ## 3. Checks to run
@@ -40,8 +44,9 @@ Report every check as **PASSED**, **FOUND n ISSUES** or **NOT RUN (reason)**, wi
    Watch S01 (a GDRFA official's quotation must not be given to Al Redha), S03 and S04 (mostly paraphrase), and S36 (its "86%" description conflicts with S39).
 2. **Numbers.** Check every figure against its source, including the units and what each figure measures. Recompute the derived figures:
    - 0.61% (AED 85m ÷ AED 14.0bn);
-   - 72% ((25−7)/25);
-   - AED 425,000 per camera (Additional Sources only).
+   - 72% ((25−7)/25).
+
+   The earlier AED 425,000 per-camera figure was removed by the author; confirm it no longer appears anywhere.
 
    Check that the 2021 usage figures (S38/S30/S31) are described as historical usage, not current adoption.
 3. **Freeze date.** No source, fact or event dated after 3 November 2025 may appear. Check the date of every cited source in the registry.

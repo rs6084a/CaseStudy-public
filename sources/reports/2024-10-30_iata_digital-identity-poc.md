@@ -1,4 +1,4 @@
-# S20 — IATA press release on the fully digital travel proof of concept (Hong Kong–Tokyo)
+# S20 — Fully Digital Travel Experience Closer to Reality
 
 | Field | Value |
 |---|---|
@@ -19,7 +19,7 @@
 ## Notes for use
 
 - Supports: "One ID standards already in place" as of Oct 2024; interoperability across wallets and credential issuers; manual processing kept for those who prefer it.
-- The page title line was not captured in the extracted text; the title here is descriptive. Confirm the exact headline before citing.
+- The page title line was not captured in the extracted text. Headline "Fully Digital Travel Experience Closer to Reality". Headline and date confirmed 2026-12-14 by the author's AI-assisted check (ChatGPT) against the original; not yet personally confirmed by the author (verification-debt item 3).
 - The effective date of RP 1701o (Contactless Travel) is NOT stated here; it remains unsupported by a pre-freeze source and is excluded.
 
 ## Excerpts

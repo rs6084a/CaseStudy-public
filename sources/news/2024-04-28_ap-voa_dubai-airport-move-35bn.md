@@ -19,7 +19,7 @@
 ## Notes for use
 
 - International independent coverage of the DWC decision (not of the biometric programme).
-- The AP headline was not captured from the page text; the title here follows the VOA URL slug. Confirm against the page before citing.
+- The AP headline was not captured from the page text; the title here follows the VOA URL slug. Headline and date confirmed 2026-12-14 by the author's AI-assisted check (ChatGPT) against the original; not yet personally confirmed by the author (verification-debt item 3).
 
 ## Excerpts
 

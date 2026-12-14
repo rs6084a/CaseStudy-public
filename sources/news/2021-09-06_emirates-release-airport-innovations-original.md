@@ -1,11 +1,11 @@
-# S38 — Emirates media centre release on airport innovations (original of S30/S31)
+# S38 — Emirates carried 15.8 million passengers as the largest international airline in 2020 (original of S30/S31)
 
 | Field | Value |
 |---|---|
 | Registry ID | S38 |
 | Publisher | Emirates (emirates.com media centre) |
 | Author / speaker | Emirates (company release) |
-| Published | September 2021. The date is not visible in the author's screenshot; S30 and S31, which reproduce it, are dated 6 Sep 2021 |
+| Published | 2021-09-06 (date and headline confirmed by the author's AI-assisted check, 2026-12-14; not visible in the author's screenshot) |
 | URL (read) | https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/ |
 | Accessed | 2026-12-14 (by the author, in Safari) |
 | Type | Company press release |
