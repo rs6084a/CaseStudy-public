@@ -3,7 +3,7 @@
 **Main Case Narrative**
 Author: Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026
 Case date: 3 November 2025. Events after this date are not included.
-Status: DRAFT IN PROGRESS. Sections 1–4 revised after the author's review; section 5 drafted and awaiting review.
+Status: DRAFT IN PROGRESS. Sections 1–5 reviewed by the author; section 6 drafted and awaiting review.
 
 *Reading conventions: bracketed codes such as [S06] refer to the numbered sources in the Additional Sources document, and the factual statements in each paragraph come from the sources cited there. Interpretation and calculations are the case author's own and are worded as such (for example, *by this case's calculation* or *the remarks leave open*).*
 
@@ -68,3 +68,11 @@ The government's preparations for DWC are moving on their own track. In December
 Officials have been open about the uncertainty. In May 2025, Khalifa Al Zaffin of Dubai Aviation City Corporation said: "We are looking forward to be a borderless airport where people can move through without customs and immigration." He added: "That is the plan. How much of it we do at the test stage and how much we do at the later stages remains to be seen" [S10]. Sheikh Ahmed described the move as complex, involving more than 100 airlines as well as regulators [S09].
 
 With the first phase of DWC due by 2032 [S10], Emirates has several more years at DXB while the government and its suppliers design the new airport's systems. In this case's reading, that creates two risks the airline cannot yet measure: equipment at DXB that may not fit those systems, and slower service at DXB if it waits.
+
+## Competitors and Industry Signals
+
+The clearest comparison is in Abu Dhabi, where Abu Dhabi Airports and Etihad Airways installed biometric systems when the new terminal at Zayed International opened in November 2023 [S34]. There, enrolment is automatic for UAE nationals and residents and for any traveller who had passed through a UAE airport in the previous seven years [S33]. From July 2024, departing passengers needed no prior registration, and the airport's chief information officer, Andrew Murphy, said: "By 2025, we aim to expand these systems across all security and operations touchpoints and other airlines" [S34]. Qatar's Hamad International Airport piloted biometric exit checks in 2016 [S35]; this case found no pre-freeze source on Qatar Airways' own plans.
+
+A 2025 paper by SITA, which sells this technology, said "70% of airlines expect to have biometric ID management in place" by 2026, and that the industry is aware "of the long-term costs of not doing so" [S14].
+
+In this case's reading, the models trade off differently. Automatic enrolment removes the sign-up step that limits an opt-in service, but it relies on government records, and the sources do not say how consent works there. Emirates' opt-in model makes consent explicit but leaves use dependent on sign-ups. For the DXB decision, rivals raise the cost of standing still, yet Abu Dhabi also shows a terminal designed around biometrics from the start, which is what Al Redha described for DWC [S02].
