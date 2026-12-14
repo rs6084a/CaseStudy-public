@@ -39,10 +39,11 @@ the starter-kit template, and no case work has been done yet.
 | Time (UTC) | Action | Key prompt (paraphrased unless quoted) | AI contribution | Author correction / verification |
 |---|---|---|---|---|
 | ~21:00 | Repository setup | "Clone the repository rs6084a/CaseStudy into this session." | Attached the GitHub repo to the cloud session and made a shallow clone to `/home/user/casestudy` at commit `95e9d57` ("Initial commit"). Registered the repo so its `CLAUDE.md` instructions load automatically. | None needed. The clone worked on the first try. |
-| ~21:05 | Repository inventory | "List all the files and folders in my CaseStudy repository and confirm whether it contains Professor Silverman's Agentic AI Case Study Starter Kit." | Listed every file and folder. Confirmed the repo is the **Agentic AI Case Study Development Starter Kit v4.5.0**, a fresh copy: `case-study/` and the `sources/` subfolders are empty, and `case-config.yaml` is not filled in yet. | **Open item (attribution).** `CITATION.cff` and `LICENSE` credit the kit to **Leif Ulstrup**, developed for ITEC-617 at American University's Kogod School of Business. "Rob Silverman" appears only as a beginner tester of v3.0.0. So the AI could **not** confirm the description "Professor Silverman's kit" from the files. Author to confirm against the course materials (Canvas / Assignment PDF). |
+| ~21:05 | Repository inventory | "List all the files and folders in my CaseStudy repository and confirm whether it contains Professor Silverman's Agentic AI Case Study Starter Kit." | Listed every file and folder. Confirmed the repo is the **Agentic AI Case Study Development Starter Kit v4.5.0**, a fresh copy: `case-study/` and the `sources/` subfolders are empty, and `case-config.yaml` is not filled in yet. | **Resolved by the author (attribution).** The AI found that `CITATION.cff` and `LICENSE` credit the kit to **Leif Ulstrup** (built for ITEC-617 at American University's Kogod School of Business), not to Professor Silverman, and flagged this rather than confirming the request's wording. The author clarified that **Professor Silverman is the course instructor** and **Leif Ulstrup is the kit's author**. No discrepancy remains. |
 | ~21:10 | Orientation | "Please read README.md and CLAUDE.md so you understand the project structure and your role." | Read `README.md`, `CLAUDE.md` and `AGENTS.md`. Main points: the AI acts as an assistant and the author stays accountable; the AI hands judgment calls back to the author; it logs unsourced claims in `verification-debt.yaml`; it follows the strict quotation rules; documents are written in the order set by `documents.required` in `case-config.yaml`; and a self-review is disclosed as such. | None yet. |
 | ~21:10 | Created this log | Asked the AI to create `ai-usage-log.md`, add today's entry, keep it updated through the session, and summarize at the end. | Created this file, using the structure suggested in the quickstart's "running log" prompt. | Author to review the format and say if the course expects a different one. |
 | ~21:15 | First save to GitHub | No prompt from the author. A session hook asked for untracked files to be committed and pushed. | Committed `ai-usage-log.md` on a new branch, `claude/ai-usage-log`, and pushed it to GitHub. `main` is unchanged. | Author to decide whether to merge this branch into `main` (via a pull request) or have later work pushed straight to `main`. |
+| ~21:20 | Attribution resolved | "Professor Silverman is my instructor, and Leif Ulstrup is the starter kit's author. Please mark the attribution issue as resolved. Commit and push ai-usage-log.md…" | Updated the attribution row and the flagged-issues list, then committed and pushed this file. | **Author verified:** the kit's authorship versus the course instructor. Next step: the author is choosing the case company. The AI is waiting for that choice before running setup. |
 
 ### Where AI helped
 
@@ -52,8 +53,9 @@ the starter-kit template, and no case work has been done yet.
 
 ### Issues flagged by the AI (for the author's judgment)
 
-- The kit's credited author (Leif Ulstrup) does not match the description in the request
-  ("Professor Silverman's kit"). Not yet resolved.
+- ~~The kit's credited author (Leif Ulstrup) does not match the description in the request
+  ("Professor Silverman's kit").~~ **Resolved:** Professor Silverman is the instructor and
+  Leif Ulstrup is the kit's author (author's clarification, Session 1).
 - `README.md` calls `VERIFICATION_PLEDGE.md` a required deliverable and `READING_A_CASE.md`
   required reading before drafting. Both are still to do.
 
