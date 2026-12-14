@@ -46,6 +46,9 @@ the starter-kit template, and no case work has been done yet.
 | ~21:20 | Attribution resolved | "Professor Silverman is my instructor, and Leif Ulstrup is the starter kit's author. Please mark the attribution issue as resolved. Commit and push ai-usage-log.md…" | Updated the attribution row and the flagged-issues list, then committed and pushed this file. | **Author verified:** the kit's authorship versus the course instructor. Next step: the author is choosing the case company. The AI is waiting for that choice before running setup. |
 | ~21:30 | Merged log into `main` | "Please merge the branch claude/ai-usage-log into main, preserving all commits. Confirm that the AI usage log is saved on main." | Fast-forwarded `main` to `cd6a39e`, so all three log commits are kept with no merge commit, and pushed. Confirmed through the GitHub API that `main` on GitHub points to `cd6a39e` and that its copy of `ai-usage-log.md` matches the local file byte for byte. | Merge chosen by the author. |
 | ~21:35 | **Topic selected and scouted** | "Run /scout-case for Emirates Airlines, focusing on its biometric digital transformation at Dubai International Airport. Evaluate Adel Al Redha as the protagonist, available financial data, executive interviews, independent sources and strategic challenges… Wait for my approval before drafting." | Ran the `scout-case` procedure with about 10 web searches. Wrote `scouting-report-2026-12-14.md` with scores (Depth 2, Breadth 3, Reliability 3, Completeness 3, Tension 4), verdict **VIABLE WITH WORK**, two candidate framings, risks, and a 10-item starter source list. | **Author decision:** Emirates DXB biometrics, with Al Redha as protagonist. Scouting results are *estimates*; nothing has been checked against primary documents yet. |
+| ~21:45 | **Research to close the gaps (Framing B)** | "Let's proceed with Framing B and close the research gaps before running /setup-case. Focus on whether Emirates should continue investing in biometric technology at Dubai International Airport given its planned relocation to Al Maktoum International Airport… Clearly distinguish verified facts from our strategic interpretation. Avoid attributing undocumented opinions or decisions to the protagonist…" | Ran 8 more web searches. Delegated full-page reads to 6 helper agents, which **all failed** because the session's network blocked news sites (recorded as NOT RUN, nothing substituted). With the author's approval, created a personal environment, "CaseStudy research", allowing 20 named sites. Then fetched and read **22 sources in full** and wrote `research-brief-2026-12-14.md`, which separates verified facts (section 2) from AI interpretation (section 5). | **Author approved** the network change. **Author's framing:** B. Brief not yet reviewed by the author. |
+| ~22:10 | Automated quotation check | (No prompt. The AI checked its own brief.) | Wrote a script to trace every quotation in the brief to the fetched page text. **The first version was broken:** it matched across separate quotations and reported 73 of 95 spans "not found". The AI fixed the script rather than the brief. Second run: 52 quotations examined, 50 found verbatim, 2 false matches across separate quotations, and 1 title differing only in capitalisation (corrected). | **Self-check only:** the author and the verifier are the same AI session. |
+| ~22:15 | Corrected the scouting report | — | Added a correction notice to the top of `scouting-report-2026-12-14.md`, leaving the original errors visible rather than silently rewriting them. | See "Corrections" below. |
 
 ### Where AI helped
 
@@ -56,6 +59,11 @@ the starter-kit template, and no case work has been done yet.
   DXB-to-DWC move timeline (and a conflict over it between officials), and IATA One ID
   guidance that discourages location-only biometric enrolment. Together these suggest a
   real strategic tension.
+- Reading full texts surfaced material the summaries missed entirely: Al Redha's
+  June 2025 statement that the DWC "system there will be completely independent of what we
+  have here"; Dubai Airports' CEO describing DXB as a test bed for DWC technology; the
+  IATA FAQ advising airports not to pause biometric projects; and an arithmetic error in
+  a GDRFA statistic (a "60 per cent" reduction that works out to about 73%).
 
 ### Issues flagged by the AI (for the author's judgment)
 
@@ -76,6 +84,41 @@ the starter-kit template, and no case work has been done yet.
   - The framing ("investing in an airport you are leaving") is the AI's synthesis.
     Al Redha has not been found linking biometrics to the DWC move himself, so the
     author must decide whether that link is his dilemma or the student's analysis.
+- **Corrections to the AI's own earlier output (Session 1):**
+  1. **Misattributed quotation.** A search summary credited Al Redha with "If governments
+     exchange data, then international passengers can use their own biometrics…". The
+     full article gives it to **Maj. Gen. Obaid Muhair bin Suroor (GDRFA)**. This was
+     caught before anything was drafted.
+  2. **Overstated industry position.** The scouting report said IATA considers
+     location-only enrolment "out of line". **The IATA page does not say this**; it came
+     from a search summary. The IATA page actually advises continuing biometric projects
+     while keeping them adaptable.
+  3. **Broken verification script.** The AI's first quote-checker reported 73 false
+     "not found" results. Fixed and re-run (see the running log).
+  4. **Search summaries are not sources.** Lesson: every summary-level "fact" needs the
+     full text before use. Worth recording in `lessons_learned.md`.
+- **Research limitations (Session 1):**
+  - **Emirates publishes no adoption, enrolment or outcome data** for its biometric
+    system. The only usage figures (9.0m Smart Gate users in H1 2026) are GDRFA's, cover
+    all airlines, and post-date the proposed freeze date.
+  - **No source documents whether the AED 85m of DXB equipment or customer enrolments
+    will transfer to DWC.**
+  - **No source shows Al Redha weighing DXB investment against the DWC move.** The
+    Framing B dilemma is the analyst's framing.
+  - **Relocation timeline:** 2032 (Phase 1 completion), 2033 (a reporter's "current
+    plan") and 2034 (a headline built from "8 to 10 years") measure different things.
+    Emirates' "in one go" (2024) and "1–3 days" (2025) conflict with Dubai Airports'
+    "staged transition… over a period of months" (2026). **Unresolved.**
+  - **Sites that could not be read:** emirates.com (refuses automated requests; the
+    Dubai Media Office copies were used instead, and the original wording has not been
+    compared), Aviation Week (login), Aviation Business ME (HTTP 403). The full annual
+    report PDFs were not read.
+  - **Inconsistencies in the sources:** Al Redha's title varies (Chief *Operating* versus
+    *Operations* Officer). Biometric Update claims a planned expansion to "the entire
+    facility", which the release does not say. The 2018 Arab News item is sponsored
+    content.
+  - **Self-verification:** every source was found, read and checked by the same AI
+    session. An independent check is still needed.
 - `README.md` calls `VERIFICATION_PLEDGE.md` a required deliverable and `READING_A_CASE.md`
   required reading before drafting. Both are still to do.
 

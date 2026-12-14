@@ -11,6 +11,21 @@
 > for comparison. Instead of inventing rivals, this report compares two **framings** of
 > the same story (section 3), because the framing decides whether a real decision is here.
 
+> **Correction notice (added later on 2026-12-14).** This report was based on search-tool
+> summaries. Reading the full texts (see `research-brief-2026-12-14.md`) showed that
+> some of its statements were wrong or overstated. They are left in place below, so the
+> record shows what the AI first reported:
+> 1. **IATA One ID:** the claim that IATA treats location-only enrolment as "out of line"
+>    with its recommendations is **not on the IATA One ID page**. The page actually says
+>    airports should *not* pause biometric projects but should keep them adjustable to
+>    stay compatible with One ID.
+> 2. **The 2018–2020 "launch"** is now dated: trials were announced on 2018-10-30, and
+>    the biometric path was revealed in October 2020.
+> 3. **Al Redha interviews:** the Simple Flying interview is dated 2020-11-06 and The
+>    Fintech Times interview 2024-10-17. Both are mostly the reporter's paraphrase.
+> 4. The research brief adds 2 on-record public appearances (2023-09-19 and 2025-06-23)
+>    and corrects a quotation that a search summary had misattributed to Al Redha.
+
 ---
 
 ## 1. Summary
