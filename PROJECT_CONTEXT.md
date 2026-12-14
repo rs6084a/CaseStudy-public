@@ -20,7 +20,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
 - [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,795 words by `wc -w` (3,170 excluding tables), URLs added per the professor's instructions (`case-study/Emirates_Additional_Sources.md`); awaiting author review
-- [ ] Main Case (1,500–3,000 words; author target 2,000–2,500) — IN PROGRESS: sections 1–2 of 9 drafted (`case-study/Emirates_Case.md`)
+- [ ] Main Case (1,500–3,000 words; author target 2,000–2,500) — IN PROGRESS: sections 1–3 of 9 drafted (`case-study/Emirates_Case.md`)
 - [ ] Supplement (500–1,500 words) — not started
 - Teaching Note — optional; skipped
 

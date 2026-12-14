@@ -3,7 +3,7 @@
 **Main Case Narrative**
 Author: Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026
 Case date: 3 November 2025. Events after this date are not included.
-Status: DRAFT IN PROGRESS. Section 1 has been revised after the author's review; section 2 is drafted and awaiting review.
+Status: DRAFT IN PROGRESS. Sections 1–2 revised after the author's review; section 3 drafted and awaiting review.
 
 *Reading conventions: bracketed codes such as [S06] refer to the numbered sources in the Additional Sources document, and the factual statements in each paragraph come from the sources cited there. Interpretation and calculations are the case author's own and are worded as such (for example, *by this case's calculation* or *the remarks leave open*).*
 
@@ -29,4 +29,18 @@ He expected the transition to be quick: "It might require, I think, a day or two
 
 He also described how passengers might move through the new airport. "When you walk through the immigration, you might be walking through a ring," he said. "You will not need to present your passport and you will not even see an attendant. The ring will be part of the infrastructure and design." He added: "Whatever movement you are undergoing will be linked with your biometric identification" [S02].
 
-Read together, the remarks describe a new airport with biometrics designed into the building itself rather than added later. They leave open the question that matters most for the November investment. Al Redha did not say whether the cameras, software or customer registrations at DXB would move to DWC, and "system" could refer to the airport's whole operation rather than its technology. The November release offers one relevant detail: customers register by giving consent "for Emirates to use details stored in the UAE General Directorate of Identity and Foreigners Affairs database," a government record rather than Terminal 3 hardware [S06]. No source before the case date says whether those registrations would carry over to DWC.
+Read together, the remarks describe a new airport with biometrics built into its design. They do not settle the question that matters most for the November investment. Al Redha's statement does not explicitly establish whether the cameras, software or customer registrations now in use at DXB will transfer to DWC. The November release offers one relevant detail: customers register by giving consent "for Emirates to use details stored in the UAE General Directorate of Identity and Foreigners Affairs database," a government record rather than Terminal 3 hardware [S06]. No source before the case date says whether those registrations would carry over to DWC.
+
+## The Executive Behind the Transformation
+
+That question falls within the areas Al Redha oversees. He joined Emirates in 1986 in the engineering department, then worked on aircraft procurement and on the airline's operational network and service delivery [S04]. As Chief Operating Officer he became responsible for the airline's entire network operation, including airports, network engineering and flight operations, and he was later also given oversight of the company's IT and technology functions [S04]. By 2025 his title was Deputy President and Chief Operating Officer [S06]. The biometric programme sits where those responsibilities meet: the airports customers pass through, the operation that depends on them, and the technology that supports both.
+
+He has explained the case for passenger technology mainly in terms of capacity. At a Dubai ports conference in September 2023, he said [S01]:
+
+> "The number of check-in counters will not increase as airport infrastructure is limited. The only way to address this issue is to walk through seamless operations. Seamless operations come with reliable technology. But we are not there yet. In the future, we should be relying on 90 per cent automaton [automation] and 10 per cent on human interaction."
+
+The newspaper printed "automaton"; the bracketed correction is the case author's. At the same conference he argued that the technology alone was not enough: "Technology is available but we are not collaborating. There should be a system to communicate with each other" [S01].
+
+He has also spoken about the cost of technology that ages. In October 2024, he told The Fintech Times that Emirates was identifying applications "that are no longer fit for purpose," with the goal "to replace and transform these legacy systems with more modern, customised solutions that can better meet the airline's needs going forward" [S04].
+
+His statements can be read in two ways for the DXB investment. Limited airport space supports automating the terminal Emirates operates today. His experience replacing older systems is a reminder that technology installed now may not be what the airline wants in a new airport several years from now.
