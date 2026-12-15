@@ -161,3 +161,11 @@ The UTF-8 count is higher because it counts free-standing symbols (—, ⚑, ·)
 - **Additional Sources: 4,912 (C) / 4,941 (UTF-8) with the AI statement.** That is above the 4,850–4,900 target but under 5,000. Without the statement it is 4,859 / 4,888.
 
 These are the author's decisions; nothing was trimmed to compensate.
+
+**Limited independent check of round 4 (2026-12-15).** A separate session checked N3 and D2 at 57d1fb2. Its report, `n3-check-report-2026-12-15.md`, is on branch `verify/n3-check-2026-12-15` (c2b90b2, not merged). It found **all items PASSED**, with the tree frozen:
+- the Supplement diff has only two changes, the AI statement and the N3 sentence;
+- "concerns have been raised" matches S14's "Concerns have been voiced";
+- both quotations in the paragraph are verbatim, and the canary run caught 2 of 2 planted errors;
+- "screenshots" (plural) is accurate.
+
+The AI statement, the methodology note and the record fixes were outside its scope and have not been independently checked.
