@@ -479,7 +479,7 @@ alarms too. A broken checker can fail loudly as easily as silently.
 an independent Claude session (which could not open emirates.com) found search-engine
 titles naming the page "Emirates airport innovations facilitate safe resumption of travel…".
 ChatGPT, via the author, reported opening the page and finding a different main heading
-("Emirates carried 15.8 million passengers…"), with that wording as the subheading. Both
+("Emirates carried 15.8 million passengers…"), with the airport-innovations wording as the subheading. Both
 answers sound confident; neither came with evidence the author could inspect. The author
 kept the existing headline and recorded the disagreement. Lesson: when tools disagree,
 the tie-breaker is a human opening the page, not a third tool or a vote. Until then the
@@ -488,8 +488,13 @@ item stays open (debt item 3).
 **4. A correct quotation can rest on uncheckable wording.** The 380,000 figure was
 corroborated by three copies of one Emirates release, but the exact words placed in
 quotation marks existed only in an AI transcription of the author's screenshot, which is
-not in the repository. The fix was to paraphrase and cite all three copies: the number
-survives, the unverifiable wording goes.
+not in the repository. The fix was to paraphrase and cite all three copies, so the number
+survives without the unverifiable wording. *(Corrected in round 3: as first written, this
+lesson said the unverifiable wording "goes". It did not, entirely. The re-verifier found
+the same S38-only wording still quoted in Additional Sources Exhibit 1B, which round 3
+paraphrased (R1). Main Case line 52, "began testing and implementing biometric
+technology", is still quoted from S38 alone; it is retained and disclosed pending the
+author's check of debt item 2.)*
 
 **5. Excerpts can mislead by omission.** The S01 excerpt was verbatim but skipped the
 paragraph naming Maj. Gen. Obaid. Read alone, it made his quotation appear to follow
@@ -532,3 +537,12 @@ AI tools had spent a correction round disagreeing. Two points for the reflection
 verifier can be wrong, so its findings are claims to be checked like any other; and
 "independent" says who did the check, not how good their evidence was. Lesson 3 still
 holds, with the result now known: the tie-breaker was a person opening the page.
+
+**11. A finding scoped to one place gets fixed in one place.** The first report's F2
+named the 380,000 quotation in the Main Case. The correction round fixed it there and
+nowhere else, although the same S38-only wording sat inside quotation marks in Additional
+Sources Exhibit 1B. The re-verifier, reading all three documents cold, found it (R1).
+The same round's word-count trims introduced seven small new defects (N1–N7), among them
+"remains a question" becoming "remains contested". Lesson: when a finding names one
+location, search every document for the same text before calling it fixed, and treat a
+trim made to hit a word limit as a change that can alter meaning.

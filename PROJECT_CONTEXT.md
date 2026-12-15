@@ -16,12 +16,12 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Verification and correction. Independent verification completed 2026-12-15 (report on branch `verify/independent-2026-12-15`, not merged: 0 critical, 7 should-fix, 14 minor). Corrections applied to `main` 2026-12-15 in two rounds (`verification-corrections-2026-12-15.md`). Re-verification prompt: `verification-handoff-prompt-corrections.md`. Documents remain DRAFT until final verification. **Next: re-verification of the correction round by a session that did not make it; the author's personal checks of debt items 2–4 (including the S38 headline disagreement between ChatGPT and Claude); then disclaimers, the pledge (author only) and export.**
+**Phase**: Verification and correction. Independent verification 2026-12-15 (branch `verify/independent-2026-12-15`); corrections in three rounds (`verification-corrections-2026-12-15.md`); independent re-verification of rounds 1–2 (branch `verify/reverification-2026-12-15`: 17 fixed, R1 and N1–N7 found); F1 withdrawn after the author's own S38 screenshot; round 3 (final targeted corrections) applied 2026-12-15. Verification branches are not merged. Documents remain DRAFT. **Next: a final independent check limited to the round-3 passages (`verification-handoff-prompt-round3.md`, branch `verify/final-check-2026-12-15`); the author's personal checks of debt items 2–4; then disclaimers, the pledge (author only) and export.**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
-- [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,795 words by `wc -w` (3,170 excluding tables), URLs added per the professor's instructions (`case-study/Emirates_Additional_Sources.md`); awaiting author review
-- [ ] Main Case (1,500–3,000 words; author target 2,000–2,500) — DRAFT COMPLETE (all 9 sections; 2,465 words of body text), revised per author feedback (`case-study/Emirates_Case.md`)
-- [ ] Supplement (500–1,500 words; author target 1,000–1,200) — DRAFT (≈1,203 words), NIST definitions added, awaiting author review (`case-study/Emirates_Supplement.md`)
+- [x] Additional Sources (3,000–5,000 words) — DRAFT, corrected through round 3; 4,867 words by C-locale `wc -w` (4,896 UTF-8) (`case-study/Emirates_Additional_Sources.md`)
+- [x] Main Case (1,500–3,000 words; author target 2,000–2,500) — DRAFT, corrected through round 3; 2,482 words of body text excluding discussion questions (`case-study/Emirates_Case.md`)
+- [x] Supplement (500–1,500 words; author target 1,000–1,200) — DRAFT, corrected through round 3; 1,200 words of body text (`case-study/Emirates_Supplement.md`)
 - Teaching Note — optional; skipped
 
 ## Source Quality
@@ -33,7 +33,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Verification Debt
 
-**Open Items**: 4 (2 flagged, 2 unverified) after the Additional Sources draft
+**Open Items**: 3 (item 2 flagged; items 3 and 4 unverified), all awaiting the author's personal confirmation. The S38 headline part of item 3 is confirmed by the author.
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made
@@ -50,6 +50,6 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Author reviews the Additional Sources draft
-2. On approval of the Main Case: Supplement (500–1,500 words), with the between-document gate
-3. Then the Supplement (500–1,500 words); then verification by a fresh session
+1. Final independent check of the round-3 passages (a separate session, not the corrector)
+2. Author: personal checks of debt items 2, 3 (S16 and S20 headlines) and 4
+3. Author: decide on DRAFT labels, disclaimers (`/add-disclaimers`), `VERIFICATION_PLEDGE.md`, then export

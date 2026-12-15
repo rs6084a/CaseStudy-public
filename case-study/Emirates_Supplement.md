@@ -26,7 +26,7 @@ Biometrics is spreading across this market. In IATA's 2024 survey, 46% of passen
 3. **Matching.** *Verification* (1:1) compares a live sample with one stored reference to check a claimed identity; *identification* (1:N) searches a database to see whether a person is already in it [S41]. The sources do not say which method each Emirates touchpoint uses.
 4. **Use at touchpoints.** Cameras at check-in, immigration, lounges and gates confirm the match and open the way. Emirates says its cameras recognize customers "from one metre away" [S06].
 
-Accuracy has improved but remains contested. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
+Accuracy has improved, but concerns remain. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
 
 **Why it matters.** Where the identity record sits, on a passenger's phone, with an airline or with a government, determines who controls the customer relationship and what could move to a new airport.
 
@@ -34,7 +34,7 @@ Accuracy has improved but remains contested. SITA cites "a 20-fold accuracy impr
 
 | Component | What the sources show | Source |
 |---|---|---|
-| Cameras | Over 30 in 2021; more than 200 after the 2025 investment | S38, S06 |
+| Cameras | Over 30 in 2021; more than 200 after the 2025 investment | S30, S31, S38, S06 |
 | Supplier | Vision-Box chosen for the 2020 path (reporter's paraphrase); no supplier named in 2025 | S03, S06 |
 | Identity record | GDRFA profile; temporary profile for first-time visitors | S06 |
 | Customer access | Emirates app, kiosks or desks; Skywards members aged 18+ | S06 |
@@ -48,11 +48,11 @@ Accuracy has improved but remains contested. SITA cites "a 20-fold accuracy impr
 
 **Integration** means connecting biometrics to "existing systems, hardware and operational processes," in SITA's words [S14].
 
-**Interoperability** means systems from different suppliers or organizations working together. Two industry initiatives aim at this: IATA's One ID and ICAO's Digital Travel Credential [S14]. IATA reported that in its October 2024 Hong Kong–Tokyo trial, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20]. SITA says its tokens can be used at other airports "where Smart Path exists" [S14], which ties portability to one vendor's platform.
+**Interoperability** means systems from different suppliers or organizations working together. Two industry initiatives aim at this: IATA's One ID and ICAO's Digital Travel Credential [S14]. IATA reported that in its October 2024 Hong Kong–Tokyo trial, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20]. SITA says its tokens can be used at other airports "where Smart Path exists" [S14], tying portability to one vendor's platform.
 
 **Transferability** is the question the case leaves open. One way to analyse it is to separate the system into layers: fixed hardware such as cameras and gates; software and matching services; identity records and customer consents; and operating processes and staff skills. No source before the case date says which layers, if any, Emirates could carry to DWC [S02, S06]. The framework is the supplement's own.
 
-The only cost benchmark in the sources is Orlando: $4 million, reported in 2019, for facial recognition at 30 international departure gates and two federal inspection areas [S15]. Its scope, country and date differ, so it cannot be used to estimate Emirates' costs.
+The only cost benchmark in the sources is Orlando: $4 million, reported in 2019, for facial recognition at 30 international departure gates and two federal inspection areas [S15]. Its scope, country and date differ from Emirates', so it cannot guide cost estimates.
 
 ## 5. Privacy, Cybersecurity and Governance
 
