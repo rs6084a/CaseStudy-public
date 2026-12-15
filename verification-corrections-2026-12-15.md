@@ -75,3 +75,15 @@ Requested by the author after reviewing round 1. **Same session again**, so the 
 | Supplement | 1,297 | 1,200 | — | Range 500–1,500; author target 1,000–1,200 body |
 
 **Status after round 2:** 19 findings CORRECTED (two with a part retained: F2 line 52, and F17's opening sentence); F1 RETAINED by author decision; F21's DRAFT status lines RETAINED until final verification. Debt items 2, 3 and 4 remain OPEN for the author's personal confirmation. No debt status changed and the pledge was not completed. **Next step:** independent re-verification of rounds 1 and 2 using `verification-handoff-prompt-corrections.md`.
+
+---
+
+## Post-correction update: F1 settled by the author (2026-12-15)
+
+| ID | Evidence | Outcome | Final status |
+|---|---|---|---|
+| F1 | **The author's own screenshot** of the emirates.com page (Safari, 15 Dec 2026), kept privately by the author. Main heading: "Emirates carried 15.8 million passengers as the largest international airline in 2020". Subheading: "Its airport innovations facilitate safe resumption of travel and further enhance customer experience". The page's "Share this page" box repeats the main heading. | **Finding withdrawn as a verifier error.** The independent Claude verifier could not open the page and relied on search-engine titles, which reflected the URL slug and the subheading, not the on-page main heading. ChatGPT's reading, reported via the author, was correct. The headline used in the case is correct and no document change is needed. | **WITHDRAWN (verifier error).** Debt item 3: S38 headline personally confirmed by the author; S16 and S20 still await the author's personal confirmation, so the item stays OPEN |
+
+**Additional AI-assisted verification (2026-12-15, ChatGPT via the author):** the author reports that ChatGPT independently accessed the original S16, S20 and S38 pages and confirmed their headlines and publication dates, the S38 biometric usage figures (58,000 lounge; 380,000 boarding), and that the 568,000 figure refers to self-service kiosks, not biometrics. This is recorded in `verification-debt.yaml` as AI-assisted evidence. It is **not** the author's personal confirmation: debt items 2 and 3 stay open until the author confirms the remaining points (the S38 date and figures; the S16 and S20 headlines). Item 4 is unchanged.
+
+**Stale wording in the package (flagged, not changed).** The Additional Sources bibliography entry for S38 still reads "Headline disputed between AI tools; retained by author decision". That is now out of date: the headline is confirmed. Changing it is an edit to a case document after the re-verification of commit 85b96b8, so it is left for the author to approve.

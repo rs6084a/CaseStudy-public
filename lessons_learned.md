@@ -522,3 +522,13 @@ between" is a claim about the whole world. What the research supports is narrowe
 research identified no comparable camera counts." The same discipline applies to every
 "no source says" sentence in the case: each is a statement about the search, not about
 reality.
+
+**10. In a disagreement, the tool that read the page beat the tool that read about the
+page, and only a human could tell which was which.** On the S38 headline, the
+independent Claude verifier, which could not open emirates.com, trusted search-engine
+titles that reflected the URL slug and the subheading. ChatGPT reported reading the page
+itself and was right. The author's own screenshot settled it in under a minute, after two
+AI tools had spent a correction round disagreeing. Two points for the reflection: a
+verifier can be wrong, so its findings are claims to be checked like any other; and
+"independent" says who did the check, not how good their evidence was. Lesson 3 still
+holds, with the result now known: the tie-breaker was a person opening the page.

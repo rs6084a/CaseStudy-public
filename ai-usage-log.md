@@ -257,3 +257,11 @@ work resumes in this session, later rows are added above and this summary is upd
 | 7 | Claude Code | F13 completed: ICP spelled out in the Main Case and Additional Sources, citing S42. F5 refined: "no camera count was published" became "this research identified no comparable camera counts". Additional Sources trimmed to stay under 5,000 words. Wrote a new handoff prompt for an independent session to re-verify all 21 findings. |
 
 **Cross-tool note.** This is the first time in the project that a ChatGPT lead was turned into a registered source. The lead was useful, but it was used only after Claude read the page itself; ChatGPT's description was not taken on trust. Compare F1, where the page could not be read by Claude and the disagreement stays open.
+
+### Session 2, after round 2 (2026-12-15): S38 headline settled
+
+| Step | Tool / actor | What happened |
+|---|---|---|
+| 8 | Claude Code | Started a separate cloud session for independent re-verification of commit 85b96b8, giving it only the handoff prompt (`verification-handoff-prompt-corrections.md`) plus the author's commit and branch instructions, and no context from this session. Report due on `verify/reverification-2026-12-15`. |
+| 9 | Author (personal check) | Opened the S38 emirates.com page in Safari and took a screenshot. Main heading "Emirates carried 15.8 million passengers as the largest international airline in 2020"; subheading "Its airport innovations facilitate safe resumption of travel and further enhance customer experience". **ChatGPT was right and the Claude verifier was wrong on F1**; F1 withdrawn. Claude declined to take the screenshot itself: it cannot reach emirates.com, and a personal confirmation has to be the author's. |
+| 10 | ChatGPT, via the author | Reports independently accessing the original S16, S20 and S38 pages and confirming headlines, publication dates, the S38 biometric usage figures and the kiosk/biometric distinction. Recorded as additional AI-assisted verification; debt items 2 and 3 stay open for the remaining personal checks. |
