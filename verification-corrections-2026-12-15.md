@@ -203,3 +203,13 @@ The AI statement, the methodology note and the record fixes were outside its sco
 | Supplement | 1,352 | 1,356 | 1,202 | — | 500–1,500 (unchanged) |
 
 All counts are within the assignment limits, which is the standard the author set on 15 Dec. The Main Case body excluding discussion questions (2,541) now exceeds the author's earlier 2,000–2,500 target. Additional Sources is 19 words under 5,000 by the UTF-8 count. **Next step:** a targeted independent check of the addition (branch `verify/s43-check-2026-12-15`).
+
+**Targeted independent check of S43 (2026-12-15).** A separate session checked the addition at 2262bef, with the tree frozen. Report: `s43-check-report-2026-12-15.md` on branch `verify/s43-check-2026-12-15` (not merged).
+- **Same file:** byte-identical to the recorded hash.
+- **Passed:** the Main Case passage (every claim supported; the quotation exact; "for airport digitization" correctly scoped), the bibliography entry, the "nothing else changed" check, the registry totals and the word counts.
+- **Three minor issues, all in `sources/` and none in the case documents.** These await the author's decision; nothing has been changed.
+  1. The excerpt's joined cover line adds a comma ("Shantanu Gangakhedkar, Frost & Sullivan") that the cover does not have.
+  2. The excerpt file's Independence field ends "Not independent of Emirates' or Dubai's interests in that sense". That is stronger than its evidence, a 2027 web page.
+  3. "Commissioned", in the registry row and the excerpt file, is not supported by the PDF, which says only "Exclusively produced for".
+
+  The same word "commissioned" also appears in this record's S43 section and in `ai-usage-log.md` step 20.
