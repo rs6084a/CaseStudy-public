@@ -509,3 +509,16 @@ past, because it knows what it meant.
 report also applied the corrections. It re-ran its own tracer (clean), but by the kit's
 rule that is a draft check. A separate session must confirm that each fix landed and that
 the round introduced nothing new.
+
+**8. A lead from one tool becomes evidence only when someone reads the page.** ChatGPT
+found the official Abu Dhabi announcement that spells out the ICP. It was registered
+(S42) only after Claude fetched the page, checked its date against the freeze date, and
+matched a verbatim excerpt to the live text. The same standard explains why F1 (the S38
+headline) is still open: the tool that could read that page and the tool that checked the
+excerpt are not the same, and no human has looked.
+
+**9. Say what you found, not what exists.** "No camera count was published for the years
+between" is a claim about the whole world. What the research supports is narrower: "this
+research identified no comparable camera counts." The same discipline applies to every
+"no source says" sentence in the case: each is a statement about the search, not about
+reality.

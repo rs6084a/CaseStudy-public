@@ -16,7 +16,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Verification and correction. Independent verification completed 2026-12-15 (report on branch `verify/independent-2026-12-15`, not merged: 0 critical, 7 should-fix, 14 minor). Corrections applied to `main` 2026-12-15 (`verification-corrections-2026-12-15.md`). **Next: re-verification of the correction round by a session that did not make it; the author's personal checks of debt items 2–4 (including the S38 headline disagreement between ChatGPT and Claude); then disclaimers, the pledge (author only) and export.**
+**Phase**: Verification and correction. Independent verification completed 2026-12-15 (report on branch `verify/independent-2026-12-15`, not merged: 0 critical, 7 should-fix, 14 minor). Corrections applied to `main` 2026-12-15 in two rounds (`verification-corrections-2026-12-15.md`). Re-verification prompt: `verification-handoff-prompt-corrections.md`. Documents remain DRAFT until final verification. **Next: re-verification of the correction round by a session that did not make it; the author's personal checks of debt items 2–4 (including the S38 headline disagreement between ChatGPT and Claude); then disclaimers, the pledge (author only) and export.**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
 - [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,795 words by `wc -w` (3,170 excluding tables), URLs added per the professor's instructions (`case-study/Emirates_Additional_Sources.md`); awaiting author review
@@ -26,7 +26,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Source Quality
 
-**Source Registry**: 40 eligible (T1: 4 held privately | T2: 36 | T3: 0); 14 excluded (X01–X14)
+**Source Registry**: 41 eligible (T1: 4 held privately | T2: 37 | T3: 0); 14 excluded (X01–X14). S42 (Abu Dhabi Media Office, ICP announcement) added 2026-12-15
 **Storage**: public repo holds verbatim excerpts and citations; S01, S02, S05 and S06 full texts are in `sources/private/` (git-ignored)
 **Last Assessment**: 2026-12-14 r4 (`assess-sources-2026-12-14-r4.log`); evidence cross-check in `evidence-crosscheck-2026-12-14.md`
 **Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 13/36 = 36% at r4; 13/37 = 35% after S38 (a company source) was added, no cap (marginal). Historical usage figures found (Sep 2021); no enrolment or 2025-expansion data. All three kit minimums MET (T1 protagonist voice via private full texts of S01 and S02; no waiver).

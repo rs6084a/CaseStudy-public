@@ -247,3 +247,13 @@ work resumes in this session, later rows are added above and this summary is upd
 - **Claude caught what the authoring session's own checks missed:** a quotation whose exact wording exists only in a screenshot transcription (F2); an announced project described as completed (F3); the case's own calculation attributed to Abu Dhabi in a discussion question (F4); an implied before-and-after camera count (F5); a comparison across fiscal periods (F6); and an excerpt file that dropped the paragraph naming the speaker, so that, read alone, a correct attribution looked wrong (F9).
 - **ChatGPT and Claude disagree on F1 (S38 headline).** Claude had no access to the page and relied on search-engine titles. ChatGPT reports reading the page. Neither reading has been checked by a human. The earlier ChatGPT cross-check (2026-12-14) had "confirmed" the same headline, so the two ChatGPT readings agree with each other but not with the search titles. The author kept the headline; debt item 3 stays open.
 - **Agreement is not confirmation.** On F2–F7, ChatGPT agreed with Claude's findings. That raises confidence that the findings are reasonable, but it does not verify the corrected text. A separate session still has to check the correction round.
+
+### Session 2, round 2 (2026-12-15): author-requested follow-ups
+
+| Step | Tool / actor | What happened |
+|---|---|---|
+| 5 | ChatGPT, via the author | Located the official Abu Dhabi Media Office announcement of 21 Jul 2024, which spells out the ICP. |
+| 6 | Claude Code | The URL was first refused by this session's network policy (host not allowed). With the author's approval, `www.mediaoffice.abudhabi` was added to the environment's allowed hosts. Claude then fetched the page, confirmed the date (2024-07-21, before the freeze date) and the full name "Federal Authority for Identity, Citizenship, Customs, and Port Security", wrote a verbatim excerpt file, matched it to the live page (6/6 paragraphs), and registered it as S42 (COMPANY/GOVERNMENT; the original that S34 restates). |
+| 7 | Claude Code | F13 completed: ICP spelled out in the Main Case and Additional Sources, citing S42. F5 refined: "no camera count was published" became "this research identified no comparable camera counts". Additional Sources trimmed to stay under 5,000 words. Wrote a new handoff prompt for an independent session to re-verify all 21 findings. |
+
+**Cross-tool note.** This is the first time in the project that a ChatGPT lead was turned into a registered source. The lead was useful, but it was used only after Claude read the page itself; ChatGPT's description was not taken on trust. Compare F1, where the page could not be read by Claude and the disagreement stays open.

@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 4 | Full text held **privately** by the author (`sources/private/`, git-ignored); public excerpt in repo (S01, S02, S05, S06) |
-| T2 — Partial | 36 | Verbatim excerpts with full citations in the public repo |
+| T2 — Partial | 37 | Verbatim excerpts with full citations in the public repo |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total eligible** | **40** | |
+| **Total eligible** | **41** | |
 | *Excluded* | *14* | *X01–X14: after the freeze date, undated, or unverifiable (see the end of this file)* |
 
 > **Storage policy (author decisions, 2026-12-14).** Public repository: **verbatim excerpts,
@@ -117,6 +117,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S39 | IATA Global Passenger Survey 2024 Highlights, pp. 14–15 · `reports/2024-10_iata_global-passenger-survey-2024-highlights.md` | T2 | 2024-10 (PDF created 2024-10-30) | IATA | IATA | INTERESTED (industry body) · ORIGINAL | Located by the author's ChatGPT research; fetched and verified by this session. 73% want biometrics instead of passports and boarding passes; 58% name data breaches as a concern; 46% used biometrics; N = 13,487. Primary source replacing the secondary 86% figure (S36) in the Main Case. |
 | S40 | IATA press release: 2025 industry financial outlook (2 Jun 2025) · `reports/2025-06-02_iata_industry-outlook-2025.md` | T2 | 2025-06-02 | IATA | Willie Walsh (quoted) | INTERESTED (industry body) · ORIGINAL | For the Technical Supplement: 2025 forecasts of revenue $979bn, net profit $36.0bn, 3.7% margin, $7.20 per passenger, 4.99bn travellers; Middle East 8.7% margin, highest per-passenger profit, capacity limited by aircraft delivery delays. Forecasts, not results. |
 | S41 | NIST SP 800-63A-4, Digital Identity Guidelines: Identity Proofing and Enrollment · `reports/2025_nist_sp800-63a-4_identity-proofing.md` | T2 | 2025 (author: July 2025; page build 2025-08-26) | NIST | NIST | **INDEPENDENT** · ORIGINAL (U.S. federal standard) | Located by the author's ChatGPT research; fetched and verified by this session. Definitions only: biometrics, 1:1 comparison, 1:N search, liveness detection as a subset of PAD. Written for U.S. credential service providers, not airports. |
+| S42 | Abu Dhabi Media Office: "Abu Dhabi Airports and ICP partner to launch the world's first-of-its-kind Smart Travel project" · `news/2024-07-21_abudhabi-mediaoffice_icp-smart-travel.md` | T2 | 2024-07-21 | Abu Dhabi Media Office | Abu Dhabi government | COMPANY/GOVERNMENT · ORIGINAL release (S34 restates it) | Added 2026-12-15 (located by the author's ChatGPT research; fetched and verified by Claude). Full name of the ICP: "Federal Authority for Identity, Citizenship, Customs, and Port Security"; three-phase rollout; 25 s to 7 s (ICP official's claim); Terminal A biometrics at Zayed International from Nov 2023. |
 
 ---
 
@@ -202,7 +203,7 @@ optimise its operations…" (row 19); Wired Middle East (row 23, undated). **Der
 registered:** ProPrivacy (row 21; repeats AP, S29).
 ---
 
-*Updated by `/add-sources`. Last updated: 2026-12-14 (Session 1, third pass: S21–S37 and X11–X14 added after the author's evidence table was cross-checked).*
+*Updated by `/add-sources`. Last updated: 2026-12-15 (S42 added after independent verification, finding F13). Previously: 2026-12-14 (Session 1, third pass: S21–S37 and X11–X14 added after the author's evidence table was cross-checked).*
 
 *Earlier note: second pass. Registered by
 an AI session (Claude Code) from captures it made itself. S11 was renumbered X10; IDs S12–S20

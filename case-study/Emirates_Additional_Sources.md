@@ -92,7 +92,7 @@ Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gu
 |---|---|---|
 | Abu Dhabi Terminal A (Nov 2023): bag drop, immigration, boarding | 30 s, 10 s and 3 s (Abu Dhabi Airports' claim), versus about one minute for immigration at the old terminal | S33 |
 | Abu Dhabi enrolment model | Auto-enrolment from government data. "eliminating the need for prior registration for departing passengers" (Jul 2024) | S33, S34 |
-| Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (ICP director-general); 72% less (author's arithmetic) | S34 |
+| Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (director-general of the Federal Authority for Identity, Citizenship, Customs, and Port Security, ICP); 72% less (author's arithmetic) | S34, S42 |
 | Qatar (Hamad International Airport) | 2016 biometric exit pilot with SITA; "Smart Airport" vision launched May 2016 | S35 |
 | Orlando International (US) full facial-recognition deployment (reported 2019) | $4 million for 30 international departure gates and two federal inspection areas | S15 |
 | Biometric users worldwide (SITA, cited by Khaleej Times) | 155 million today; projected 1.27 billion by 2029 | S36 |
@@ -249,7 +249,7 @@ David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36
 | 30 Nov 2023 | HRW criticizes UAE surveillance, including DXB face and iris capture | S12 |
 | 28 Apr 2024 | Dubai approves the AED 128 billion DWC terminal; DXB operations to move "within the next 10 years" | S16, S17, S18 |
 | 7 May 2024 | Sheikh Ahmed: the Emirates move to DWC will happen "in one go" | S08 |
-| 21 Jul 2024 | Abu Dhabi announces Smart Travel with no prior registration for departing passengers | S34 |
+| 21 Jul 2024 | Abu Dhabi announces Smart Travel with no prior registration for departing passengers | S34, S42 |
 | 17 Oct 2024 | Al Redha interview on replacing legacy IT systems | S04 |
 | 30 Oct 2024 | IATA fully digital travel proof of concept | S20 |
 | 11 Dec 2024 | IDEMIA and GDRFA sign an MoU on biometrics for DWC | S13 |
@@ -294,7 +294,7 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 - **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy. <https://www.voanews.com/a/middle-east_dubai-airport-travelers-eyes-become-their-passports/6202997.html>
 - **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only usage figures this research found before the freeze date. The figure of 568,000 in the same article refers to self-service kiosks, not biometrics (see S38). <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
 - **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures. <https://simpleflying.com/emirates-triples-summer-passengers/>
-- **[S38]** Emirates. "Emirates carried 15.8 million passengers as the largest international airline in 2020." Emirates media centre, 6 Sep 2021. The original behind S30 and S31; transcribed from the author's screenshot. Headline retained on the author's ChatGPT check; an independent Claude check found search titles giving the airport-innovations wording (see `verification-corrections-2026-12-15.md`). <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
+- **[S38]** Emirates. "Emirates carried 15.8 million passengers as the largest international airline in 2020." Emirates media centre, 6 Sep 2021. The original behind S30 and S31; transcribed from the author's screenshot. Headline disputed between AI tools; retained by author decision (see `verification-corrections-2026-12-15.md`). <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
 - **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read. <https://gulfnews.com/business/aviation/at-dubai-airport-your-face-is-your-boarding-pass-when-flying-emirates-1.500331626>
 
 ### The DWC decision
@@ -318,11 +318,12 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 - **[S40]** IATA. "Airline Profitability to Strengthen Slightly in 2025 Despite Headwinds." Press release, 2 Jun 2025. Industry body (INTERESTED). 2025 forecasts used in the Supplement. <https://www.iata.org/en/pressroom/2025-releases/2025-06-02-01/>
 - **[S41]** NIST. "NIST Special Publication 800-63A" (revision 4, Digital Identity Guidelines). 2025. Independent standards body; used for definitions only. <https://pages.nist.gov/800-63-4/sp800-63a.html>
 - **[S33]** Kamel, Deena. "Biometric technology introduced at Abu Dhabi's new airport terminal." *The National*, 28 Nov 2023. Original reporting from a media tour. <https://www.thenationalnews.com/business/aviation/2023/11/28/biometrics-technology-makes-flying-a-breeze-at-abu-dhabis-new-airport-terminal/>
-- **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates a government announcement. <https://www.thenationalnews.com/business/aviation/2024/07/21/abu-dhabi-to-roll-out-smart-travel-at-zayed-airport-without-need-for-travel-documents/>
+- **[S34]** Rahman, Fareed. "Abu Dhabi to roll out 'smart travel' at Zayed Airport without need for travel documents." *The National*, 21 Jul 2024. ⚑ Restates S42. <https://www.thenationalnews.com/business/aviation/2024/07/21/abu-dhabi-to-roll-out-smart-travel-at-zayed-airport-without-need-for-travel-documents/>
+- **[S42]** Abu Dhabi Media Office. "Abu Dhabi Airports and ICP partner to launch the world's first-of-its-kind Smart Travel project." 21 Jul 2024. Official government release; names the ICP in full. <https://www.mediaoffice.abudhabi/en/transport/abu-dhabi-airports-and-icp-partner-to-launch-the-worlds-first-of-its-kind-smart-travel-project/>
 - **[S35]** Lee, Justin. "SITA, Hamad International Airport to trial biometric passenger processing solutions." *Biometric Update*, 5 Oct 2017. ⚑ Restates a SITA and HIA announcement. <https://www.biometricupdate.com/201710/sita-hamad-international-airport-to-trial-biometric-passenger-processing-solutions>
 - **[S36]** Salim, Sahim. "Travel without queues, documents: UAE airports already offer what global passengers want." *Khaleej Times*, 7 Oct 2025. An original feature that uses SITA and IATA survey data. <https://www.khaleejtimes.com/uae/uae-airports-travel-without-queues-documents>
 
-**Excluded:** sources published after 3 November 2025 (X01–X03, X05–X11, X14); the undated IATA One ID page (X04); a possibly post-freeze ADHRB report (X12); and the undated live Emirates FAQ (X13). Three quotations from the author's Perplexity research could not be located and are not used: a Zawya quotation attributed to Al Redha, a Khaleej Times paraphrase and a Wired Middle East passage.
+**Excluded:** sources published after 3 November 2025 (X01–X03, X05–X11, X14); the undated IATA One ID page (X04); a possibly post-freeze ADHRB report (X12); and the undated live Emirates FAQ (X13). Three quotations from the author's Perplexity research could not be located and are not used.
 
 ---
 
