@@ -11,8 +11,8 @@
 
 | Tool | Role |
 |---|---|
-| **Claude Code** (Anthropic) | Assessed and registered sources, wrote verbatim excerpt files, drafted all three documents, applied the author's revisions and three rounds of verification corrections, and ran the verification checks described below. |
-| **ChatGPT** (OpenAI), used by the author | Located candidate sources, among them the IATA 2024 passenger survey (S39), the NIST guideline (S41) and the Abu Dhabi Media Office release (S42). Reviewed drafts and verification findings, and reported reading original pages that Claude could not open. |
+| **Claude Code** (Anthropic) | Assessed and registered sources, wrote verbatim excerpt files, drafted all three documents, applied the author's revisions and four rounds of verification corrections, verified and registered the sources ChatGPT located, and ran the verification checks described below. |
+| **ChatGPT** (OpenAI), used by the author | Located candidate sources, among them the IATA 2024 passenger survey (S39), the NIST guideline (S41), the Abu Dhabi Media Office release (S42) and the Frost & Sullivan analyst white paper (S43). Reviewed drafts and verification findings, and reported reading original pages that Claude could not open. Separately, helped the author develop the two-page summary report from the author's own reflections; that report is not part of this repository and was not checked by Claude. |
 | **Perplexity**, used by the author | Gathered early research leads and an evidence table, which Claude cross-checked against the source registry. Three quotations from this research could not be located in any source and were excluded. |
 
 The author chose the topic, framing and protagonist, decided every disputed point, and revised the drafts. No interviews were conducted.
@@ -27,10 +27,11 @@ The author chose the topic, framing and protagonist, decided every disputed poin
 ## Verification performed
 
 1. **Independent verification** (15 Dec 2026) by a Claude Code session that had not drafted the documents. It traced 121 quoted spans, compared 264 excerpt paragraphs from 38 sources with the live pages and checked 40 bibliography URLs, of which 39 resolved. It reported 21 findings, none critical. Its finding F1, on a headline, was later shown to be wrong by the author's own screenshot and was withdrawn.
-2. **Corrections** in three rounds, each recorded in `verification-corrections-2026-12-15.md`.
+2. **Corrections** in four rounds, each recorded in `verification-corrections-2026-12-15.md`.
 3. **Re-verification** of rounds 1 and 2 by a separate Claude Code session. It found 17 fixes complete, one fix incomplete and seven small new problems introduced by the corrections, all of which were then corrected.
-4. **Final checks**, each by a separate session limited to the changed passages: one of round 3, which found no critical or should-fix problems, and one of the last one-sentence correction to the Supplement.
-5. **The author's personal checks** (in progress). So far the author has personally confirmed one item, the S38 headline.
+4. **Final checks**, each by a separate session limited to the changed passages: one of round 3, which found no critical or should-fix problems, and one of the round-4 sentence correction in the Supplement, which passed.
+5. **Analyst source S43** (Frost & Sullivan, 2023), located by ChatGPT, was fetched and read in full by Claude, then added in one Main Case passage and one bibliography entry. A separate session checked the addition: the case text passed, and three minor wording issues in the source records were then corrected. Those corrections were not themselves re-checked.
+6. **The author's personal checks** (in progress). So far the author has personally confirmed one item, the S38 headline.
 
 Full reports are kept on the repository's `verify/` branches. Every step and every tool is logged in `ai-usage-log.md`.
 

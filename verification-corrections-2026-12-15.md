@@ -182,7 +182,7 @@ The AI statement, the methodology note and the record fixes were outside its sco
 - **Excerpt.** The author is confirmed as Shantanu Gangakhedkar, Frost & Sullivan. The excerpt file holds pages 1, 2, 5 and 13 verbatim, matched to the extracted PDF text; the two cover lines are joined because the PDF splits them.
 
 **Credibility and commercial context.**
-- **Classified INTERESTED.** It is commissioned analyst content for a supplier trade show, organised by RX, a commercial exhibition company. It presents airport technology as "a strong growth opportunity … for suppliers of airport technologies", and it advertises Frost & Sullivan's paid consulting.
+- **Classified INTERESTED.** It is analyst content produced for a supplier trade show, organised by RX, a commercial exhibition company. It presents airport technology as "a strong growth opportunity … for suppliers of airport technologies", and it advertises Frost & Sullivan's consulting services. *(Wording corrected after the independent S43 check: "commissioned" and "paid" were not supported by the PDF.)*
 - **Patronage.** The show's current website, which postdates the freeze date, says it is held under the patronage of Emirates' chairman. This is recorded in the registry as context only, because the 2023 arrangement was not established.
 - **Content is general.** Page 5 offers no data and no Emirates-specific information. The cost and life-span sentence on page 13 concerns airport digitization in general.
 
@@ -213,3 +213,21 @@ All counts are within the assignment limits, which is the standard the author se
   3. "Commissioned", in the registry row and the excerpt file, is not supported by the PDF, which says only "Exclusively produced for".
 
   The same word "commissioned" also appears in this record's S43 section and in `ai-usage-log.md` step 20.
+
+**S43 source-record corrections (2026-12-15, on the author's instruction).** All three issues are now corrected, each with an in-place note:
+1. The comma is removed from the excerpt's cover line, and the note now says line breaks were replaced by spaces with no punctuation added.
+2. The Independence field no longer concludes that the paper is "not independent". It now says that whether its context was linked to Emirates' or Dubai's interests is unknown, and it names all three of the patron's roles.
+3. "Commissioned" is replaced by "produced for" in the excerpt file, the registry row, this record and the AI usage log, and "paid" is removed.
+
+No case document was changed. **These record corrections were not independently re-checked.**
+
+**AI methodology note updated.** It now covers four correction rounds, the S43 addition, ChatGPT's identification of S43, the independent S43 check, and ChatGPT's help with the author's separate two-page summary report.
+
+**Disclaimer review (same session).** I reread the 53-word "AI use" statement against the record. Each sentence is supported:
+- drafting by Claude Code and revision by the author;
+- ChatGPT and Perplexity used for leads and cross-checks;
+- citations to sources read directly by the author or Claude;
+- checks by separate sessions;
+- some checks still open.
+
+It does not claim that the package is verified, and so it was not changed.

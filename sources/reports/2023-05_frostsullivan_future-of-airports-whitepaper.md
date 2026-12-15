@@ -13,7 +13,7 @@
 | Processing | VERBATIM published text, captured as EXTRACTED text: **EXCERPT ONLY** (pages 1, 2, 5 and 13). Page 17 reserves reproduction rights, so only short passages are held |
 | Tier | **T2**: excerpt held in repo |
 | Coverage type | ORIGINAL: analyst commentary. It cites no data for its biometric statements |
-| Independence | **INTERESTED**: commissioned analyst content for a supplier trade show. The paper frames airport technology as "a strong growth opportunity … for suppliers of airport technologies" (p. 2). Pages 17–18 advertise Frost & Sullivan's paid growth-consulting services. The show is organised by RX, a commercial exhibition company. The show's current website (accessed 2026-12-15, advertising the 2027 show) says it is held under the patronage of Sheikh Ahmed bin Saeed Al Maktoum, Chairman and Chief Executive of Emirates. That page postdates the freeze date, and this research did not establish the 2023 arrangement. Not independent of Emirates' or Dubai's interests in that sense |
+| Independence | **INTERESTED**: analyst content produced for Airport Show 2023 (the cover reads "Exclusively produced for Airport Show 2023"; the PDF does not say who, if anyone, paid for it). The paper frames airport technology as "a strong growth opportunity … for suppliers of airport technologies" (p. 2). Pages 17–18 advertise Frost & Sullivan's growth-consulting services. The show is organised by RX, a commercial exhibition company, and its website describes it as bringing together airport suppliers and service providers. The show's current website (accessed 2026-12-15, advertising the 2027 show) says it is held under the patronage of Sheikh Ahmed bin Saeed Al Maktoum, President of the Dubai Civil Aviation Authority, Chairman of Dubai Airports, and Chairman and Chief Executive of Emirates. That page postdates the freeze date, and this research did not establish the 2023 arrangement, so whether the paper's context was linked to Emirates' or Dubai's interests is unknown. *(Wording corrected after the independent S43 check: "commissioned" and "paid" removed, and the final sentence qualified.)* |
 | Freeze date (2025-11-03) | Pre-freeze |
 
 ## Notes for use
@@ -24,11 +24,11 @@
 
 ## Excerpts
 
-**Page 1 (cover).** The cover sets the title and author line over several lines; they are joined here with wording unchanged.
+**Page 1 (cover).** The cover sets the title and author line over several lines; they are joined here with line breaks replaced by spaces, wording unchanged and no punctuation added. *(A comma added in an earlier version was removed after the independent S43 check.)*
 
 > Future of Airports and Growth Opportunities - Sustainability & Digitization
 >
-> Authored by: Shantanu Gangakhedkar, Frost & Sullivan
+> Authored by: Shantanu Gangakhedkar Frost & Sullivan
 >
 > Exclusively produced for Airport Show 2023
 
