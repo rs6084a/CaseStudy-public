@@ -19,14 +19,14 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 **Phase**: Verification and correction. Independent verification 2026-12-15 (branch `verify/independent-2026-12-15`); corrections in three rounds (`verification-corrections-2026-12-15.md`); independent re-verification of rounds 1–2 (branch `verify/reverification-2026-12-15`: 17 fixed, R1 and N1–N7 found); F1 withdrawn after the author's own S38 screenshot; round 3 (final targeted corrections) applied 2026-12-15; final check of round 3 (branch `verify/final-check-2026-12-15`: no critical or should-fix findings); round 4 (N3, D1–D4, AI disclaimers and `case-study/AI_Methodology_Note.md`) applied 2026-12-15. Verification branches are not merged. Documents remain DRAFT. **Next: a limited independent check of the N3 sentence (branch `verify/n3-check-2026-12-15`); the author's personal checks of debt items 2–4; then the pledge (author only), DRAFT labels and export.**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
-- [x] Additional Sources (3,000–5,000 words) — DRAFT, corrected through round 3; 4,912 words by C-locale `wc -w` including the AI statement (4,859 without) (`case-study/Emirates_Additional_Sources.md`)
-- [x] Main Case (1,500–3,000 words; author target 2,000–2,500) — DRAFT, corrected through round 3; 2,483 words of body text excluding discussion questions (`case-study/Emirates_Case.md`)
+- [x] Additional Sources (3,000–5,000 words) — DRAFT, corrected through round 3; 4,952 words by C-locale `wc -w` (4,981 UTF-8) (`case-study/Emirates_Additional_Sources.md`)
+- [x] Main Case (1,500–3,000 words; author target 2,000–2,500) — DRAFT, corrected through round 3; 2,541 words of body text excluding discussion questions (after S43 was added) (`case-study/Emirates_Case.md`)
 - [x] Supplement (500–1,500 words; author target 1,000–1,200) — DRAFT, corrected through round 4; 1,202 words of body text (author target 1,200) (`case-study/Emirates_Supplement.md`)
 - Teaching Note — optional; skipped
 
 ## Source Quality
 
-**Source Registry**: 41 eligible (T1: 4 held privately | T2: 37 | T3: 0); 14 excluded (X01–X14). S42 (Abu Dhabi Media Office, ICP announcement) added 2026-12-15
+**Source Registry**: 42 eligible (T1: 4 held privately | T2: 38 | T3: 0); 14 excluded (X01–X14). S42 (Abu Dhabi Media Office, ICP announcement) and S43 (Frost & Sullivan analyst white paper) added 2026-12-15
 **Storage**: public repo holds verbatim excerpts and citations; S01, S02, S05 and S06 full texts are in `sources/private/` (git-ignored)
 **Last Assessment**: 2026-12-14 r4 (`assess-sources-2026-12-14-r4.log`); evidence cross-check in `evidence-crosscheck-2026-12-14.md`
 **Assessment Result**: YELLOW 3.5/5 (Depth 3, Breadth 4, Reliability 3, Completeness 4). Independent original coverage 13/36 = 36% at r4; 13/37 = 35% after S38 (a company source) was added, no cap (marginal). Historical usage figures found (Sep 2021); no enrolment or 2025-expansion data. All three kit minimums MET (T1 protagonist voice via private full texts of S01 and S02; no waiver).

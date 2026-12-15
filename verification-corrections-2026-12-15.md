@@ -169,3 +169,37 @@ These are the author's decisions; nothing was trimmed to compensate.
 - "screenshots" (plural) is accurate.
 
 The AI statement, the methodology note and the record fixes were outside its scope and have not been independently checked.
+
+---
+
+## Addition (2026-12-15): analyst source S43
+
+**Input.** The author asked for an industry-analyst source, located by their ChatGPT research, to be verified and added concisely to the Main Case and Additional Sources. This closes the "industry analyst perspectives" gap noted when the professor's instructions were read on 14 Dec. Author: the same Claude session as rounds 1–4.
+
+**Source verification.**
+- **Fetching.** The PDF was refused by the session network at first. With the author's approval, `www.theairportshow.com` was added to the environment's allowed hosts. Claude then fetched and read all 18 pages.
+- **Date.** The cover says "Exclusively produced for Airport Show 2023", the text refers to "Q1 2023", and the PDF metadata gives 2 May 2023, so it is pre-freeze. The server's file date of 30 Nov 2026 reflects hosting, not authorship.
+- **Excerpt.** The author is confirmed as Shantanu Gangakhedkar, Frost & Sullivan. The excerpt file holds pages 1, 2, 5 and 13 verbatim, matched to the extracted PDF text; the two cover lines are joined because the PDF splits them.
+
+**Credibility and commercial context.**
+- **Classified INTERESTED.** It is commissioned analyst content for a supplier trade show, organised by RX, a commercial exhibition company. It presents airport technology as "a strong growth opportunity … for suppliers of airport technologies", and it advertises Frost & Sullivan's paid consulting.
+- **Patronage.** The show's current website, which postdates the freeze date, says it is held under the patronage of Emirates' chairman. This is recorded in the registry as context only, because the 2023 arrangement was not established.
+- **Content is general.** Page 5 offers no data and no Emirates-specific information. The cost and life-span sentence on page 13 concerns airport digitization in general.
+
+| Location | Change |
+|---|---|
+| Main Case, "Competitors and Industry Signals", after the SITA sentence | Added: "A 2023 Frost & Sullivan white paper, produced for Airport Show 2023, described airport technology as a growth opportunity for suppliers. It named Dubai and Abu Dhabi among airports that had begun deploying iris and facial recognition, and said that for airport digitization "Cost remains the major concern followed by the life span of the technologies deployed" [S43]." |
+| Additional Sources, Exhibit 4 (industry sources) | New S43 entry naming the commercial context and stating that it holds no Emirates or adoption data |
+| `sources/` | New excerpt file `reports/2023-05_frostsullivan_future-of-airports-whitepaper.md`; registry row S43; totals now 42 eligible (T2 = 38) |
+
+**Self-check (same session; draft only).** The tracer matched 119 of 119 quoted spans, including the new S43 quotation against the excerpt file and the extracted PDF.
+
+### Word counts after the addition
+
+| Document | `wc -w` C locale | `wc -w` UTF-8 | Body after header rule | Body excluding discussion questions | Limit |
+|---|---|---|---|---|---|
+| Additional Sources | 4,952 | 4,981 | — | — | 3,000–5,000 |
+| Main Case | 2,895 | 2,898 | 2,729 | 2,541 | 1,500–3,000 |
+| Supplement | 1,352 | 1,356 | 1,202 | — | 500–1,500 (unchanged) |
+
+All counts are within the assignment limits, which is the standard the author set on 15 Dec. The Main Case body excluding discussion questions (2,541) now exceeds the author's earlier 2,000–2,500 target. Additional Sources is 19 words under 5,000 by the UTF-8 count. **Next step:** a targeted independent check of the addition (branch `verify/s43-check-2026-12-15`).
