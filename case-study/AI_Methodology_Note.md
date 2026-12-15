@@ -1,0 +1,44 @@
+# AI Development Methodology Note
+
+**Applies to:** *Emirates at Dubai International* — Main Case, Technical Supplement and Additional Sources
+**Author:** Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026 · Instructor: Professor Silverman
+**Methodology:** Agentic AI Case Study Development Starter Kit, v4.5.0
+**Status:** DRAFT. This note describes the package as of 15 December 2026 and must be updated if any open item below is closed.
+
+---
+
+## What the AI tools did
+
+| Tool | Role |
+|---|---|
+| **Claude Code** (Anthropic) | Assessed and registered sources, wrote verbatim excerpt files, drafted all three documents, applied the author's revisions and three rounds of verification corrections, and ran the verification checks described below. |
+| **ChatGPT** (OpenAI), used by the author | Located candidate sources, among them the IATA 2024 passenger survey (S39), the NIST guideline (S41) and the Abu Dhabi Media Office release (S42). Reviewed drafts and verification findings, and reported reading original pages that Claude could not open. |
+| **Perplexity**, used by the author | Gathered early research leads and an evidence table, which Claude cross-checked against the source registry. Three quotations from this research could not be located in any source and were excluded. |
+
+The author chose the topic, framing and protagonist, decided every disputed point, and revised the drafts. No interviews were conducted.
+
+## How AI output was controlled
+
+- **A lead is not a source.** Material from ChatGPT or Perplexity entered the package only after the original source was read and registered with a dated, verbatim excerpt. Where only ChatGPT could read a page, its report is recorded as AI-assisted evidence, not as confirmation.
+- **Quotation rules.** Quotation marks enclose only words found in a registered excerpt. Square brackets mark corrections and an ellipsis marks an omission. Paraphrase is never placed in quotation marks.
+- **Unsourced content is logged.** Claims written from the AI's general knowledge were recorded in `verification-debt.yaml`, and none remain in the documents unsourced.
+- **Freeze date.** Nothing published after 3 November 2025 is used. Fourteen items published after that date, or undated, were excluded.
+
+## Verification performed
+
+1. **Independent verification** (15 Dec 2026) by a Claude Code session that had not drafted the documents. It traced 121 quoted spans, compared 264 excerpt paragraphs from 38 sources with the live pages and checked 40 bibliography URLs, of which 39 resolved. It reported 21 findings, none critical. Its finding F1, on a headline, was later shown to be wrong by the author's own screenshot and was withdrawn.
+2. **Corrections** in three rounds, each recorded in `verification-corrections-2026-12-15.md`.
+3. **Re-verification** of rounds 1 and 2 by a separate Claude Code session. It found 17 fixes complete, one fix incomplete and seven small new problems introduced by the corrections, all of which were then corrected.
+4. **Final checks**, each by a separate session limited to the changed passages: one of round 3, which found no critical or should-fix problems, and one of the last one-sentence correction to the Supplement.
+5. **The author's personal checks** (in progress). So far the author has personally confirmed one item, the S38 headline.
+
+Full reports are kept on the repository's `verify/` branches. Every step and every tool is logged in `ai-usage-log.md`.
+
+## Limitations
+
+- **Personal verification is incomplete.** Three items await the author's own confirmation: the wording and figures of Emirates' 6 September 2021 release (S38); the headlines of S16 and S20; and whether Dubai Media Office copies of four Emirates releases match the emirates.com originals.
+- **Some source text could not be read by machine.** emirates.com refused automated access. The S38 excerpt is a transcription of the author's screenshot, not text captured from the page, and one Main Case quotation ("began testing and implementing biometric technology") depends on it.
+- **Program figures are company or government claims.** Every number about Emirates' biometric program comes from Emirates or the GDRFA. No independent audit was found.
+- **The evidence base is public and partly paraphrased.** Several interviews are reported mostly in paraphrase and are not quoted as the speaker's words.
+- **AI checks are not proof.** A passed check means that check found nothing in what it examined. AI-drafted text may carry biases from the tools' training data.
+- **Word counts depend on the method.** Counts are recorded in `verification-corrections-2026-12-15.md` using two methods, because the course's counting method was not specified.

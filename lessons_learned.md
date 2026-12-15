@@ -542,7 +542,10 @@ holds, with the result now known: the tie-breaker was a person opening the page.
 named the 380,000 quotation in the Main Case. The correction round fixed it there and
 nowhere else, although the same S38-only wording sat inside quotation marks in Additional
 Sources Exhibit 1B. The re-verifier, reading all three documents cold, found it (R1).
-The same round's word-count trims introduced seven small new defects (N1–N7), among them
-"remains a question" becoming "remains contested". Lesson: when a finding names one
+Rounds 1 and 2 also introduced seven small new findings (N1–N7), three of them nits. Only
+two came from word-count trims (N3, where "remains a question" became "remains
+contested", and N4, where a trim removed a sentence's point of comparison); the others came
+from the fixes themselves. *(Corrected after the final check: as first written, this lesson
+said the trims caused all seven.)* Lesson: when a finding names one
 location, search every document for the same text before calling it fixed, and treat a
 trim made to hit a word limit as a change that can alter meaning.

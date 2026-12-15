@@ -5,6 +5,8 @@ Author: Rafah Shlla · ITEC-617 Information and Technology · American Universit
 Case date: 3 November 2025. Events after this date are not included.
 Status: DRAFT, awaiting the author's review.
 
+**AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections. Some checks remain open; see `case-study/AI_Methodology_Note.md`.
+
 *This supplement explains the industry and technology behind the case without repeating the narrative or answering the case question. Bracketed codes such as [S40] refer to sources in the Additional Sources document. Interpretation is marked as the supplement's own reading. Technical definitions follow NIST's digital identity guidelines [S41] or the case sources cited.*
 
 ---
@@ -26,7 +28,7 @@ Biometrics is spreading across this market. In IATA's 2024 survey, 46% of passen
 3. **Matching.** *Verification* (1:1) compares a live sample with one stored reference to check a claimed identity; *identification* (1:N) searches a database to see whether a person is already in it [S41]. The sources do not say which method each Emirates touchpoint uses.
 4. **Use at touchpoints.** Cameras at check-in, immigration, lounges and gates confirm the match and open the way. Emirates says its cameras recognize customers "from one metre away" [S06].
 
-Accuracy has improved, but concerns remain. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
+Accuracy has improved, but concerns have been raised. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
 
 **Why it matters.** Where the identity record sits, on a passenger's phone, with an airline or with a government, determines who controls the customer relationship and what could move to a new airport.
 

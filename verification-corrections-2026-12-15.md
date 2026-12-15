@@ -106,7 +106,7 @@ Requested by the author after reviewing round 1. **Same session again**, so the 
 | N7 | `lessons_learned.md`, lessons 3 and 4 | — | Lesson 4: "the number survives, the unverifiable wording goes"; lesson 3: "with that wording as the subheading" | Lesson 4 now says the number survives without the unverifiable wording, with a marked round-3 correction noting that Exhibit 1B still carried it until R1 and that Main Case line 52 ("began testing and implementing biometric technology", S38) is retained and disclosed pending debt item 2. Lesson 3 now reads "with the airport-innovations wording as the subheading". New lesson 11 records R1. | CORRECTED |
 | S38 note | Additional Sources, Exhibit 4, S38 entry | Author's screenshot | "Headline disputed between AI tools; retained by author decision (see `verification-corrections-2026-12-15.md`)" | "transcribed from, and headline confirmed by, the author's screenshot of the page. Verifier finding F1 was withdrawn as a verifier error." | CORRECTED |
 | Registry nits | `sources/Source_Registry.md`, S42 and S34 rows | S42 (live page) | S42: "Terminal A biometrics at Zayed International from Nov 2023"; S34: "RESTATES government announcement" | S42: "biometrics in the new terminal at Zayed International from Nov 2023" (S42's own words are "the new terminal"); S34: "RESTATES government announcement (S42)". | CORRECTED |
-| Word budget | Additional Sources | — | 4,989 words | Trimmed to **4,867** (C-locale `wc -w`) by tightening the introduction, reading notes, one interpretive caution, the 1C and IDEMIA notes, the Exhibit 4 format line, the exclusions line, and the descriptive notes of 13 bibliography entries (S01–S04, S06, S21, S29, S30, S32, S36–S39). No source, citation, figure, quotation, exhibit row or bibliography entry was removed. One provenance note moved out of the document: S39's "Located by the author's ChatGPT research" now appears only in the registry. To keep the Supplement body at 1,200 after N2–N4, "which ties portability" became "tying portability". | CORRECTED |
+| Word budget | Additional Sources | — | 4,989 words | Trimmed to **4,867** (C-locale `wc -w`) by tightening the introduction, reading notes, one interpretive caution, the 1C and IDEMIA notes, the Exhibit 4 format line, the exclusions line, the AP note in Theme E ("AP quoted the 2021 version") and "What the Evidence Does Not Show" item 3 ("omits biometrics") *(these two added after the final check, D4)*, and the descriptive notes of 13 bibliography entries (S01–S04, S06, S21, S29, S30, S32, S36–S39). No source, citation, figure, quotation, exhibit row or bibliography entry was removed. One provenance note moved out of the document: S39's "Located by the author's ChatGPT research" now appears only in the registry. To keep the Supplement body at 1,200 after N2–N4, "which ties portability" became "tying portability". | CORRECTED |
 
 **Unchanged by design.** The narrative structure, section order, strategic dilemma, discussion questions and research cutoff (3 Nov 2025) are untouched; the Main Case discussion questions were not edited. DRAFT status lines are kept. `verification-debt.yaml` statuses are unchanged (items 2, 3 and 4 open for the author). `VERIFICATION_PLEDGE.md` is not completed.
 
@@ -117,9 +117,47 @@ Requested by the author after reviewing round 1. **Same session again**, so the 
 | Document | `wc -w` whole file (C locale) | `wc -w` whole file (UTF-8) | Body text | Body excluding discussion questions | Limit / target |
 |---|---|---|---|---|---|
 | Additional Sources | 4,867 | 4,896 | — | — | 3,000–5,000; author target 4,850–4,900 |
-| Main Case | 2,783 | 2,786 | 2,670 | 2,482 | Range 1,500–3,000; author target 2,000–2,500 body |
+| Main Case | 2,784 | 2,787 | 2,671 | 2,483 | Range 1,500–3,000; author target 2,000–2,500 body. *(Corrected after the final check, D3: first recorded as 2,783 / 2,786 / 2,670 / 2,482, counted before the last "director general" edit.)* |
 | Supplement | 1,297 | 1,301 | 1,200 | — | Range 500–1,500; author target 1,000–1,200 body |
 
 The UTF-8 count is higher because it counts free-standing symbols (—, ⚑, ·) as words; body counts use the record's earlier method (whitespace-separated tokens after the header rule).
 
 **Next step.** A final independent check, limited to the passages changed in this round, using `verification-handoff-prompt-round3.md`. Report due on branch `verify/final-check-2026-12-15`.
+
+---
+
+## Round 4 (2026-12-15): final-check follow-ups and AI disclaimers
+
+**Input.** The final independent check of round 3 (`final-check-report-2026-12-15.md` on branch `verify/final-check-2026-12-15`, verifying 474934e, not merged) found no critical or should-fix defects. It left N3 PARTLY FIXED and reported four small issues, D1–D4. The author asked for N3 and D1–D4 to be resolved, for AI disclaimers to be added to all three documents, and for a brief independent check limited to the revised N3 sentence. Corrector: the same Claude session as rounds 1–3.
+
+| ID | Location | Source checked | Before | After | Status |
+|---|---|---|---|---|---|
+| N3 | Supplement §2 | S14: "Concerns have been voiced over the historical accuracy of biometric algorithms…" | "Accuracy has improved, but concerns remain." | "Accuracy has improved, but concerns have been raised." (the author's wording) | CORRECTED; sent for a limited independent check |
+| D1 | `lessons_learned.md` lesson 11; `ai-usage-log.md` step 11 | Re-verification report | Attributed all or most of N1–N7 to word-count trims | Only N3 and N4 came from trims; the rest came from the fixes themselves. N1–N7 are four minor findings and three nits. Each passage carries a marked correction. | CORRECTED |
+| D2 | Additional Sources, Exhibit 4, S38 entry | Correction record (F1 row); S38 excerpt file | "the author's screenshot of the page" | "the author's screenshots of the page". The 14 Dec screenshot supplied the transcription; the 15 Dec screenshot confirmed the headline. | CORRECTED; one word, included in the limited check |
+| D3 | Round 3 word-count table; `PROJECT_CONTEXT.md` | `wc -w` | Main Case 2,783 / 2,786 / 2,670 / 2,482 | 2,784 / 2,787 / 2,671 / 2,483, with the original figures kept in a note | CORRECTED |
+| D4 | Round 3 "Word budget" row | Diff 773731f..474934e | Omitted two trims | Adds the AP note and "What the Evidence Does Not Show" item 3, marked as added after the final check | CORRECTED |
+
+**AI disclaimers (new).**
+- **Each document** now has a 53-word "AI use" statement in its header block, above the header rule. It names Claude Code, ChatGPT and Perplexity, the verification by separate sessions, and the fact that some checks remain open. It points to a new file, `case-study/AI_Methodology_Note.md`, which covers the tools' roles, how AI output was controlled, the verification performed and the limitations.
+- **Additional Sources:** its status line's "Compiled with AI assistance (Claude Code); see `ai-usage-log.md`" is replaced by the new statement. The DRAFT label is kept in every document.
+- **Departure from the kit's default.** `add-disclaimers.md` places the methodology note inside Additional Sources. That would push Additional Sources over 5,000 words, so the note is a separate file. Footer blocks were not added, for the same reason.
+- **Integrity claims audited.** No document asserts that all quotations are verbatim or independently verified. Additional Sources says each source code "points to a verbatim excerpt file"; the S38 excerpt is a transcription of the author's screenshot, which the methodology note discloses.
+- **Not independently checked.** The disclaimers and the methodology note were not included in the limited check, as the author instructed.
+
+**Self-check (same session; draft only).** The tracer matched all 118 quoted spans in the three documents. Debt statuses and DRAFT labels are unchanged.
+
+### Word counts after round 4
+
+| Document | `wc -w` C locale | `wc -w` UTF-8 | Excluding the 53-word AI statement (C / UTF-8) | Body after header rule | Body excluding discussion questions | Limit / target |
+|---|---|---|---|---|---|---|
+| Additional Sources | 4,912 | 4,941 | 4,859 / 4,888 | 4,827 | — | 3,000–5,000; author target ≈4,850–4,900 |
+| Main Case | 2,837 | 2,840 | 2,784 / 2,787 | 2,671 | 2,483 | Range 1,500–3,000; author target 2,000–2,500 body |
+| Supplement | 1,352 | 1,356 | 1,299 / 1,303 | **1,202** | — | Range 500–1,500; author target 1,000–1,200 body |
+| AI Methodology Note | 723 | 728 | — | — | — | No limit set |
+
+**Two counts are outside the author's own targets, though within the assignment limits:**
+- **Supplement body: 1,202.** The N3 wording adds two words; the author's target is 1,200 and the limit 1,500.
+- **Additional Sources: 4,912 (C) / 4,941 (UTF-8) with the AI statement.** That is above the 4,850–4,900 target but under 5,000. Without the statement it is 4,859 / 4,888.
+
+These are the author's decisions; nothing was trimmed to compensate.

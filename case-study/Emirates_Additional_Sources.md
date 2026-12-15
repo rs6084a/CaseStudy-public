@@ -4,7 +4,9 @@
 
 **Author:** Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026 · Instructor: Professor Silverman
 **Case freeze date:** 3 November 2025. Nothing published after this date is used.
-**Status:** DRAFT for author review (2026-12-14). Compiled with AI assistance (Claude Code); see `ai-usage-log.md`.
+**Status:** DRAFT for author review (2026-12-14).
+
+**AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections. Some checks remain open; see `case-study/AI_Methodology_Note.md`.
 
 ---
 
@@ -294,7 +296,7 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 - **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting; the principal critical source on privacy. <https://www.voanews.com/a/middle-east_dubai-airport-travelers-eyes-become-their-passports/6202997.html>
 - **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only pre-freeze usage figures found. Its 568,000 figure is self-service kiosks, not biometrics (see S38). <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
 - **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures. <https://simpleflying.com/emirates-triples-summer-passengers/>
-- **[S38]** Emirates. "Emirates carried 15.8 million passengers as the largest international airline in 2020." Emirates media centre, 6 Sep 2021. The original behind S30 and S31; transcribed from, and headline confirmed by, the author's screenshot of the page. Verifier finding F1 was withdrawn as a verifier error. <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
+- **[S38]** Emirates. "Emirates carried 15.8 million passengers as the largest international airline in 2020." Emirates media centre, 6 Sep 2021. The original behind S30 and S31; transcribed from, and headline confirmed by, the author's screenshots of the page. Verifier finding F1 was withdrawn as a verifier error. <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
 - **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06; confirms its wording. <https://gulfnews.com/business/aviation/at-dubai-airport-your-face-is-your-boarding-pass-when-flying-emirates-1.500331626>
 
 ### The DWC decision

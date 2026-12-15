@@ -5,6 +5,8 @@ Author: Rafah Shlla · ITEC-617 Information and Technology · American Universit
 Case date: 3 November 2025. Events after this date are not included.
 Status: DRAFT IN PROGRESS. All sections drafted and revised after the author's review.
 
+**AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections. Some checks remain open; see `case-study/AI_Methodology_Note.md`.
+
 *Reading conventions: bracketed codes such as [S06] refer to the numbered sources in the Additional Sources document, and the factual statements in each paragraph come from the sources cited there. Interpretation and calculations are the case author's own and are worded as such (for example, *by this case's calculation* or *the remarks leave open*).*
 
 ---
