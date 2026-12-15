@@ -22,6 +22,7 @@
 - The 568,000 figure refers to **self-service check-in and bag drop kiosks**, not biometrics. Do not use it as a biometric figure.
 - "Customers" does not establish unique individuals, since repeat use is not addressed, or registrations. It is not a measure of adoption of the 2025 expansion.
 - The headline is not visible in the screenshot. The browser tab and the page's share box read "Emirates carried 15.8 million passengers as the largest international airline in 2020", which may be the page title. The author should confirm it.
+- **Headline disagreement between AI tools (2026-12-15).** The independent Claude verification (report on branch `verify/independent-2026-12-15`, F1) could not open this page; search-engine titles for this URL read "Emirates airport innovations facilitate safe resumption of travel and further enhance customer experience". The author's ChatGPT check reports reopening the page and finding "Emirates carried 15.8 million passengers as the largest international airline in 2020" as the main heading, with the airport-innovations wording as the subheading. The author decided to keep the existing headline. Neither tool's reading has been confirmed by the author in person (verification-debt item 3 stays open).
 - "In 2019, Emirates began testing and implementing biometric technology" is now the company's own wording (S30 gave it as reporter paraphrase).
 
 ## Excerpts

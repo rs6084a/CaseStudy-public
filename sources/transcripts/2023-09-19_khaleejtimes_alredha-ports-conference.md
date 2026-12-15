@@ -19,6 +19,7 @@
 ## Notes for use
 
 - Contains direct quotations of Adel Al Redha and of Maj. Gen. Obaid Muhair bin Suroor (GDRFA). The quotation "If governments exchange data, then international passengers can use their own biometrics…" belongs to Maj. Gen. Obaid, NOT Al Redha.
+- 2026-12-15 (correction F9): the paragraph beginning "Major General Obaid said technology will replace…" was added from the live page, immediately before "Going forward, he said…". Without it, the excerpt made the "If governments exchange data…" quotation appear to follow the Vision-Box CEO (Leitmann). The live page puts the two paragraphs consecutively, so "he" is Maj. Gen. Obaid.
 - The word "automaton" in Al Redha's quotation is printed as such (likely error for "automation"); if quoted, use the bracket convention: automaton [automation].
 
 ## Excerpts
@@ -59,7 +60,7 @@ He stressed that artificial intelligence (AI) will be a key in collecting inform
 
 Miguel Leitmann, co-founder and group CEO at Vision-Box, said biometrics are the new normal and face is key for a smooth flow of travellers. “Free flow is becoming more common, secure and accepted by governments, businesses and travellers,” said Leitmann.
 
-[…]
+Major General Obaid said technology will replace the human factor at ports and airports and create new jobs but in different roles such as monitoring and analysing other processes.
 
 Going forward, he said there would be a common database among different countries, but right now it is a big challenge. “If governments exchange data, then international passengers can use their own biometrics to move from one country to another.”
 

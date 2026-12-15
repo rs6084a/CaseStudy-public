@@ -57,16 +57,16 @@ GDRFA also appears as GDRFAD and, in 2025, as the "General Directorate of Identi
 | Nov 2025 | Eligibility | Age 18 or older; Emirates Skywards membership; individual registration; consent to use GDRFA data | Registration rules | S06 |
 | Nov 2025 | Enrolment or usage of the expansion | **Not disclosed** | n/a | S06 |
 
-### 1C. Airport-wide immigration technology at DXB (GDRFA and Dubai Airports figures; all airlines)
+### 1C. Processing times at DXB (mainly GDRFA and Dubai Airports figures)
 
 | Date | Metric | Value | Source |
 |---|---|---|---|
 | Oct 2017 | Smart Tunnel design target (GITEX demonstration) | "within 15 seconds" | S22 |
 | Feb 2018 | Smart gates at DXB; transaction time; share of passengers using them | 127 gates; "10-15 seconds"; "only 17 per cent" | S23 |
 | Dec 2018 | Smart gate users in 2018; gates; share of passengers | 10,684,980; 122 gates; 22.3% | S26 |
-| Sep 2019 | Identity check at US-bound boarding (US CBP system) | "two seconds or less" (company claim) | S27 |
+| Sep 2019 | Emirates boarding on US flights (US CBP system, not airport-wide) | "two seconds or less" (company claim) | S27 |
 | Mar 2021 | Iris-enabled procedures (GDRFA official) | "around five to six seconds" | S29 |
-| Oct 2025 | DXB "Red Carpet Smart Corridor" | "as little as six seconds"; "up to 10 people at once" | S36 |
+| Oct 2025 | DXB "Red Carpet Smart Corridor" (reporter's description) | "as little as six seconds"; "up to 10 people at once" | S36 |
 
 The 2018 gate counts differ between February (127) and December (122). The sources do not explain the difference.
 
@@ -84,7 +84,7 @@ The 2018 gate counts differ between February (127) and December (122). The sourc
 | DXB passengers, 2023 | 86.9 million | S16 |
 | Distance from DXB to DWC | About 45 km | S16 |
 
-Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gulf News's paraphrase).
+Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gulf News's paraphrase). First-phase capacity also varies: 150 million (S10) versus "nearly 160 million" (Sheikh Ahmed, S08).
 
 ### 1E. Benchmarks and passenger attitudes
 
@@ -94,7 +94,7 @@ Opening dates vary by speaker: 2032 (phase 1), 2033 (terminal opening), 2034 (Gu
 | Abu Dhabi enrolment model | Auto-enrolment from government data. "eliminating the need for prior registration for departing passengers" (Jul 2024) | S33, S34 |
 | Abu Dhabi Smart Travel processing time | "from 25 seconds to just seven seconds" (ICP director-general); 72% less (author's arithmetic) | S34 |
 | Qatar (Hamad International Airport) | 2016 biometric exit pilot with SITA; "Smart Airport" vision launched May 2016 | S35 |
-| Orlando International (US) full facial-recognition deployment | $4 million for 30 international departure gates | S15 |
+| Orlando International (US) full facial-recognition deployment (reported 2019) | $4 million for 30 international departure gates and two federal inspection areas | S15 |
 | Biometric users worldwide (SITA, cited by Khaleej Times) | 155 million today; projected 1.27 billion by 2029 | S36 |
 | Travellers who have never used biometrics (SITA) | Down from 41% to 31% in a year | S36 |
 | Passengers who want to use biometric data instead of passports and boarding passes (IATA 2024 Global Passenger Survey, N = 13,487) | 73% | S39 |
@@ -280,7 +280,7 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 - **[S06]** Emirates. "Speedy, Seamless, Secure – Emirates invests in innovative facial recognition technology across Dubai International (DXB)." Dubai Media Office, 3 Nov 2025. The freeze-date event. Contains no adoption data, no vendor and no mention of DWC. <https://mediaoffice.ae/en/news/2025/november/03-11/emirates-invests-in-innovative-facial-recognition-technology>
 - **[S21]** "Soon, no more manual passport checks at Dubai airport Terminal 3." *Khaleej Times*, 27 Jun 2017. ⚑ A joint stakeholder release. It is the earliest dated record of the collaboration. <https://www.khaleejtimes.com/uae/soon-no-more-manual-passport-checks-at-dubai-airport-terminal-3>
 - **[S28]** Emirates. "Emirates launches integrated biometric path at the airport for added convenience." Dubai Media Office, 23 Oct 2020. The launch release. <https://mediaoffice.ae/en/news/2020/october/23-10/emirates>
-- **[S32]** Emirates and GDRFA. "Emirates and GDRFA sign landmark biometric data agreement." Dubai Media Office, 15 Nov 2022. The formal data agreement. It describes the "pre-populated" GDRFA database. <https://mediaoffice.ae/en/news/2022/November/15-11/Emirates%20and%20GDRFA>
+- **[S32]** Emirates and GDRFA. "Emirates and GDRFA sign landmark biometric data" [sic; headline as published]. Dubai Media Office, 15 Nov 2022. The formal data agreement. It describes the "pre-populated" GDRFA database. <https://mediaoffice.ae/en/news/2022/November/15-11/Emirates%20and%20GDRFA>
 
 ### News coverage of the program
 
@@ -294,7 +294,7 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 - **[S29]** Associated Press. "At Dubai Airport, Travelers' Eyes Become Their Passports." VOA News, 7 Mar 2021. Independent international reporting. The principal critical source on privacy. <https://www.voanews.com/a/middle-east_dubai-airport-travelers-eyes-become-their-passports/6202997.html>
 - **[S30]** Team KT. "Dubai: Emirates handles over 1.2 million passengers in summer months." *Khaleej Times*, 6 Sep 2021. ⚑ The only usage figures this research found before the freeze date. The figure of 568,000 in the same article refers to self-service kiosks, not biometrics (see S38). <https://www.khaleejtimes.com/aviation/dubai-emirates-handles-over-1-2-million-passengers-in-summer-months>
 - **[S31]** "In Recovery: Emirates Triples 2021 Summer Passenger Numbers Vs 2020." *Simple Flying*, 6 Sep 2021. ⚑ A second copy of the S30 figures. <https://simpleflying.com/emirates-triples-summer-passengers/>
-- **[S38]** Emirates. "Emirates carried 15.8 million passengers as the largest international airline in 2020." Emirates media centre, 6 Sep 2021. The original behind S30 and S31; transcribed from the author's screenshot. <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
+- **[S38]** Emirates. "Emirates carried 15.8 million passengers as the largest international airline in 2020." Emirates media centre, 6 Sep 2021. The original behind S30 and S31; transcribed from the author's screenshot. Headline retained on the author's ChatGPT check; an independent Claude check found search titles giving the airport-innovations wording (see `verification-corrections-2026-12-15.md`). <https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/>
 - **[S37]** Varma, Anupam. "At Dubai airport, your face is your boarding pass when flying Emirates." *Gulf News*, 3 Nov 2025. ⚑ Reproduces S06. It confirms S06's wording, because the emirates.com original could not be read. <https://gulfnews.com/business/aviation/at-dubai-airport-your-face-is-your-boarding-pass-when-flying-emirates-1.500331626>
 
 ### The DWC decision
@@ -304,12 +304,12 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 - **[S10]** "Dubai's new airport: First phase of Al Maktoum International to be ready by 2032." *Khaleej Times*, 8 May 2025. Original reporting of Dubai Aviation City Corporation statements. <https://www.khaleejtimes.com/uae/dubais-new-airport-first-phase-of-al-maktoum-international-airport-to-be-ready-by-2032>
 - **[S16]** Associated Press. "Dubai to move international airport to $35B facility in 10 years." VOA News, 28 Apr 2024. Independent international reporting. <https://www.voanews.com/a/dubai-to-move-international-airport-to-35b-facility-in-10-years-/7588346.html>
 - **[S17]** "Dubai announces $35bn construction of world's largest airport terminal." *Al Jazeera*, 29 Apr 2024. ⚑ Largely restates official statements. <https://www.aljazeera.com/economy/2024/4/29/dubais-ruler-announces-construction-of-worlds-largest-airport-terminal>
-- **[S18]** Bhutia, Peden Doma. "Dubai Begins Work on World's Largest Airport Project." *Skift*, 28 Apr 2024. ⚑ The title is reconstructed and must be confirmed before citing. <https://skift.com/2024/04/28/dubai-begins-work-on-worlds-largest-airport-project/>
+- **[S18]** Bhutia, Peden Doma. "Dubai Begins Work on 'World's Largest Airport' Project." *Skift*, 28 Apr 2024. ⚑ Restates the government announcement. <https://skift.com/2024/04/28/dubai-begins-work-on-worlds-largest-airport-project/>
 
 ### Industry, vendor, advocacy and benchmark sources
 
 - **[S12]** Human Rights Watch. "UAE: Mass Surveillance Threatens Rights, COP28 Outcome." 30 Nov 2023. An advocacy position. <https://www.hrw.org/news/2023/11/30/uae-mass-surveillance-threatens-rights-cop28-outcome>
-- **[S13]** IDEMIA Public Security. "IPS and GDRFA Dubai sign strategic partnership for new Al Maktoum Airport." 11 Dec 2024. Vendor material (INTERESTED). <https://www.idemia.com/news/ips-and-gdrfa-dubai-sign-strategic-partnership-new-al-maktoum-airport-2024-12-11/>
+- **[S13]** IDEMIA Public Security. "IPS and GDRFA – Dubai Sign Strategic Partnership for New Al Maktoum Airport." 11 Dec 2024. Vendor material (INTERESTED). <https://www.idemia.com/news/ips-and-gdrfa-dubai-sign-strategic-partnership-new-al-maktoum-airport-2024-12-11/>
 - **[S14]** SITA. "Face the Future — Get it right: SITA biometrics white paper." c. Oct 2025. Vendor material (INTERESTED). <https://www.sita.aero/globalassets/docs/white-papers/sita-biometrics-white-paper.pdf>
 - **[S15]** "Orlando International Airport's full deployment of Biometric Entry and Exit cost $4 million." *Biometric Update*, 12 Mar 2019. ⚑ A US cost benchmark. <https://www.biometricupdate.com/201903/orlando-international-airports-full-deployment-of-biometric-entry-and-exit-cost-4-million>
 - **[S19]** IATA. "Arriving at the Airport 'Ready to Fly' is Closer to Reality with New Industry Standards." 6 Dec 2022. Industry body. <https://www.iata.org/en/pressroom/2022-releases/2022-12-06-05/>

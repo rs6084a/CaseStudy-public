@@ -16,7 +16,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Writing. Additional Sources and Main Case drafted (2026-12-14); **All three documents drafted. Next: independent verification by a fresh session (prompt in `verification-handoff-prompt.md`), then disclaimers, pledge, export. Verification debt: item 1 resolved (claim removed by the author), item 5 resolved; items 2–4 carry AI-assisted (ChatGPT) confirmation but stay open for the author's personal check.**
+**Phase**: Verification and correction. Independent verification completed 2026-12-15 (report on branch `verify/independent-2026-12-15`, not merged: 0 critical, 7 should-fix, 14 minor). Corrections applied to `main` 2026-12-15 (`verification-corrections-2026-12-15.md`). **Next: re-verification of the correction round by a session that did not make it; the author's personal checks of debt items 2–4 (including the S38 headline disagreement between ChatGPT and Claude); then disclaimers, the pledge (author only) and export.**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
 - [x] Additional Sources (3,000–5,000 words) — DRAFT, 2026-12-14, 4,795 words by `wc -w` (3,170 excluding tables), URLs added per the professor's instructions (`case-study/Emirates_Additional_Sources.md`); awaiting author review

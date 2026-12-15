@@ -45,7 +45,3 @@ Earlier this week, Lieutenant General Mohammed Ahmed Al Marri, Director General 
 […]
 
 However, Al Zaffin said it might take some time to put that into practice. “We are looking forward to be a borderless airport where people can move through without customs and immigration,” he said. “That is the plan. How much of it we do at the test stage and how much we do at the later stages remains to be seen.”
-
-[…]
-
-However, Al Zaffin said it might take some time to put that into practice. “We are looking forward to be a borderless airport where people can move through without customs and immigration,” he said. “That is the plan. How much of it we do at the test stage and how much we do at the later stages remains to be seen.”

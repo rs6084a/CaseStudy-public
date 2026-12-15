@@ -13,7 +13,7 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-12-14"
+last_updated: "2026-12-15"
 # Session 1 (2026-12-14): Additional Sources drafted. The draft contains no claims from AI
 # general knowledge that are left unsourced (two found during self-review were removed:
 # "Doha" and an unqualified "only source" claim). The items below are verification tasks
@@ -34,18 +34,21 @@ items:
     source_needed: "The emirates.com release of 6 Sep 2021 (could not be read automatically), to confirm the wording and whether the figure counts boardings or people"
     note: "2026-12-14: author reports that ChatGPT read the original (https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/) and found over 58,000 customers using biometric lounge access and more than 380,000 customers using biometric boarding gates. Main Case section 4 is worded accordingly. A second automated fetch by this session was blocked, so this session has not read the original. Later on 2026-12-14, the author supplied a screenshot of the original page, showing 'over 58,000 customers' (lounge) and 'more than 380,000 customers have used biometric gates to board their flight'; it was registered as S38 and transcribed by the AI. The screenshot does not show the release date. The item stays open until the author confirms it."
     ai_assisted_verification: "2026-12-14: the author's ChatGPT cross-check of the original publication confirmed the 58,000 and 380,000 figures and that 568,000 refers to self-service kiosks, not biometric boarding. Matches S38 as transcribed. Not yet the author's personal confirmation."
+    independent_verification_note: "2026-12-15: independent Claude verification (branch verify/independent-2026-12-15, F2) confirmed the figures against the live S30 and S31 pages; the S38 wording itself could not be read (emirates.com unreachable). The Main Case now paraphrases the figures and cites S30, S31 and S38. Status unchanged: open for the author's personal confirmation."
     status: flagged
     date_added: "2026-12-14"
   - claim: "Titles of S16 (AP via VOA), S20 (IATA) and S38 (Emirates, Sep 2021) are taken from the URL or are descriptive"
     document: "Additional Sources (Exhibit 4)"
     source_needed: "Open each page in a browser and confirm the headline"
     ai_assisted_verification: "2026-12-14: the author's ChatGPT cross-check confirmed: S16 'Dubai to move international airport to $35B facility in 10 years', Associated Press, 28 Apr 2024; S20 'Fully Digital Travel Experience Closer to Reality', IATA, 30 Oct 2024; S38 'Emirates carried 15.8 million passengers as the largest international airline in 2020', Emirates, 6 Sep 2021. Bibliography, registry and excerpt headers updated. Not yet the author's personal confirmation."
+    independent_verification_note: "2026-12-15: independent Claude verification confirmed the S16 and S20 headlines on the live pages. For S38, search-engine titles give 'Emirates airport innovations facilitate safe resumption of travel and further enhance customer experience'; the author's ChatGPT review reports this is the subheading and the 15.8m wording the main heading. The headline is retained by author decision; the disagreement is recorded in verification-corrections-2026-12-15.md. Status unchanged: open for the author's personal confirmation."
     status: unverified
     date_added: "2026-12-14"
   - claim: "Wording of S05, S06, S28 and S32 as published by the Dubai Media Office matches the emirates.com originals"
     document: "Additional Sources (all exhibits)"
     source_needed: "Manual comparison with the emirates.com media-centre pages (refused automated access)"
     ai_assisted_verification: "2026-12-14: the author's ChatGPT cross-check located the four emirates.com originals and confirmed their key figures and wording against the Dubai Media Office copies. A full side-by-side comparison is retained for the author's personal review."
+    independent_verification_note: "2026-12-15: independent Claude verification matched the S05, S06, S28 and S32 excerpts to the live Dubai Media Office pages (and S06 to the Gulf News copy, S37); comparison with the emirates.com originals NOT RUN (unreachable). Status unchanged: open."
     status: unverified
     date_added: "2026-12-14"
   - claim: "General definitions marked † in the Supplement (biometrics, verification 1:1, identification 1:N, liveness detection, ePassport, DTC description, ORAT description), and the 1:1 / 1:N distinction in section 2"

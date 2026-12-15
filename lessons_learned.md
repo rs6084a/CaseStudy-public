@@ -472,3 +472,40 @@ fine; the script was matching across separate quotations and keeping Markdown
 blockquote markers. The fix went into the script, not the document. Lesson: the
 kit's question ("if this check were broken, what would it print?") applies to false
 alarms too. A broken checker can fail loudly as easily as silently.
+
+## Case: Emirates DXB biometrics — 2026-12-15 (independent verification and corrections)
+
+**3. Two AI tools can disagree about a fact neither has shown you.** For S38's headline,
+an independent Claude session (which could not open emirates.com) found search-engine
+titles naming the page "Emirates airport innovations facilitate safe resumption of travel…".
+ChatGPT, via the author, reported opening the page and finding a different main heading
+("Emirates carried 15.8 million passengers…"), with that wording as the subheading. Both
+answers sound confident; neither came with evidence the author could inspect. The author
+kept the existing headline and recorded the disagreement. Lesson: when tools disagree,
+the tie-breaker is a human opening the page, not a third tool or a vote. Until then the
+item stays open (debt item 3).
+
+**4. A correct quotation can rest on uncheckable wording.** The 380,000 figure was
+corroborated by three copies of one Emirates release, but the exact words placed in
+quotation marks existed only in an AI transcription of the author's screenshot, which is
+not in the repository. The fix was to paraphrase and cite all three copies: the number
+survives, the unverifiable wording goes.
+
+**5. Excerpts can mislead by omission.** The S01 excerpt was verbatim but skipped the
+paragraph naming Maj. Gen. Obaid. Read alone, it made his quotation appear to follow
+the Vision-Box CEO, so a checker using only the public file would have flagged a correct
+attribution as wrong. Lesson: when excerpting, keep the sentence that identifies the
+speaker, even if it carries no content.
+
+**6. Small wording drifts change claims.** The independent pass found no fabricated
+quotations and no arithmetic errors. Its should-fix findings were all drifts in framing:
+"announced" became "removed"; the case's own 72% became "Abu Dhabi reports"; two camera
+counts four years apart became "took the equipment from 30 to 200"; and a comparison
+across fiscal years read as "that year's". Each sentence was defensible on its own, and
+each overstated its source. These are exactly the defects an authoring session reads
+past, because it knows what it meant.
+
+**7. The corrector is not the re-verifier.** The session that wrote the verification
+report also applied the corrections. It re-ran its own tracer (clean), but by the kit's
+rule that is a draft check. A separate session must confirm that each fix landed and that
+the round introduced nothing new.

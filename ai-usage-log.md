@@ -228,3 +228,22 @@ work resumes in this session, later rows are added above and this summary is upd
 2. Read `READING_A_CASE.md`; confirm the reconstructed titles of S16, S18 and S20.
 3. On the author's approval: `/write-document` for Additional Sources, then Main Case, then Supplement, with a gate check after each.
 4. `VERIFICATION_PLEDGE.md` before submission, ideally verified by a fresh session (not this one).
+
+---
+
+## Session 2: 2026-12-15 (independent verification, then corrections)
+
+### Running log
+
+| Step | Tool / actor | What happened |
+|---|---|---|
+| 1 | Claude Code (fresh session; did not author the documents) | Ran the independent verification in `verification-handoff-prompt.md` against `main` at 5dd1210, with the tree frozen (word counts unchanged start to end). Traced 121 quoted spans; tested the tracer with two planted false quotations, and it caught both. Compared 264 excerpt paragraphs from 38 sources with the live pages, all faithful. Requested 40 bibliography URLs: 39 resolved; emirates.com (S38) was unreachable, and a retry with browser-like headers was blocked by the session's safety controls. Report: `verification-report-2026-12-15.md` on branch `verify/independent-2026-12-15` (not merged). Result: 0 critical, 7 should-fix (F1–F7), 14 minor (F8–F21). |
+| 2 | ChatGPT, via the author | Reviewed F1–F7. **Disagreed on F1**: reports reopening the emirates.com page and finding the 15.8-million-passengers headline as the main heading, with the airport-innovations wording as the subheading. Agreed with F2–F7 and specified the corrections. |
+| 3 | Author | Decided: keep the S38 headline and record the disagreement; apply F2–F7 as ChatGPT specified; evaluate F8–F21 one by one; fix the S01 excerpt gap; do not close personal verification items or the pledge. |
+| 4 | Claude Code (the same session as step 1) | Applied the corrections to all three documents and to the S01, S10 and S38 source files and the registry. Wrote `verification-corrections-2026-12-15.md`. Self-check: tracer 121/121 spans matched; S01 and S10 excerpts match the live pages. **Corrector and verifier were the same session for this round, so the corrections need a separate re-verification.** |
+
+### Cross-tool verification: what each tool caught and missed
+
+- **Claude caught what the authoring session's own checks missed:** a quotation whose exact wording exists only in a screenshot transcription (F2); an announced project described as completed (F3); the case's own calculation attributed to Abu Dhabi in a discussion question (F4); an implied before-and-after camera count (F5); a comparison across fiscal periods (F6); and an excerpt file that dropped the paragraph naming the speaker, so that, read alone, a correct attribution looked wrong (F9).
+- **ChatGPT and Claude disagree on F1 (S38 headline).** Claude had no access to the page and relied on search-engine titles. ChatGPT reports reading the page. Neither reading has been checked by a human. The earlier ChatGPT cross-check (2026-12-14) had "confirmed" the same headline, so the two ChatGPT readings agree with each other but not with the search titles. The author kept the headline; debt item 3 stays open.
+- **Agreement is not confirmation.** On F2–F7, ChatGPT agreed with Claude's findings. That raises confidence that the findings are reasonable, but it does not verify the corrected text. A separate session still has to check the correction round.

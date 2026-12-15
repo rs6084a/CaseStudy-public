@@ -5,15 +5,15 @@ Author: Rafah Shlla · ITEC-617 Information and Technology · American Universit
 Case date: 3 November 2025. Events after this date are not included.
 Status: DRAFT, awaiting the author's review.
 
-*This supplement explains the industry and technology behind the case. It does not repeat the narrative or answer the case question. Bracketed codes such as [S40] refer to sources in the Additional Sources document. Interpretation is marked as the supplement's own reading. Technical definitions follow NIST's digital identity guidelines [S41] or the case sources cited.*
+*This supplement explains the industry and technology behind the case without repeating the narrative or answering the case question. Bracketed codes such as [S40] refer to sources in the Additional Sources document. Interpretation is marked as the supplement's own reading. Technical definitions follow NIST's digital identity guidelines [S41] or the case sources cited.*
 
 ---
 
 ## 1. Industry Economics
 
-Airlines earn thin margins on very large revenues. In June 2025, IATA forecast record global revenue of $979 billion for 2025 but net profit of $36.0 billion, a margin of 3.7%, and a record 4.99 billion travellers [S40]. IATA's Director General, Willie Walsh, said the profit "equates to just $7.20 per passenger per segment" [S40].
+Airlines earn thin margins on large revenues. In June 2025, IATA forecast record global revenue of $979 billion for 2025 but net profit of $36.0 billion, a margin of 3.7%, and a record 4.99 billion travellers [S40]. IATA's Director General, Willie Walsh, said the profit "equates to just $7.20 per passenger per segment" [S40].
 
-The Middle East is the exception. IATA forecast that the region's carriers would earn the strongest margin of any region, 8.7%, and "the highest net profit per passenger among the regions," while warning that aircraft delivery delays would limit capacity growth [S40]. Emirates reported an airline profit margin of 14.9% on 53.7 million passengers in 2024-25 [S05]. The hubs are large and growing: DXB handled 86.9 million passengers in 2023 [S16], and DWC is planned for 260 million a year [S10].
+The Middle East is the exception. IATA forecast that the region's carriers would earn the strongest margin of any region, 8.7%, and "the highest net profit per passenger among the regions," while warning that aircraft delivery delays would limit capacity growth [S40]. Emirates reported an airline profit margin of 14.9% on 53.7 million passengers in 2024-25 [S05]. The hubs are large: DXB handled 86.9 million passengers in 2023 [S16], and DWC is planned for 260 million a year [S10].
 
 Biometrics is spreading across this market. In IATA's 2024 survey, 46% of passengers had used biometrics at an airport that year [S39].
 
@@ -26,7 +26,7 @@ Biometrics is spreading across this market. In IATA's 2024 survey, 46% of passen
 3. **Matching.** *Verification* (1:1) compares a live sample with one stored reference to check a claimed identity; *identification* (1:N) searches a database to see whether a person is already in it [S41]. The sources do not say which method each Emirates touchpoint uses.
 4. **Use at touchpoints.** Cameras at check-in, immigration, lounges and gates confirm the match and open the way. Emirates says its cameras recognize customers "from one metre away" [S06].
 
-Accuracy has improved but remains a question. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
+Accuracy has improved but remains contested. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
 
 **Why it matters.** Where the identity record sits, on a passenger's phone, with an airline or with a government, determines who controls the customer relationship and what could move to a new airport.
 
@@ -48,15 +48,15 @@ Accuracy has improved but remains a question. SITA cites "a 20-fold accuracy imp
 
 **Integration** means connecting biometrics to "existing systems, hardware and operational processes," in SITA's words [S14].
 
-**Interoperability** means systems from different suppliers or organizations working together. Two industry standards aim at this: IATA's One ID and ICAO's Digital Travel Credential [S14]. In an October 2024 IATA trial between Hong Kong and Tokyo, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20]. SITA says its tokens can be used at other airports "where Smart Path exists" [S14], which ties portability to one vendor's platform.
+**Interoperability** means systems from different suppliers or organizations working together. Two industry initiatives aim at this: IATA's One ID and ICAO's Digital Travel Credential [S14]. IATA reported that in its October 2024 Hong Kong–Tokyo trial, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20]. SITA says its tokens can be used at other airports "where Smart Path exists" [S14], which ties portability to one vendor's platform.
 
-**Transferability** is the question the case leaves open. One way to analyse it is to separate the system into layers: fixed hardware such as cameras and gates; software and matching services; identity records and customer consents; and operating processes and staff skills. No source before the case date says which layers, if any, Emirates could carry to DWC [S02, S06]. The framework is the supplement's own, offered as a tool.
+**Transferability** is the question the case leaves open. One way to analyse it is to separate the system into layers: fixed hardware such as cameras and gates; software and matching services; identity records and customer consents; and operating processes and staff skills. No source before the case date says which layers, if any, Emirates could carry to DWC [S02, S06]. The framework is the supplement's own.
 
-The only cost benchmark in the sources is Orlando: $4 million in 2019 for facial recognition at 30 international departure gates and two inspection areas [S15]. Its scope, country and date differ from Emirates', so it is not a basis for estimating Emirates' costs.
+The only cost benchmark in the sources is Orlando: $4 million, reported in 2019, for facial recognition at 30 international departure gates and two federal inspection areas [S15]. Its scope, country and date differ, so it cannot be used to estimate Emirates' costs.
 
 ## 5. Privacy, Cybersecurity and Governance
 
-**Where data is stored.** Emirates' model relies on a government database [S06], as does Abu Dhabi's: "we leave the data with them," its airport's technology chief said [S33]. IATA's admissibility standard takes another approach: passengers keep control and only approvals are shared, so "no large databases are being built that need protecting" [S19].
+**Where data is stored.** Emirates' model relies on a government database [S06], as does Abu Dhabi's: "we leave the data with them," its airport's technology chief said [S33]. IATA's admissibility standard takes another approach: passengers keep control and only approvals are shared, so, in the words of IATA's Louise Cole, "no large databases are being built that need protecting" [S19].
 
 **What passengers worry about.** In IATA's 2024 survey, the leading concerns about biometrics were data breaches (58%), data being shared with other organizations (50%) and a lack of information on how data is used (43%) [S39].
 
