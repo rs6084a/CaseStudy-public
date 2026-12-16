@@ -294,3 +294,4 @@ work resumes in this session, later rows are added above and this summary is upd
 | 25 | Claude Code (separate cloud session; targeted scope) | Checked round 5 at 6b88824. W1–W8 all FIXED; 1 should-fix (methodology note item 7) and 4 minor points. Report on `verify/w-check-2026-12-16` (not merged). |
 | 26 | Claude Code | Corrected the five points (not independently re-checked), removed the DRAFT status lines on the author's approval, and built the combined PDF export. |
 | 27 | Claude Code | On the author's instruction, cut S07 back to verbatim excerpts (not independently checked). Checked git history: the full article body is in every commit of the file since bc046fa and on all branches. Reported to the author; history not rewritten. |
+| 28 | Claude Code | Recorded the author's personal confirmation of debt item 2 (S38) and closed it on the author's instruction; updated the checklist, pledge open-items row and project context. |

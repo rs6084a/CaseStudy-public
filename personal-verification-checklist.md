@@ -7,19 +7,21 @@
 
 ---
 
-## Item 2: S38, Emirates release of 6 September 2021 (debt status: flagged)
+## Item 2: S38, Emirates release of 6 September 2021 (debt status: resolved 2026-12-16)
+
+**Confirmed by the author, 2026-12-16:** "I personally opened and reviewed the original Emirates announcement… All details match." Debt item 2 closed on the author's instruction.
 
 **Link:** https://www.emirates.com/media-centre/emirates-airport-innovations-facilitate-safe-resumption-of-travel-and-further-enhance-customer-experience/
 
 Already confirmed by you (15 Dec): the main heading, "Emirates carried 15.8 million passengers as the largest international airline in 2020". Still to check:
 
-- [ ] **Publication date is 6 September 2021.** Your 14 Dec screenshot did not show it.
-- [ ] **Testing date and camera count.** The page should read: *"In 2019, Emirates began testing and implementing biometric technology at various customer journey touchpoints at the airport. … today, Emirates has over 30 biometric cameras in active operation at its Dubai airport hub…"*
+- [x] **Publication date is 6 September 2021.** Your 14 Dec screenshot did not show it.
+- [x] **Testing date and camera count.** The page should read: *"In 2019, Emirates began testing and implementing biometric technology at various customer journey touchpoints at the airport. … today, Emirates has over 30 biometric cameras in active operation at its Dubai airport hub…"*
   - **Case claims:** Main Case, "Eight Years of Biometrics", says Emirates "began testing and implementing biometric technology" in 2019 [S38]. This is the one quotation that rests on S38 alone. The same section says "Emirates reported over 30 cameras in 2021 [S30, S31, S38]". The Supplement's §3 table says "Over 30 in 2021".
-- [ ] **Usage figures.** The page should read: *"Since implementation, over 58,000 customers have used this convenient, contactless and secure verification option to access the Emirates Lounge, and more than 380,000 customers have used biometric gates to board their flight."*
+- [x] **Usage figures.** The page should read: *"Since implementation, over 58,000 customers have used this convenient, contactless and secure verification option to access the Emirates Lounge, and more than 380,000 customers have used biometric gates to board their flight."*
   - **Case claims:** Additional Sources Exhibit 1B has "More than 58,000 (cumulative)" for lounge access and "More than 380,000 (cumulative)" for boarding, each [S30, S31, S38]. The Main Case gives the same figures in "Eight Years of Biometrics".
   - Check also whether the page says 380,000 **customers** (people) or boardings. The case treats repeat use as unknown.
-- [ ] **The 568,000 figure is kiosks, not biometrics.** The page should read: *"In July and August alone, over 568,000 customers used this convenient service…"*, where the service is self-service check-in and bag-drop kiosks.
+- [x] **The 568,000 figure is kiosks, not biometrics.** The page should read: *"In July and August alone, over 568,000 customers used this convenient service…"*, where the service is self-service check-in and bag-drop kiosks.
   - **Case claim:** the Additional Sources bibliography entry for S30 says the 568,000 figure "is self-service kiosks, not biometrics".
 
 ## Item 3: headlines of S16 and S20 (debt status: unverified; the S38 part is done)

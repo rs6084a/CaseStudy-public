@@ -34,7 +34,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Verification Debt
 
-**Open Items**: 3 (item 2 flagged; items 3 and 4 unverified), all awaiting the author's personal confirmation. The S38 headline part of item 3 is confirmed by the author.
+**Open Items**: 2 (items 3 and 4 unverified), awaiting the author's personal confirmation. Item 2 closed 2026-12-16 by the author's personal check. The S38 headline part of item 3 is confirmed by the author.
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made

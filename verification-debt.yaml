@@ -13,13 +13,14 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 # Session 1 (2026-12-14): Additional Sources drafted. The draft contains no claims from AI
 # general knowledge that are left unsourced (two found during self-review were removed:
 # "Doha" and an unqualified "only source" claim). The items below are verification tasks
 # the author should close before submission. AUTHOR INSTRUCTION (2026-12-14): human verification
 # items stay open until the author personally confirms each one; the AI must not close them.
-# Item 1 was closed by the author's own decision to remove the claim. Items 2-4 carry
+# Item 1 was closed by the author's own decision to remove the claim. Item 2 was closed on 2026-12-16 by the
+# author's personal confirmation. Items 3-4 carry
 # AI-assisted (ChatGPT) verification notes but remain open for the author's personal check. Research-stage corrections are recorded in
 # ai-usage-log.md and evidence-crosscheck-2026-12-14.md.
 items:
@@ -36,7 +37,8 @@ items:
     ai_assisted_verification: "2026-12-14: the author's ChatGPT cross-check of the original publication confirmed the 58,000 and 380,000 figures and that 568,000 refers to self-service kiosks, not biometric boarding. Matches S38 as transcribed. Not yet the author's personal confirmation."
     independent_verification_note: "2026-12-15: independent Claude verification (branch verify/independent-2026-12-15, F2) confirmed the figures against the live S30 and S31 pages; the S38 wording itself could not be read (emirates.com unreachable). The Main Case now paraphrases the figures and cites S30, S31 and S38. Status unchanged: open for the author's personal confirmation."
     ai_assisted_verification_2: "2026-12-15: the author reports that ChatGPT independently accessed the original emirates.com page (6 Sep 2021) and confirmed the publication date, 'over 58,000 customers' (biometric lounge access), 'more than 380,000 customers' (biometric boarding gates), and that 'over 568,000 customers' refers to self-service check-in and bag drop kiosks, not biometrics. AI-assisted; not the author's personal confirmation of the figures. The author's own screenshot of 2026-12-15 shows the headline only."
-    status: flagged
+    author_confirmation: "2026-12-16: the author PERSONALLY opened and reviewed the original emirates.com announcement and confirmed, in the author's words: the publication date, the 2019 testing statement, over 30 biometric cameras, over 58,000 lounge customers, more than 380,000 biometric boarding customers and over 568,000 self-service kiosk customers. 'All details match.' The 380,000 figure counts customers, as the case states. Closed on the author's instruction."
+    status: resolved
     date_added: "2026-12-14"
   - claim: "Titles of S16 (AP via VOA), S20 (IATA) and S38 (Emirates, Sep 2021) are taken from the URL or are descriptive"
     document: "Additional Sources (Exhibit 4)"
