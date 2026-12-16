@@ -231,7 +231,7 @@ David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36
 | 1986 | Adel Al Redha joins Emirates in the engineering department | S04 |
 | 2010 | Al Maktoum International opens with one terminal | S16 |
 | May 2016 | Hamad International Airport (Qatar) launches its "Smart Airport" vision; biometric exit pilot with SITA during 2016 | S35 |
-| May 2017 | "Together" initiative launched by Emirates, GDRFA, Dubai Airports, Dubai Customs and Dubai Police | S21 |
+| May 2017 | Together initiative launched by Emirates, GDRFA, Dubai Airports, Dubai Customs and Dubai Police | S21 |
 | 27 Jun 2017 | Two Terminal 3 projects announced: facial recognition linked to UAE Wallet, and new smart gates | S21 |
 | 8 Oct 2017 | GDRFA demonstrates the Smart Tunnel at GITEX and says it is "co-ordinating with Emirates" | S22 |
 | 7 Feb 2018 | DXB reaches 127 smart gates | S23 |
@@ -312,7 +312,7 @@ Format: author, "title," publication, date, description, URL (all accessed 14 De
 
 - **[S12]** Human Rights Watch. "UAE: Mass Surveillance Threatens Rights, COP28 Outcome." 30 Nov 2023. An advocacy position. <https://www.hrw.org/news/2023/11/30/uae-mass-surveillance-threatens-rights-cop28-outcome>
 - **[S13]** IDEMIA Public Security. "IPS and GDRFA – Dubai Sign Strategic Partnership for New Al Maktoum Airport." 11 Dec 2024. Vendor material (INTERESTED). <https://www.idemia.com/news/ips-and-gdrfa-dubai-sign-strategic-partnership-new-al-maktoum-airport-2024-12-11/>
-- **[S14]** SITA. "Face the Future — Get it right: SITA biometrics white paper." c. Oct 2025. Vendor material (INTERESTED). <https://www.sita.aero/globalassets/docs/white-papers/sita-biometrics-white-paper.pdf>
+- **[S14]** SITA. "Get it right: SITA biometrics white paper." c. Oct 2025. Vendor material (INTERESTED). <https://www.sita.aero/globalassets/docs/white-papers/sita-biometrics-white-paper.pdf>
 - **[S15]** "Orlando International Airport's full deployment of Biometric Entry and Exit cost $4 million." *Biometric Update*, 12 Mar 2019. ⚑ A US cost benchmark. <https://www.biometricupdate.com/201903/orlando-international-airports-full-deployment-of-biometric-entry-and-exit-cost-4-million>
 - **[S19]** IATA. "Arriving at the Airport 'Ready to Fly' is Closer to Reality with New Industry Standards." 6 Dec 2022. Industry body. <https://www.iata.org/en/pressroom/2022-releases/2022-12-06-05/>
 - **[S20]** IATA. "Fully Digital Travel Experience Closer to Reality." 30 Oct 2024. Industry body; Hong Kong–Tokyo proof of concept. <https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/>

@@ -5,7 +5,7 @@
 # Each item tracks an unverified AI-generated claim that needs
 # a source or correction before publication.
 #
-# Statuses: unverified | verified | removed | flagged
+# Statuses: unverified | verified | removed | flagged | resolved (closed: removed by the author's decision or confirmed against a source; added to this list 2026-12-16 after `/verify-all` note W8; no status was changed)
 #
 # Example item:
 #   - claim: "Revenue grew 35% year-over-year"

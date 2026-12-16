@@ -19,6 +19,7 @@
 ## Notes for use
 
 - The 2032 date is the reporter's summary of an announcement by Khalifa Al Zaffin (Dubai Aviation City Corporation).
+- The second excerpt paragraph identifies the speaker as "Khalifa Al Zaffin, Executive Chairman of Dubai Aviation City Corporation". It was restored in full on 2026-12-16; an earlier version stopped mid-paragraph without an omission mark (`/verify-all` warning W2). "during on the sidelines" is as printed.
 
 ## Excerpts
 
@@ -28,7 +29,7 @@ The first phase of Al Maktoum International Airport (DWC) is set to be completed
 
 […]
 
-As part of the move, a Dh1-billion contract has been awarded to build a second runway at DWC
+As part of the move, a Dh1-billion contract has been awarded to build a second runway at DWC. The announcement was made by Khalifa Al Zaffin, Executive Chairman of Dubai Aviation City Corporation, during on the sidelines of The Airport Show. He added that the enabling work of the second runway, costing Dh75 million, is underway. Enabling work is the very first step in most construction projects.
 
 […]
 

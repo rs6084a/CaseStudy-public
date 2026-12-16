@@ -30,7 +30,7 @@ Biometrics is spreading across this market. In IATA's 2024 survey, 46% of passen
 
 Accuracy has improved, but concerns have been raised. SITA cites "a 20-fold accuracy improvement between 2014 and 2018 alone," while acknowledging concerns about "built-in biases – particularly concerning passengers of different ethnicities or ages" [S14]. These are a vendor's claims, not independent tests.
 
-**Why it matters.** Where the identity record sits, on a passenger's phone, with an airline or with a government, determines who controls the customer relationship and what could move to a new airport.
+**Why it matters.** In this supplement's reading, where the identity record sits, on a passenger's phone, with an airline or with a government, determines who controls the customer relationship and what could move to a new airport.
 
 ## 3. Emirates' Technology and Government Partnerships
 

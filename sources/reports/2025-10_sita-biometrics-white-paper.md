@@ -19,6 +19,8 @@
 ## Notes for use
 
 - Statistics are SITA's or cited from IATA; marketing context. Use for industry framing only, attributed to SITA.
+- **Title.** No single printed title reads as in this file's heading, which joins two cover elements: the tagline "FACE THE FUTURE" and the line "Get it right: SITA biometrics white paper". Since 2026-12-16 the Additional Sources bibliography cites the second line alone (`/verify-all` warning W6).
+- **Served copy.** On 2026-12-16 the server reported `Last-Modified: 2026-05-28`. The PDF's internal creation and modification dates are 2025-10-15, before the freeze date, and every quoted span is present. That the copy served today is byte-identical to the pre-freeze file cannot be established (`/verify-all` observation W7).
 - Two-column PDF layout; excerpts below were re-joined from column text and are faithful to wording but line breaks differ.
 
 ## Excerpts

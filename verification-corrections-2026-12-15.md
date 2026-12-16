@@ -261,3 +261,32 @@ It also re-checked the S43 record corrections and found that they match the PDF.
 - **W3–W8 (nits).**
 
 The author instructed that there be no further substantive revisions, so nothing has been changed. Any change made in response would be a change round needing its own independent check.
+
+---
+
+## Round 5 (2026-12-16): `/verify-all` warnings W1–W8
+
+The author instructed these changes; they alter wording and source records only, and no substantive content. Corrector: the same Claude session as the earlier rounds. The formal report (`verify-all-2026-12-15.log`, status **Needs Review**) is preserved unchanged on its branch.
+
+| ID | Location | Before | After |
+|---|---|---|---|
+| W1 | Additional Sources, Exhibit 3 (May 2017) | `"Together" initiative launched by…` | `Together initiative launched by…`. The quotation marks are removed because no source text contains the word. |
+| W2 | S10 excerpt file | The second paragraph stopped mid-sentence ("…a second runway at DWC") without an omission mark | The full paragraph is restored verbatim from the live Khaleej Times page, including "The announcement was made by Khalifa Al Zaffin, Executive Chairman of Dubai Aviation City Corporation, during on the sidelines of The Airport Show" (as printed), with a note added. |
+| W3 | Main Case, opening section | "invested AED 14.0 billion in aircraft, facilities, equipment and technology" | "…aircraft, facilities, equipment, companies and technology", matching S05's categories |
+| W4 | Supplement §2, "Why it matters" | "Where the identity record sits…" | "In this supplement's reading, where the identity record sits…", matching the label used in the other three "Why it matters" paragraphs |
+| W5 | S07 excerpt file | Six "[…]" marks between paragraphs | Removed. All seven excerpt paragraphs are consecutive on the live Arab News page (checked 2026-12-16), and the Processing note now says so. |
+| W6 | Additional Sources, S14 bibliography entry | "Face the Future — Get it right: SITA biometrics white paper." | "Get it right: SITA biometrics white paper." This is the printed cover line. The excerpt file now explains the old title, which joined two cover elements. |
+| W7 | S14 excerpt file | — | A note records that the served file is dated 2026-05-28, that the internal PDF dates are 2025-10-15, and that byte identity with the pre-freeze file cannot be established |
+| W8 | `verification-debt.yaml`, header comment | Status list omitted "resolved" | "resolved" added to the list. **No item's status changed**; items 2, 3 and 4 remain open. |
+| Methodology note | `case-study/AI_Methodology_Note.md` | Said the S43 record corrections "were not themselves re-checked"; did not report `/verify-all` | It now says `/verify-all` re-checked the S43 corrections, reports the `/verify-all` result as **Needs Review** with the three NOT RUN checks, adds the targeted check of this round, and adds a source-balance limitation |
+
+**Self-check (same session; draft only).** The tracer matched 119 of 119 quoted spans. Debt statuses are unchanged.
+
+| Document | `wc -w` C | `wc -w` UTF-8 | Limit |
+|---|---|---|---|
+| Additional Sources | 4,949 | 4,977 | 5,000 |
+| Main Case | 2,896 | 2,899 | 3,000 |
+| Supplement | 1,356 | 1,360 | 1,500 |
+| AI Methodology Note | 1,014 | 1,019 | — |
+
+**Next step:** a targeted independent check of these changes (branch `verify/w-check-2026-12-16`). The author approved removing the DRAFT labels once that check is complete.
