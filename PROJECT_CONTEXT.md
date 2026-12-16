@@ -16,12 +16,13 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Verification and correction. Independent verification 2026-12-15 (branch `verify/independent-2026-12-15`); corrections in three rounds (`verification-corrections-2026-12-15.md`); independent re-verification of rounds 1–2 (branch `verify/reverification-2026-12-15`: 17 fixed, R1 and N1–N7 found); F1 withdrawn after the author's own S38 screenshot; round 3 (final targeted corrections) applied 2026-12-15; final check of round 3 (branch `verify/final-check-2026-12-15`: no critical or should-fix findings); round 4 (N3, D1–D4, AI disclaimers and `case-study/AI_Methodology_Note.md`) applied 2026-12-15. Verification branches are not merged. Documents remain DRAFT. **Next: a limited independent check of the N3 sentence (branch `verify/n3-check-2026-12-15`); the author's personal checks of debt items 2–4; then the pledge (author only), DRAFT labels and export.**
+**Phase**: Submission preparation. Verification history: independent verification (`verify/independent-2026-12-15`); correction rounds 1–4; re-verification (`verify/reverification-2026-12-15`); final check (`verify/final-check-2026-12-15`); N3 check (`verify/n3-check-2026-12-15`); S43 added with a targeted check (`verify/s43-check-2026-12-15`); formal `/verify-all` (`verify/verify-all-2026-12-15`): **Needs Review** (no critical defects; 3 checks NOT RUN because emirates.com refuses automated access; W1–W8); round 5 corrected W1–W8 on 2026-12-16, confirmed FIXED by a targeted check (`verify/w-check-2026-12-16`); that check's should-fix and minor points were then corrected without a further independent check. DRAFT labels removed 2026-12-16 with the author's approval. Combined PDF at `exports/Shlla_Rafah_CaseStudy_Documents.pdf`. Verification branches are not merged; the repository stays private. **Next: the author's personal checks of debt items 2–4 and the pledge (author only).**
 
 **Documents** (`documents.required`, per the professor's updated instructions of 2026-12-12 as reported by the author):
-- [x] Additional Sources (3,000–5,000 words) — DRAFT, corrected through round 3; 4,952 words by C-locale `wc -w` (4,981 UTF-8) (`case-study/Emirates_Additional_Sources.md`)
-- [x] Main Case (1,500–3,000 words; author target 2,000–2,500) — DRAFT, corrected through round 3; 2,541 words of body text excluding discussion questions (after S43 was added) (`case-study/Emirates_Case.md`)
-- [x] Supplement (500–1,500 words; author target 1,000–1,200) — DRAFT, corrected through round 4; 1,202 words of body text (author target 1,200) (`case-study/Emirates_Supplement.md`)
+- [x] Additional Sources (3,000–5,000 words) — submission version; 4,944 words C-locale `wc -w` (4,972 UTF-8) (`case-study/Emirates_Additional_Sources.md`)
+- [x] Main Case (1,500–3,000 words) — submission version; 2,883 words whole file C-locale (2,886 UTF-8) (`case-study/Emirates_Case.md`)
+- [x] Supplement (500–1,500 words) — submission version; 1,350 words whole file C-locale (1,354 UTF-8) (`case-study/Emirates_Supplement.md`)
+- [x] AI Methodology Note — 1,058 words C-locale (1,063 UTF-8) (`case-study/AI_Methodology_Note.md`)
 - Teaching Note — optional; skipped
 
 ## Source Quality
@@ -50,6 +51,6 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Limited independent check of the N3 sentence (a separate session, not the corrector)
-2. Author: personal checks of debt items 2, 3 (S16 and S20 headlines) and 4
-3. Author: review the AI disclaimers; decide on DRAFT labels; `VERIFICATION_PLEDGE.md`; then export
+1. Author: personal checks of debt items 2, 3 (S16 and S20 headlines) and 4 (`personal-verification-checklist.md`)
+2. Author: review the PDF; complete and sign `VERIFICATION_PLEDGE.md` (author only)
+3. Author: decide on S07 (the held text is now the whole short sponsored article) before any change to repository visibility

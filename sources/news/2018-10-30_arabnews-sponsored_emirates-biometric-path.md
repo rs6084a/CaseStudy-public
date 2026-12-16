@@ -11,7 +11,7 @@
 | Type | Company press release republished as sponsored content |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
 | Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (seven consecutive paragraphs; nothing omitted between them. Omission marks shown here in an earlier version were removed on 2026-12-16 after `/verify-all` warning W5 found the paragraphs contiguous on the live page) |
-| Tier | **T2** — excerpt held in repo; full text not stored (author decision: excerpts only, repository will be public) |
+| Tier | **T2** — excerpt held in repo (author decision: excerpts only, repository will be public). *Note (2026-12-16): as served today, these seven paragraphs are the whole article body; the page holds only a byline, a date and related links besides. So this file in effect holds the full text of a short sponsored release, which the author should weigh against the excerpts-only decision.* |
 | Coverage type | FLAGGED: REPRODUCES a company press release (labelled corporate and sponsored content) |
 | Independence | COMPANY — sponsored/corporate content supplied by the case subject |
 | Freeze date (2025-11-03) | Pre-freeze |

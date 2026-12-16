@@ -290,3 +290,27 @@ The author instructed these changes; they alter wording and source records only,
 | AI Methodology Note | 1,014 | 1,019 | — |
 
 **Next step:** a targeted independent check of these changes (branch `verify/w-check-2026-12-16`). The author approved removing the DRAFT labels once that check is complete.
+
+**Targeted independent check of round 5 (2026-12-16).** A separate session checked commit 6b88824, with the tree frozen. Report: `w-check-report-2026-12-16.md` on branch `verify/w-check-2026-12-16` (not merged). **W1–W8: all FIXED**, with no critical issue and no NOT RUN item; live S10, S07 and S21 pages and the S14 PDF were fetched, and its canary run caught 5 of 5 planted errors. It raised five further points:
+- **3a (should fix).** Methodology note item 7 reported its own check as completed and pointed to a result that had not yet been recorded.
+- **3b (minor).** The note's "six nits" should read "five nits and one observation".
+- **3c (minor).** "41 of 42 links working" read as one broken link; the 42nd (S38) was not checked.
+- **1a (minor).** "Together" remained as an unsourced name.
+- **1b (minor).** S07 now holds the whole article body but was labelled excerpt-only.
+
+**Post-check edits (2026-12-16; NOT independently checked).** These were made after the check, at the author's instruction to resolve the corrections and remove the DRAFT labels:
+- **Item 7** now records this check's actual result (3a).
+- **Wording:** "two minor warnings, five nits and one observation" (3b), and "all 41 links it could request working; the 42nd (S38) could not be checked" (3c).
+- **Exhibit 3:** "Together initiative launched by" became "Joint stakeholder approach launched by" (1a). S21 calls it "This unique collaborative approach".
+- **S07 Tier row:** a note now says the file in effect holds the whole short sponsored article, for the author to weigh against the excerpts-only decision (1b).
+- **Methodology note status:** "Submission version… as of 16 December 2026".
+- **DRAFT status lines** removed from the Main Case, Supplement and Additional Sources, as the author approved once the round-5 corrections were checked.
+
+The `/verify-all` status remains **Needs Review**; no clean run has been achieved. Debt items 2–4 stay open.
+
+| Document | `wc -w` C | `wc -w` UTF-8 | Limit |
+|---|---|---|---|
+| Additional Sources | 4,944 | 4,972 | 5,000 |
+| Main Case | 2,883 | 2,886 | 3,000 |
+| Supplement | 1,350 | 1,354 | 1,500 |
+| AI Methodology Note | 1,058 | 1,063 | — |

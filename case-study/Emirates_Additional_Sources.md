@@ -4,7 +4,6 @@
 
 **Author:** Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026 · Instructor: Professor Silverman
 **Case freeze date:** 3 November 2025. Nothing published after this date is used.
-**Status:** DRAFT for author review (2026-12-14).
 
 **AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections. Some checks remain open; see `case-study/AI_Methodology_Note.md`.
 
@@ -231,7 +230,7 @@ David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36
 | 1986 | Adel Al Redha joins Emirates in the engineering department | S04 |
 | 2010 | Al Maktoum International opens with one terminal | S16 |
 | May 2016 | Hamad International Airport (Qatar) launches its "Smart Airport" vision; biometric exit pilot with SITA during 2016 | S35 |
-| May 2017 | Together initiative launched by Emirates, GDRFA, Dubai Airports, Dubai Customs and Dubai Police | S21 |
+| May 2017 | Joint stakeholder approach launched by Emirates, GDRFA, Dubai Airports, Dubai Customs and Dubai Police | S21 |
 | 27 Jun 2017 | Two Terminal 3 projects announced: facial recognition linked to UAE Wallet, and new smart gates | S21 |
 | 8 Oct 2017 | GDRFA demonstrates the Smart Tunnel at GITEX and says it is "co-ordinating with Emirates" | S22 |
 | 7 Feb 2018 | DXB reaches 127 smart gates | S23 |

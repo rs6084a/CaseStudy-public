@@ -3,7 +3,7 @@
 **Applies to:** *Emirates at Dubai International* — Main Case, Technical Supplement and Additional Sources
 **Author:** Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026 · Instructor: Professor Silverman
 **Methodology:** Agentic AI Case Study Development Starter Kit, v4.5.0
-**Status:** DRAFT. This note describes the package as of 15 December 2026 and must be updated if any open item below is closed.
+**Status:** Submission version. This note describes the package as of 16 December 2026 and must be updated if any open item below is closed.
 
 ---
 
@@ -31,8 +31,8 @@ The author chose the topic, framing and protagonist, decided every disputed poin
 3. **Re-verification** of rounds 1 and 2 by a separate Claude Code session. It found 17 fixes complete, one fix incomplete and seven small new problems introduced by the corrections, all of which were then corrected.
 4. **Final checks**, each by a separate session limited to the changed passages: one of round 3, which found no critical or should-fix problems, and one of the round-4 sentence correction in the Supplement, which passed.
 5. **Analyst source S43** (Frost & Sullivan, 2023), located by ChatGPT, was fetched and read in full by Claude, then added in one Main Case passage and one bibliography entry. A separate session checked the addition: the case text passed, and three minor wording issues in the source records were then corrected. The formal `/verify-all` run (item 6) re-checked those corrections against the PDF and found them accurate.
-6. **Formal `/verify-all`** (15–16 Dec 2026) by a separate session, against a frozen package. **Result: Needs Review. No clean run has been achieved.** It found no critical defects. It traced 97 quotations, of which 95 were verified and 2 (the same S38 phrase) were verified against the excerpt only. It recalculated 18 figures with no errors and found 41 of 42 links working. Three checks could not run because emirates.com refuses automated access: the S38 original, the emirates.com originals of four Dubai Media Office copies, and the S38 link. Under the methodology these block a clean result until the author's personal checks are completed. It rated source balance MEDIUM and reported two minor warnings and six nits.
-7. **Corrections to the `/verify-all` warnings**, made afterwards in wording and source records only, were checked by a separate session limited to those changes. See `verification-corrections-2026-12-15.md` for the result.
+6. **Formal `/verify-all`** (15–16 Dec 2026) by a separate session, against a frozen package. **Result: Needs Review. No clean run has been achieved.** It found no critical defects. It traced 97 quotations, of which 95 were verified and 2 (the same S38 phrase) were verified against the excerpt only. It recalculated 18 figures with no errors and found all 41 links it could request working; the 42nd (S38) could not be checked. Three checks could not run because emirates.com refuses automated access: the S38 original, the emirates.com originals of four Dubai Media Office copies, and the S38 link. Under the methodology these block a clean result until the author's personal checks are completed. It rated source balance MEDIUM and reported two minor warnings, five nits and one observation.
+7. **Corrections to the `/verify-all` warnings**, made afterwards in wording and source records only, were checked by a separate session limited to those changes (16 Dec 2026). It found all eight fixed and no critical issue. It raised one should-fix and four minor points about the records and this note's wording. Those points were then corrected without a further independent check.
 8. **The author's personal checks** (in progress). So far the author has personally confirmed one item, the S38 headline.
 
 Full reports are kept on the repository's `verify/` branches. Every step and every tool is logged in `ai-usage-log.md`.

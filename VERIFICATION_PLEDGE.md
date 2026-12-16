@@ -73,8 +73,8 @@ the result.
 | Debt item 3: headlines of S16 (AP/VOA) and S20 (IATA) | Unverified; awaiting the author's personal check (S38 headline already confirmed by the author) | AI sessions report the headlines match; the item is reserved for the author's own confirmation. |
 | Debt item 4: Dubai Media Office copies of S05, S06, S28, S32 vs the emirates.com originals | Unverified; awaiting the author's personal check | emirates.com refuses automated access. The copies match their live Dubai Media Office pages (and S06 matches Gulf News, S37). |
 | `/verify-all` checks NOT RUN: S38 primary comparison; emirates.com originals; S38 link | NOT RUN | Same cause as items 2 and 4; they clear only if the author's personal checks are completed. |
-| `/verify-all` warning W1: "Together" in quotation marks in Additional Sources Exhibit 3 has no source text | Open (minor) | Author instructed no further substantive revisions; any fix would need its own independent check. |
-| `/verify-all` warning W2 and nits W3–W8 | Open (minor / nits) | Listed in `verify-all-2026-12-15.log`; left for the author's decision. |
+| `/verify-all` warning W1: "Together" in quotation marks in Additional Sources Exhibit 3 has no source text | Corrected in round 5 (16 Dec 2026) | Quotation marks removed; confirmed FIXED by a separate targeted check (`verify/w-check-2026-12-16`). The later rewording to "Joint stakeholder approach" (check point 1a) was not independently re-checked. |
+| `/verify-all` warning W2 and nits W3–W8 | Corrected in round 5 (16 Dec 2026) | All confirmed FIXED by the targeted check; its one should-fix and four minor points were then corrected without a further independent check (see `verification-corrections-2026-12-15.md`). The formal `/verify-all` result itself remains Needs Review. |
 | Source balance (bias MEDIUM) | Disclosed | 68% of quoted spans in the Main Case are Emirates-affiliated; no named passenger or staff voice. Disclosed in Additional Sources ("What the Evidence Does Not Show") and the AI methodology note. |
 | Two-page summary report | Outside this package | Prepared by the author with ChatGPT; not in this repository and not checked by Claude. |
 
