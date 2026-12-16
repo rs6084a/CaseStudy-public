@@ -1,0 +1,269 @@
+# Case Study Quality Report
+
+Generated: 2026-12-15 23:52 UTC to 2026-12-16 00:10 UTC
+Case: Emirates (Emirates Airline, part of The Emirates Group) — Biometric passenger processing at Dubai International (DXB) ahead of the planned move to Al Maktoum International (DWC)
+Commit verified: aa089a0b4fe4e461279011243b545415d720b191 ("Correct S43 source records; update the AI methodology note"), = origin/main at start
+Documents checked: 4 (3 required documents + AI_Methodology_Note.md)
+Verifier: independent — did not author these documents, the corrections, or the earlier reports.
+Procedure: `.claude/skills/verify-all.md` and the seven sub-skills it names, plus the verification-debt summary.
+
+## Frozen tree
+
+The tree was frozen before the first check. Nothing in this run edited any file other than this report.
+
+| File | wc -w (C) | wc -w (C.UTF-8) | bytes | sha256 (first 12) | Start = end? |
+|---|---|---|---|---|---|
+| case-study/Emirates_Additional_Sources.md | 4952 | 4981 | 34500 | 820dba0e58d1 | yes |
+| case-study/Emirates_Case.md | 2895 | 2898 | 18271 | 12356a2ad301 | yes |
+| case-study/Emirates_Supplement.md | 1352 | 1356 | 8883 | 3b1759dd6678 | yes |
+| case-study/AI_Methodology_Note.md | 826 | 831 | 5422 | daba6aa57f47 | yes |
+
+Start: 23:52:04 UTC; end check: 23:59:48 UTC (HEAD still aa089a0, `git status` clean). **The tree did not move during the run, so the report is valid for this commit.**
+
+Word limits (author-approved; reported, not re-adjudicated): Additional Sources 4952/4981 (3,000–5,000), Main Case 2895/2898 (1,500–3,000), Supplement 1352/1356 (500–1,500). All six counts fall inside the ranges. Additional Sources is 19–48 words under its ceiling, depending on the counting method.
+
+`documents.required` = additional_sources, main_case, supplement. The Teaching Note is not required, so it is **not missing**. Every Teaching Note check is SKIPPED (not required), not passed.
+
+## Executive Summary
+
+| Check | Units examined | Pass | Warn | Fail | Not run |
+|-------|----------------|------|------|------|---------|
+| Consistency | 31 data points compared across documents and sources | 31 | 0 | 0 | 0 |
+| Sources | 53 prose units in the Main Case and Supplement checked for citation; 42 cited IDs resolved to the bibliography and registry; 64 figure/fact strings located in the cited excerpt by script; about 40 narrative claims checked against the excerpt by hand | 50 | 3 | 0 | 0 |
+| Quotes | 139 spans of 4+ words (97 quotations + 42 bibliography titles) plus 33 spans under 4 words, each traced mechanically; 78 quotations (all in the Main Case, Supplement and Exhibit 2) also checked by hand for speaker, splicing and context | 95 + 2 conditional (same S38 phrase) | 1 | 0 | 1 primary comparison (S38) |
+| Financials | 18 figures recomputed or converted; 26 financial figures matched to source | 18 | 1 nit | 0 | 0 |
+| Links | 42 URLs: 41 requested (all HTTP 200), 1 skipped (emirates.com); 41 checked for excerpt content and 41 for title | 40 | 1 nit | 0 | 1 (S38) |
+| Bias | 38 quoted spans in the Main Case attributed to 12 voices; 42 registered sources classified | — | MEDIUM | — | — |
+| Cross-Document | 11 alignments checked (Teaching Note checks skipped: not required) | 9 | 2 | 0 | 0 |
+
+**Overall Status: Needs Review. Not ready for publication while three checks remain NOT RUN.**
+
+I found no critical defect: no fabricated or misattributed quotation, no splice, no post-freeze material, no arithmetic error and no cross-document contradiction. I found one minor defect: a label in quotation marks that has no source text (W1). There are also seven nits or observations.
+
+Publication remains blocked by the NOT RUN items below. All of them depend on emirates.com, which refuses automated access, and they coincide with debt items 2 and 4, which are deliberately open for the author's personal confirmation. Under the kit's rules, NOT RUN blocks as a failure would. That blocking is not a defect in the documents.
+
+## Verification Debt Summary
+
+Source: `verification-debt.yaml` (last_updated 2026-12-15). Read only; nothing was changed or closed.
+
+| Status | Count | Items |
+|--------|-------|-------|
+| Unverified claims | 2 | #3 (S16/S20 headlines; the author has confirmed S38 personally), #4 (Dubai Media Office copies vs emirates.com originals) |
+| Flagged items | 1 | #2 (S38 wording and figures: 58,000 / 380,000) |
+| Verified (resolved) | 2 | #1 (per-camera figure, closed by removal), #5 (glossary definitions) |
+| Removed | 0 | (#1 was a removal, but its status is "resolved") |
+| **Open (needs action)** | **3** | #2, #3, #4: open by design, awaiting the author's personal confirmation (`personal-verification-checklist.md`). Not treated as defects. |
+
+Notes:
+- Item #1: the figure "AED 425,000" / "per camera" appears in no document. I searched all four files. The removal holds.
+- Item #5: its resolution asked the independent verifier to re-check. I did. Biometrics, 1:1, 1:N and liveness/PAD in the Supplement match S41: the excerpt, and the live NIST page, where the glossary entries and the "living subject that is present at the point of capture" sentence were found. The ePassport definition is supported by S14 (identity document storing biometrics; "embedded RFID chip"), DTC/One ID by S14 ("The two main global initiatives"), and ORAT by S09 ("Operational Readiness and Airport Transfer (ORAT) programme", "crucial role"). No † marks remain. **The resolution holds.**
+- Item #3 (S16 and S20 headlines): both live pages were fetched in this run and their titles match the bibliography exactly. This is AI evidence, not the author's personal confirmation, which the item is waiting for.
+- Nit: the file's own status vocabulary is `unverified | verified | removed | flagged`; items #1 and #5 use `resolved`.
+- DRAFT status lines are present in all four documents (Main Case l.6, Supplement l.6, Additional Sources l.7, Methodology Note l.6). They were deliberately retained and are reported here, not treated as defects.
+
+## Critical Issues (Must Fix / Blocking)
+
+No defect in the documents is critical. These items block as **NOT RUN**:
+
+1. **NOT RUN: S38 primary comparison (emirates.com, 6 Sep 2021).** The excerpt is the AI's transcription of the author's screenshot. Its own header says "the transcription has not been independently checked", and the page refuses automated access, so I could not compare it. What depends on it:
+   - Main Case l.54 quotation "began testing and implementing biometric technology" [S38]. The same words are in S30 (Khaleej Times: "The airline said it began testing and implementing biometric technology in 2019"), so the wording is corroborated by a second committed copy. The original remains unchecked. The Methodology Note l.41 discloses this.
+   - Main Case l.58/60, Supplement l.39, Additional Sources 1B/Exhibit 3 (58,000 / 380,000 / over 30 cameras). Every figure is also cited to S30 and S31, which contain it. The case paraphrases them rather than quoting.
+   - Blocks until debt item #2 is closed by the author.
+2. **NOT RUN: Dubai Media Office copies (S05, S06, S28, S32) vs the emirates.com originals.** Unreachable. Each DMO copy was matched to its live DMO page (see Links), and S06 also matches the Gulf News reproduction S37. Blocks until debt item #4 is closed.
+3. **NOT RUN: link check of S38** (emirates.com refuses automated access; not attempted, by instruction).
+- Not available: the full texts in `sources/private/` (git-ignored, not in this clone). I verified quotations against the committed excerpts and the live pages instead. Excerpt paragraphs for S01, S02, S05 and S06 all matched their live pages (13/13, 10/10, 19/19 and 13/13), so the private copies were not needed for any span.
+
+## Warnings (Should Review)
+
+- **W1 (minor): a quoted label with no source text.** Additional Sources, Exhibit 3, l.234: `| May 2017 | "Together" initiative launched by … | S21 |`. The word "Together" appears neither in the S21 excerpt body nor on the live Khaleej Times page. I fetched the page and searched it: 0 occurrences. It appears only in the excerpt file's metadata row ("text attributed to the 'Together' stakeholder group"). The document's own convention (l.19: "Quotation marks mean the speaker's published words, copied from the excerpt file named") and the Methodology Note (l.23: "Quotation marks enclose only words found in a registered excerpt") both say this should not happen. The fact itself (a joint stakeholder approach launched in May 2017) is supported by S21. The quotation-marked name is the problem.
+- **W2 (minor, records): the speaker's identification is not in the committed excerpt.** Main Case l.70: "Khalifa Al Zaffin of Dubai Aviation City Corporation said…" The S10 excerpt names him only as "Al Zaffin". The full name and title ("Khalifa Al Zaffin, Executive Chairman of Dubai Aviation City Corporation") appear on the live page, which I checked. The case is correct, but a reader of the repository cannot confirm the identification from the committed file. Additional Sources l.183 has the same dependency.
+- **W3 (nit): paraphrase drops a category.** Main Case l.22: "invested AED 14.0 billion in aircraft, facilities, equipment and technology". S05 reads "new aircraft, facilities, equipment, companies, and the latest technologies". Additional Sources 1A includes "companies". This is not inside quotation marks.
+- **W4 (nit): interpretation not labelled.** Supplement l.33: "**Why it matters.** Where the identity record sits … determines who controls the customer relationship and what could move to a new airport." The other three "Why it matters" paragraphs open "In this supplement's reading", as the convention at l.10 requires. This one asserts without that label.
+- **W5 (nit, records): an omission mark with nothing omitted.** The S07 excerpt puts "[…]" between Al Redha's two quoted paragraphs. On the live Arab News page they are contiguous, with nothing omitted. Attributing the second paragraph ("These ground breaking initiatives…", Additional Sources l.145) to Al Redha is therefore supported. The excerpt's omission mark is wrong, but it does not affect the case.
+- **W6 (nit): bibliography title assembled from the cover.** S14: "Face the Future — Get it right: SITA biometrics white paper" is put together from cover elements ("Get it right: SITA biometrics white paper" / "FACE THE FUTURE"). No single printed title reads this way.
+- **W7 (observation): served file postdates the freeze.** The SITA PDF (S14) is served with `Last-Modified: 2026-05-28`. Its internal CreationDate and ModDate are 2025-10-15, which is pre-freeze, and every quoted span is present. I cannot establish that the copy served today is byte-identical to the pre-freeze file.
+- **W8 (nit): debt status vocabulary** (see the debt summary).
+
+## Bias Assessment Summary
+
+**Risk level: MEDIUM.**
+- **Sources** (registry independence column, 42 sources): COMPANY 5 (S05, S06, S07, S28, S38); joint company/government releases 3 (S21, S32, S42); INTERESTED 7 (S13, S14, S19, S20, S39, S40, S43); INDEPENDENT 27, of which 12 are flagged as restating or reproducing a release. Independent original reporting: 15.
+- **Voices** (38 quoted spans in the Main Case, including short spans):
+  - Al Redha: 15 (39%). He is the single most-used voice.
+  - Emirates company copy: 8. Sheikh Ahmed: 3. **Emirates-affiliated total: 26/38 = 68%.**
+  - Dubai and UAE government (Sheikh Mohammed, GDRFA, DACC, ICP): 7.
+  - Vendor or analyst (IDEMIA, SITA, Frost & Sullivan): 3.
+  - Independent critics (Jonathan Frankle/MIT, Human Rights Watch): 2 (5%).
+- **Over 50% company-affiliated, so the rule sets the floor at MEDIUM.** Critics (HRW, Frankle/AP) and competitors (Abu Dhabi Airports' Murphy, the ICP's Al Khaili) are represented by named voices, so the rule's blocking condition is not met. Passengers and staff have no named voice; the only passenger evidence is global IATA and SITA surveys from interested bodies. The documents disclose this themselves (Additional Sources "What the Evidence Does Not Show" #6 and #7; Methodology Note, Limitations).
+- **Framing:** the decision is posed in the narrator's voice with three unresolved paths. The documents call Emirates' and Abu Dhabi's figures claims, and the 72% "a government claim, not an independent measurement". I found no triumphant framing. **Authority:** Al Redha's statements are not presented as evidence of transferability; l.34 and l.92 say so explicitly.
+
+## Detailed Reports
+
+### 1. Consistency (31 data points)
+Compared across the Main Case (MC), Supplement (SU), Additional Sources (AS) and Methodology Note (MN), and against the cited excerpt:
+- AED 85m (MC, AS)
+- more than 200 cameras (MC, SU, AS)
+- 0.61% (MC ×2, AS)
+- AED 14.0bn investment (MC, AS)
+- AED 22.7bn PBT (MC, AS)
+- 14.9% airline margin (SU, AS)
+- 53.7m passengers (SU, AS)
+- over 30 cameras in 2021 (MC, SU, AS)
+- 58,000 lounge (MC, AS)
+- 380,000 boarding (MC, AS)
+- 25 s → 7 s and 72% (MC ×2, AS)
+- AED 128bn / $35bn (MC, AS)
+- "within the next 10 years" (MC, AS)
+- 2032 phase 1 (MC ×2, AS)
+- 260m capacity (SU, AS)
+- 86.9m DXB 2023 (SU, AS)
+- 23 Jun 2025 ForsaTEK (MC, AS)
+- 7 May 2024 / "nine days later" (MC, AS)
+- Nov 2022 agreement (MC, AS)
+- 1986 joining date (MC, AS)
+- Al Redha's title for 2025 (MC, AS, config)
+- IATA 73% / 58% / 46% / 50% / 43% (MC, SU, AS)
+- IATA 2025 forecasts $979bn / $36.0bn / 3.7% / $7.20 / 4.99bn / 8.7% (SU, AS)
+- Orlando $4m (SU, AS)
+- SITA "70% of airlines … 2026" (MC, AS)
+- IDEMIA MoU Dec 2024 (MC, AS)
+- Vision-Box in paraphrase only (MC, SU, AS)
+- GDRFA naming (MC, SU, AS l.20/24)
+- 14 excluded items (MN vs AS l.329: 11 post-freeze + 3 undated)
+- three open personal checks (MN vs debt #2–4)
+- MN's history claims (121 spans / 264 paragraphs / 38 sources / 39 of 40 URLs; 17 fixed / 1 partly / 7 new N1–N7), compared with the reports on `verify/independent-2026-12-15` (32ef7fe) and `verify/reverification-2026-12-15` (19f77da)
+
+**No inconsistency found.** Terminology (GDRFA/GDRFAD, Smart Gate/Smart Tunnel, biometric path, DWC/DXB) is used consistently, and AS l.24 explains the name variants.
+MN item 5 says the round-3/4 S43 record corrections "were not themselves re-checked". This run checked them in commit aa089a0: the S43 cover line (the " - " hyphen is present in the PDF; the comma has been removed), the p.2/p.5/p.13 excerpts against the PDF, the PDF dates (created 2023-05-02, 18 pages) and the registry row. **All match.** No new debt items would be added; this verifier writes none in any case.
+
+### 2. Sources
+- Every bracketed ID in all four documents resolves to a bibliography entry: 42 bibliography entries = 42 registry rows (S01–S43 minus S11). No source is cited without a bibliography entry, and none is listed without being cited.
+- In the Main Case and Supplement, 53 paragraphs or list items: 39 carry a citation. The other 14 are labelled interpretation, the three decision paths, discussion questions, or statements of absence ("The evidence reviewed contains no reported misuse…"; "None describes … security controls"). W4 is the one unlabelled interpretive assertion.
+- Claims checked by hand against the cited excerpt include, among others: the 18-month interval; 28 Apr 2024 → 7 May 2024 = 9 days; ForsaTEK "hosted by the Emirates Group"; Al Redha's career and IT remit (S04); the May 2017 joint team and the June 2017 projects (S21); "four years" of development, said by the GDRFA DG (S24); the Oct 2018 consent statement (S25); the Oct 2020 launch (S28); the 2022 extension to international visitors, previously UAE residents/GCC (S32); the GDRFA profile and temporary profile (S06); IDEMIA not mentioning Emirates (S13; live page also searched: 0 occurrences of "Emirates"); Abu Dhabi auto-enrolment, seven years, and Etihad (S33, S42); "still being rolled out in phases" (S36); the HRW scope; the AP privacy-statement wording; the IATA "record" revenue and travellers (S40); Smart Gates eligibility (S06).
+- Partially attributed: W2 (the identification is not in the committed excerpt). Unattributed: none found.
+
+### 3. Quotes
+- **Tracer:** a script extracted every span in straight or curly double quotes and every block quote, from all four files. It split each span at ellipses and bracketed corrections, normalised punctuation and case, and searched the `## Excerpts` body of each registered excerpt file. A match only in a file's metadata or notes was reported separately ("NOTES-ONLY"). It then checked that the matching file is one the span's line actually cites.
+- **The tracer was tested before I trusted it.** I gave it a canary file with four false quotations: an invented S02 sentence, a reversed S01 comparison ("will increase"), an invented S06 claim, and an S02 sentence with "of time" dropped. It reported all four NOT-FOUND, matched a true control quotation, and flagged a true quotation cited to the wrong source as TRACED-OTHER-SOURCE.
+- **Results.** Spans extracted: 139 of 4+ words. Spans verdicted: 139. The two numbers are equal.
+  - 97 quotations: 97 traced to an excerpt of a cited source; 0 not found; 0 traced only to an uncited source.
+  - 42 bibliography titles: all match their excerpt-file headers (41 in the header table; S43's also in the excerpt body). 40 also match the live page title exactly; S14 is W6; S38 NOT RUN.
+  - 33 spans under 4 words, traced separately: all found in the cited source except "Together" (W1). "(DXB)", "(Al Maktoum)", "Some" and "ring" are too generic to trace, and their context was checked by hand.
+- **By hand, all 32 Main Case, 16 Supplement and 30 Exhibit 2 quotations** were checked for speaker, splicing, assent conversion, smoothing and brackets:
+  - Ellipses inside one passage: S01 Theme C, which omits one sentence of the same paragraph; S10 Al Zaffin, which omits "That is the plan." between two consecutive sentences of the same answer; S02 "…infrastructure and design…"; S28 and S34 truncations. None is a splice.
+  - Bracketed correction "automaton [automation]": the original wording is reproduced and the convention is disclosed at MC l.44.
+  - The GDRFA quotation "If governments exchange data…" is correctly attributed to Maj. Gen. Obaid, not Al Redha.
+  - "within the next 10 years" is the ruler's, per S16.
+  - "completely protects" / "no third party can see it" are Bin Suroor's, per AP.
+  - Frankle is correctly identified.
+  - "(DXB)" inside the S02 and S08 quotations is as printed, and disclosed (AS l.172).
+- **Verdicts (97 quotations):**
+  - VERIFIED: 95. All sources are VERBATIM/EXTRACTED; the registry and files list no EDITED or ASR source.
+  - VERIFIED against the committed excerpt with primary comparison NOT RUN: 2. Both are the same S38 phrase: MC l.54 and the Methodology Note l.41. It is corroborated by S30.
+  - MODIFIED / LIKELY / DISPUTED / APOCRYPHAL: 0.
+- **Integrity claims:** AS l.19 and MN l.23 promise that quotation marks enclose only excerpt words. That holds for all 97 quotations but not for the label in W1. No document claims "all quotations verbatim" in a way the evidence contradicts.
+- **Excerpt fidelity** (beyond the skill; needed because quotes are traced to excerpts): 41 live sources compared. Every committed excerpt paragraph of the 36 HTML sources was found on its live page, except one S40 table row (a layout difference; its values $27.2 and 8.7% were found). For the PDFs (S14, S39, S43) and the S41 glossary, the quoted spans and table values were checked individually and all were found; S39's N = 13,487 appears as "13’487". S38: NOT RUN.
+
+### 4. Financials (18 recomputations; 26 figures matched to source)
+- 85 / 14,000 = 0.607% → "about 0.61%" ✓
+- (25 − 7) / 25 = 72% ✓
+- 19.1 / 127.9 = 14.93% → 14.9% ✓
+- 36.0 / 979 = 3.68% → 3.7% ✓
+- 36.0bn / 4.99bn = $7.21 → "$7.20" (IATA's figure) ✓
+- AED→USD at the 3.6725 peg: 145.4→39.6 ✓; 22.7→6.2 ✓; 20.5→5.6 ✓; 14.0→3.8 ✓; 19.1→5.2 ✓; 127.9→34.8 (S05 prints 34.9; reproduced as printed) ✓; 128bn→$34.9bn ("$35 billion") ✓
+- 10,684,980 → "10.7 million" ✓
+- intervals: 18 months, 9 days, about 4 months, 2017–2025 = 8 years ✓
+- profit after tax 20.5 vs 22.7 (the 9% rate is the company's statement) ✓
+- **All 26 source figures** in tables 1A, 1C, 1D, 1E and 1F, and their uses in MC/SU, are found in the cited excerpt (the AED 63m lounge, the 260 fleet, the 30 s/10 s/3 s and "about a minute", Orlando $4m/30 gates, 41%→31% "per cent", 155m→1.27bn, the 83% and 86% caveats).
+- Arithmetic errors: 0. Unsourced financial claims: 0. Cross-document inconsistencies: 0. W3 is a wording nit.
+
+### 5. Links (42 URLs, all in Additional Sources Exhibit 4)
+- 41 requested with curl and a browser user agent; all returned HTTP 200.
+- 6 redirected to a canonical path. All six landed on the same article: GN S08 and S23, Fintech Times S04, Arab News S07, IATA S19, KT S30.
+- Content: 41 of 41 pages contain the expected excerpt text (see Quotes, excerpt fidelity). Titles: 40 exact, 1 assembled (W6).
+- emirates.com (S38): NOT RUN, by instruction. Network refusals: none; every non-emirates host was reachable.
+- Not examined in this run: live publication dates. Bibliography dates were compared with registry dates only, and all are ≤ 2025-11-03. S14 is dated by PDF metadata (2025-10-15); see W7.
+
+### 6. Bias
+See the summary above.
+
+### 7. Cross-Document (11 alignments)
+- Teaching Note ↔ Main Case and Teaching Note ↔ Supplement: **SKIPPED.** The Teaching Note is not in `documents.required`. Skipped is not passed.
+- Supplement ↔ Main Case:
+  - Technical terms in the case (biometrics/facial recognition, GDRFA, Smart Gate/Smart Tunnel, enrolment, opt-in vs automatic enrolment, interoperability/transfer) are defined or explained in the Supplement ✓
+  - The transferability framework (SU §4) applies directly to the case question ✓
+  - Industry economics are relevant ✓
+  - Competitor coverage: Abu Dhabi appears in MC §6 and SU §5. The Supplement has no competitor section and does not mention Qatar (AS only). Warn (structural, minor).
+- Additional Sources ↔ all:
+  - Bibliography complete (42/42) ✓
+  - Every MC quotation has a corresponding AS excerpt or exhibit entry, or traces to a bibliography source ✓
+  - Every MC/SU figure appears in an AS exhibit ✓
+  - Except the ORAT glossary entry (SU l.82, S09), which is in the bibliography but not in an exhibit. Warn (nit).
+- Methodology Note ↔ records: tool roles, the four correction rounds, the S43 history, the three open personal checks and the 14 exclusions all match `verification-debt.yaml`, the registry and the earlier reports ✓
+
+## Recommendations (for the author to decide; this verifier made no changes)
+
+1. Close or acknowledge debt items #2, #3 and #4 by personal check (`personal-verification-checklist.md`). These are the only blocking items, and only the author can clear the NOT RUN rows that depend on emirates.com.
+2. W1: remove the quotation marks around "Together" in Exhibit 3, or source the name.
+3. W2: consider adding the "Khalifa Al Zaffin, Executive Chairman of Dubai Aviation City Corporation" sentence to the S10 excerpt, so the identification can be checked in the repository.
+4. W3–W6, W8: optional polish.
+5. Any edit made in response to this report is a change round. Per AGENTS.md, it needs its own independent check, on a frozen tree, of whether each fix landed and whether anything new was introduced.
+
+## Pre-Publication Checklist
+
+- [ ] All critical issues resolved: no critical defects, but 3 NOT RUN items block (S38 primary, emirates.com originals, S38 link)
+- [ ] Verification debt at zero (or acknowledged): 3 open by design (#2–#4), awaiting the author
+- [x] Financial figures verified against sources (18 recomputed, 26 matched; 0 errors)
+- [ ] Bias acknowledged in teaching materials: disclosed in AS and MN. No Teaching Note (not required).
+- [x] Disclaimers added: AI-use paragraphs in all three documents; AI_Methodology_Note.md present
+- [x] Cross-document alignment confirmed (2 minor warnings)
+- [ ] PDF exports generated: not checked in this run (outside verify-all's checks)
+- [ ] Field report offered to the author: left to the authoring session
+
+## Appendix A: Quote tracer output (139 spans of 4+ words)
+
+Columns: n, file:line, kind, verdict, IDs cited on the line, files containing every segment.
+NOTES-ONLY = bibliography title found in the excerpt file's header (expected for titles).
+
+```
+  1 Emirates_Case.md:18 TRACED cited=S06 in=S06 from one metre away
+  2 Emirates_Case.md:18 TRACED cited=S06 in=S06 providing remarkable speed, efficiency, and accuracy at Terminal 3…
+  3 Emirates_Case.md:20 TRACED cited=S08,S10,S16,S18 in=S16,S18 within the next 10 years,
+  4 Emirates_Case.md:20 TRACED in=S08 almost not at the limit,
+  5 Emirates_Case.md:20 TRACED in=S08 continuing here (DXB) will not allow us to offer the right service
+  6 Emirates_Case.md:28 block TRACED in=S02 There will be a short period of time where we're going to migrate…
+  7 Emirates_Case.md:30 TRACED cited=S02 in=S02 It might require, I think, a day or two, maximum, three days
+  8 Emirates_Case.md:32 TRACED cited=S02 in=S02 When you walk through the immigration, you might be walking through a ring,
+  9 Emirates_Case.md:32 TRACED cited=S02 in=S02 You will not need to present your passport … infrastructure and design…
+ 10 Emirates_Case.md:32 TRACED cited=S02 in=S02 Whatever movement you are undergoing will be linked with your biometric identification
+ 11 Emirates_Case.md:34 TRACED cited=S06 in=S06,S37 for Emirates to use details stored in the UAE General Directorate…
+ 12 Emirates_Case.md:42 block TRACED in=S01 The number of check-in counters will not increase … [automation] …
+ 13 Emirates_Case.md:44 TRACED cited=S01 in=S01 Technology is available but we are not collaborating…
+ 14 Emirates_Case.md:46 TRACED cited=S04 in=S04 that are no longer fit for purpose,
+ 15 Emirates_Case.md:46 TRACED cited=S04 in=S04 to replace and transform these legacy systems…
+ 16 Emirates_Case.md:52 TRACED cited=S21 in=S21 Even if it means investing in equipment, training…
+ 17 Emirates_Case.md:54 TRACED cited=S06,S24,S38 in=S30,S38 began testing and implementing biometric technology   [S38 primary NOT RUN]
+ 18 Emirates_Case.md:56 TRACED cited=S25,S28 in=S25 All biometric data will be stored with GDRFA…
+ 19 Emirates_Case.md:56 TRACED in=S28 health and safety during their travel journey
+ 20 Emirates_Case.md:60 TRACED in=S32 pre-populated biometric database
+ 21 Emirates_Case.md:64 TRACED cited=S06 in=S06,S37 a digital profile created and managed by GDRFAD.
+ 22 Emirates_Case.md:68 TRACED in=S13 from check-in to boarding, including border control.
+ 23 Emirates_Case.md:70 TRACED cited=S10 in=S10 We are looking forward to be a borderless airport…
+ 24 Emirates_Case.md:70 TRACED cited=S10 in=S10 That is the plan. How much of it we do at the test stage…
+ 25 Emirates_Case.md:76 TRACED in=S34,S42 reduces the time to serve travellers from 25 seconds to just seven seconds
+ 26 Emirates_Case.md:76 TRACED in=S06 reduces processing time significantly
+ 27 Emirates_Case.md:78 TRACED in=S14 70% of airlines expect to have biometric ID management in place
+ 28 Emirates_Case.md:78 TRACED in=S43 Cost remains the major concern followed by the life span…
+ 29 Emirates_Case.md:84 TRACED in=S29 can be processed in other Emirates' systems
+ 30 Emirates_Case.md:86 TRACED in=S29 no third party can see it
+ 31 Emirates_Case.md:86 TRACED in=S29 Any kind of surveillance technology raises red flags…
+ 32 Emirates_Case.md:92 TRACED in=S02 will be completely independent of what we have here
+ 33-48 Emirates_Supplement.md (16 spans, l.16–80): all TRACED to the cited source
+      (S40 ×2, S14 ×7, S41, S06, S28, S20, S33, S19, S29)
+ 49-63 Emirates_Additional_Sources.md Exhibit 1 and l.24 (15 spans): all TRACED to the cited source
+ 64-93 Emirates_Additional_Sources.md Exhibit 2 (30 quotations): all TRACED to the cited source
+ 94-96 Emirates_Additional_Sources.md Exhibit 3 (3 spans): all TRACED
+ 97-138 Emirates_Additional_Sources.md Exhibit 4 titles (42 entries; 41 NOTES-ONLY header matches, S43 title also in excerpt body)
+139 AI_Methodology_Note.md:41 TRACED in=S30,S38 began testing and implementing biometric technology
+Canary test: 4 of 4 false quotations NOT-FOUND; 1 true control TRACED; 1 wrong-source citation flagged.
+```
