@@ -359,3 +359,5 @@ Updates made afterwards (not independently checked):
 | AI Methodology Note | 1,207 | 1,212 | — |
 
 Quote tracer (Claude's own script, not in the repository): 119/119 spans matched.
+
+**Methodology note, item 8 (2026-12-16, author instruction):** added that ChatGPT had reported opening the emirates.com originals (14–16 Dec), that those reports were recorded as AI-assisted evidence only and closed no item, and that Claude never read the originals. The Needs Review result is unchanged. Not independently checked. Note: 1,254 words (C) / 1,259 (UTF-8). PDF regenerated.
