@@ -378,3 +378,9 @@ Corrections made afterwards (methodology note and records only; no case text; **
 - **M6:** checklist item 3 notes that its quoted Main Case text predates round 6.
 
 Methodology note: 1,372 words (C) / 1,377 (UTF-8). Case documents unchanged.
+
+## Cleaned-history copy and its check (2026-12-16, author instruction)
+
+On the author's instruction a cleaned copy of this repository was made in the private repository `rs6084a/CaseStudy-public`. Older versions of the S07 file hold only excerpts there; all commits, messages, authors, dates and branches are kept; commit IDs change and signatures are removed (explained in the copy's `HISTORY_REWRITE.md`, with `history-commit-map.tsv`). This repository is unchanged and stays the authoritative record. The author holds a private backup bundle of it (SHA-256 86dca007…819fbf).
+
+A separate session checked the copy (report `clean-copy-check-report-2026-12-16.md`, branch `verify/clean-copy-check-2026-12-16`, not merged): all eight checks PASSED except the accuracy of `HISTORY_REWRITE.md` (one should-fix: its last line claimed a check before one existed; three minor points), plus one minor observation (two rewritten S07 versions keep header notes describing the pre-cleanup text). Corrections: `HISTORY_REWRITE.md` rewritten to fix all four points and to warn about the stale header notes; the clean-up script limited to the S07 file. The copy is re-synced from the commit containing this entry; a short re-check of the sync and the revised note is requested. Both repositories stay private until the author approves publication.
