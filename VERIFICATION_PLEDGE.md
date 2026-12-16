@@ -2,11 +2,13 @@
 
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
-**That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**Case**: Emirates at Dubai International: Investing in Biometrics Ahead of the Move to Al Maktoum (Main Case, Technical Supplement, Additional Sources)
+**Author(s)**: Rafah Shlla (ITEC-617, Kogod School of Business, American University, Fall 2026)
+**Date of last clean `/verify-all` run**: None. The latest formal `/verify-all` (independent session, 2026-12-15/16, commit aa089a0; `verify-all-2026-12-15.log` on branch `verify/verify-all-2026-12-15`) returned **Needs Review**: no critical defects, but three checks NOT RUN (emirates.com unreachable), which block a clean result.
+**That run was against a frozen package** (no edits during the check): ☐ yes  
+*Factual record for the author: the log records identical word counts and hashes at start and end. Tick only if you accept that record.*
+**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made  
+*Factual record for the author: as of this preparation (2026-12-16), no change has been made to `case-study/` or `sources/` since commit aa089a0. Only records were updated. Tick the box that is true when you sign.*
 **Template version**: 4.5.0
 
 ## The pledge
@@ -63,13 +65,26 @@ the result.
 
 ## Open items disclosed (if any)
 
+*Prepared by Claude Code from the records, for the author to review, edit and confirm. Remove any row you close before signing.*
+
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| Debt item 2: S38 (Emirates release, 6 Sep 2021): date, the 2019 testing wording, "over 30" cameras, 58,000 / 380,000 figures, 568,000 = kiosks | Flagged; awaiting the author's personal check | emirates.com refuses automated access; the excerpt is an AI transcription of the author's screenshot. Figures are corroborated by S30 and S31. One Main Case quotation ("began testing and implementing biometric technology") rests on S38 and also appears in S30. See `personal-verification-checklist.md`. |
+| Debt item 3: headlines of S16 (AP/VOA) and S20 (IATA) | Unverified; awaiting the author's personal check (S38 headline already confirmed by the author) | AI sessions report the headlines match; the item is reserved for the author's own confirmation. |
+| Debt item 4: Dubai Media Office copies of S05, S06, S28, S32 vs the emirates.com originals | Unverified; awaiting the author's personal check | emirates.com refuses automated access. The copies match their live Dubai Media Office pages (and S06 matches Gulf News, S37). |
+| `/verify-all` checks NOT RUN: S38 primary comparison; emirates.com originals; S38 link | NOT RUN | Same cause as items 2 and 4; they clear only if the author's personal checks are completed. |
+| `/verify-all` warning W1: "Together" in quotation marks in Additional Sources Exhibit 3 has no source text | Open (minor) | Author instructed no further substantive revisions; any fix would need its own independent check. |
+| `/verify-all` warning W2 and nits W3–W8 | Open (minor / nits) | Listed in `verify-all-2026-12-15.log`; left for the author's decision. |
+| Source balance (bias MEDIUM) | Disclosed | 68% of quoted spans in the Main Case are Emirates-affiliated; no named passenger or staff voice. Disclosed in Additional Sources ("What the Evidence Does Not Show") and the AI methodology note. |
+| Two-page summary report | Outside this package | Prepared by the author with ChatGPT; not in this repository and not checked by Claude. |
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
+- [ ] Latest `/verify-all` quality report: `verify-all-2026-12-15.log`, on branch `verify/verify-all-2026-12-15` (not merged into main)
 - [ ] Source Registry (`sources/Source_Registry.md`)
+
+*Other verification reports, all on unmerged `verify/` branches: `verification-report-2026-12-15.md` (independent verification), `reverification-report-2026-12-15.md`, `final-check-report-2026-12-15.md`, `n3-check-report-2026-12-15.md`, `s43-check-report-2026-12-15.md`. Correction history: `verification-corrections-2026-12-15.md`. AI use: `ai-usage-log.md` and `case-study/AI_Methodology_Note.md`.*
+
+*Status: PREPARED, NOT SIGNED. Administrative fields and the open-items table were filled in by Claude Code from the records on 2026-12-16. Statements 0–8, every checkbox and the signature are the author's alone.*
 
 **Signature**: ______________________________________

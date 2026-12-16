@@ -231,3 +231,33 @@ No case document was changed. **These record corrections were not independently 
 - some checks still open.
 
 It does not claim that the package is verified, and so it was not changed.
+
+---
+
+## Formal `/verify-all` (2026-12-15/16)
+
+A separate session ran `.claude/skills/verify-all.md` against commit aa089a0, with the tree frozen. Report: `verify-all-2026-12-15.log` on branch `verify/verify-all-2026-12-15` (commit 222560f, not merged).
+
+**Overall status: Needs Review.** No critical defects were found, but three checks were **NOT RUN** because they need emirates.com, and under the kit's rules they block publication:
+1. the S38 primary comparison;
+2. the Dubai Media Office copies against the emirates.com originals;
+3. the S38 link.
+
+These coincide with debt items 2 and 4.
+
+**Units examined:**
+- **Quotations:** 97 traced; 95 verified, and 2 (the same S38 phrase, also found in S30) verified against the excerpt with the primary comparison NOT RUN. The canary run caught 4 of 4 false quotations.
+- **Figures:** 18 recomputed and 26 matched to source, with 0 errors.
+- **Consistency:** 31 data points, 0 inconsistencies.
+- **Links:** 41 of 42 return HTTP 200 with the expected text.
+- **Cross-document:** 11 alignments checked.
+- **Bias:** MEDIUM. 68% of the Main Case's quoted spans are Emirates-affiliated, and passengers and staff have no named voice; both are disclosed in the documents.
+
+It also re-checked the S43 record corrections and found that they match the PDF.
+
+**Warnings, not acted on; for the author to decide:**
+- **W1 (minor).** The word "Together" is in quotation marks in Additional Sources Exhibit 3, but no source text contains it.
+- **W2 (minor).** Al Zaffin's full name and title are not in the committed S10 excerpt, though they are on the live page.
+- **W3–W8 (nits).**
+
+The author instructed that there be no further substantive revisions, so nothing has been changed. Any change made in response would be a change round needing its own independent check.
