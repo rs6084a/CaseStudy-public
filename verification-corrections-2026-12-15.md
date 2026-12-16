@@ -361,3 +361,20 @@ Updates made afterwards (not independently checked):
 Quote tracer (Claude's own script, not in the repository): 119/119 spans matched.
 
 **Methodology note, item 8 (2026-12-16, author instruction):** added that ChatGPT had reported opening the emirates.com originals (14–16 Dec), that those reports were recorded as AI-assisted evidence only and closed no item, and that Claude never read the originals. The Needs Review result is unchanged. Not independently checked. Note: 1,254 words (C) / 1,259 (UTF-8). PDF regenerated.
+
+## Final check of previously unchecked edits (2026-12-16)
+
+A separate session checked b45b15b with the tree frozen. Report: `final-unchecked-report-2026-12-16.md` on branch `verify/final-unchecked-2026-12-16` (not merged). Nothing NOT RUN; no critical issues. Checks 1 (round-5 follow-ups), 2 (DRAFT removal), 4 (AI-use paragraphs), 5 (S07 excerpts against the live page), 7 (PDF) and 8 (word counts) PASSED. Check 3 (methodology note) found minor points M1–M3 and nit M4; check 6 (records) found should-fix S1–S3 and minor M6. M5 (pre-existing "Together" in the S21 file's records) was left as a historical record.
+
+Corrections made afterwards (methodology note and records only; no case text; **not independently checked**):
+- **S1:** pledge note beside the "re-verified" checkbox and the open-items row now include the AI-use paragraphs and record updates, and this check's result.
+- **S2:** PROJECT_CONTEXT status line and word counts brought up to date.
+- **S3:** debt-file header comment no longer says item 4 is open.
+- **M1:** note item 8 now says ChatGPT confirmed "most of the same points" and lists which.
+- **M2:** note item 7 now names the Additional Sources exhibit row among the four minor points.
+- **M3:** the limitation on unchecked edits now names only the corrections made after this check.
+- **M4:** item 8 says "address" rather than "cover", and that the four releases were checked by the ten listed passages.
+- **New item 10** in the note records this check.
+- **M6:** checklist item 3 notes that its quoted Main Case text predates round 6.
+
+Methodology note: 1,372 words (C) / 1,377 (UTF-8). Case documents unchanged.

@@ -30,7 +30,7 @@ Already confirmed by you (15 Dec): the main heading, "Emirates carried 15.8 mill
 
 - [x] **S16.** Link: https://www.voanews.com/a/dubai-to-move-international-airport-to-35b-facility-in-10-years-/7588346.html
   - **Expected headline:** "Dubai to move international airport to $35B facility in 10 years". Associated Press, 28 April 2024.
-  - **Case claims:** the Additional Sources bibliography entry for S16 uses that headline. Main Case, opening section: DXB's operations would move to DWC "within the next 10 years," in a project valued at AED 128 billion ($35 billion) [S16, S18]. Check that "within the next 10 years" appears in the article.
+  - **Case claims** (Main Case text as it read before round 6; its citations were later split so AED 128 billion cites S18 only): the Additional Sources bibliography entry for S16 uses that headline. Main Case, opening section: DXB's operations would move to DWC "within the next 10 years," in a project valued at AED 128 billion ($35 billion) [S16, S18]. Check that "within the next 10 years" appears in the article.
 - [x] **S20.** Link: https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/
   - **Expected headline:** "Fully Digital Travel Experience Closer to Reality". IATA, 30 October 2024.
   - **Case claims:** the Additional Sources bibliography entry for S20 uses that headline. Supplement §4: in IATA's October 2024 Hong Kong–Tokyo trial, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20].

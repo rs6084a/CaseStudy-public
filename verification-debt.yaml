@@ -20,8 +20,8 @@ last_updated: "2026-12-16"
 # the author should close before submission. AUTHOR INSTRUCTION (2026-12-14): human verification
 # items stay open until the author personally confirms each one; the AI must not close them.
 # Item 1 was closed by the author's own decision to remove the claim. Items 2, 3 and 4 were closed on 2026-12-16 by
-# the author's personal confirmation. Item 4 earlier carry
-# AI-assisted (ChatGPT) verification notes but remain open for the author's personal check. Research-stage corrections are recorded in
+# the author's personal confirmation. Items 2-4 also carry earlier AI-assisted (ChatGPT) verification
+# notes, which did not close them. Research-stage corrections are recorded in
 # ai-usage-log.md and evidence-crosscheck-2026-12-14.md.
 items:
   - claim: "Announced spend per camera is at most about AED 425,000 (AED 85m / 200)"
