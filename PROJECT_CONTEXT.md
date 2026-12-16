@@ -34,7 +34,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Verification Debt
 
-**Open Items**: 2 (items 3 and 4 unverified), awaiting the author's personal confirmation. Item 2 closed 2026-12-16 by the author's personal check. The S38 headline part of item 3 is confirmed by the author.
+**Open Items**: 1 (item 4 unverified), awaiting the author's personal confirmation. Items 2 and 3 closed 2026-12-16 by the author's personal checks.
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made
@@ -51,6 +51,6 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Author: personal checks of debt items 2, 3 (S16 and S20 headlines) and 4 (`personal-verification-checklist.md`)
+1. Author: personal check of debt item 4; decide on the proposed S16/S18 citation correction in the Main Case (`personal-verification-checklist.md`)
 2. Author: review the PDF; complete and sign `VERIFICATION_PLEDGE.md` (author only)
 3. Author: decide whether to purge the full S07 article from git history (current file is excerpts only; history and all verification branches still hold it) before any change to repository visibility

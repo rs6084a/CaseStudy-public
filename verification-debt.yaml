@@ -19,8 +19,8 @@ last_updated: "2026-12-16"
 # "Doha" and an unqualified "only source" claim). The items below are verification tasks
 # the author should close before submission. AUTHOR INSTRUCTION (2026-12-14): human verification
 # items stay open until the author personally confirms each one; the AI must not close them.
-# Item 1 was closed by the author's own decision to remove the claim. Item 2 was closed on 2026-12-16 by the
-# author's personal confirmation. Items 3-4 carry
+# Item 1 was closed by the author's own decision to remove the claim. Items 2 and 3 were closed on 2026-12-16 by
+# the author's personal confirmation. Item 4 carry
 # AI-assisted (ChatGPT) verification notes but remain open for the author's personal check. Research-stage corrections are recorded in
 # ai-usage-log.md and evidence-crosscheck-2026-12-14.md.
 items:
@@ -47,7 +47,9 @@ items:
     independent_verification_note: "2026-12-15: independent Claude verification confirmed the S16 and S20 headlines on the live pages. For S38, search-engine titles give 'Emirates airport innovations facilitate safe resumption of travel and further enhance customer experience'; the author's ChatGPT review reports this is the subheading and the 15.8m wording the main heading. The headline is retained by author decision; the disagreement is recorded in verification-corrections-2026-12-15.md. Status unchanged: open for the author's personal confirmation."
     author_confirmation: "2026-12-15: the author PERSONALLY CONFIRMED the S38 headline from their own screenshot of the emirates.com page: main heading 'Emirates carried 15.8 million passengers as the largest international airline in 2020'; subheading 'Its airport innovations facilitate safe resumption of travel and further enhance customer experience'. The existing headline was correct; the Claude verifier's finding F1 is withdrawn as a verifier error. S16 and S20 headlines: not yet personally confirmed by the author."
     ai_assisted_verification_2: "2026-12-15: the author reports that ChatGPT independently accessed the original S16 (AP via VOA), S20 (IATA) and S38 (Emirates) pages and confirmed their headlines and publication dates. AI-assisted; the S16 and S20 headlines were also confirmed on the live pages by the independent Claude verification of 2026-12-15. The item stays open until the author personally confirms S16 and S20."
-    status: unverified
+    author_confirmation_2: "2026-12-16: the author PERSONALLY opened and reviewed S16 and S20 and confirmed that both headlines, publication dates and attributions match, and confirmed the Hong Kong-Tokyo trial and the exact quotation 'integrated smoothly with existing biometric systems' in S20. With the S38 headline confirmed on 2026-12-15, all three headlines are personally confirmed. Closed on the author's instruction."
+    author_finding: "2026-12-16: the author found that S16 says 'nearly $35 billion' and does not contain AED 128 billion; the walkthrough message had wrongly asked the author to find both amounts in S16. Checked by Claude: AED 128 billion ($35 billion) appears in S18 (Skift) only; 'within the next 10 years' appears in S16 and S18. The official Dubai Media Office release of 28 Apr 2024 (https://mediaoffice.ae/en/news/2024/april/28-04/al-maktoum-international-airport, read 2026-12-16; not registered as a source) gives AED 128 billion, no US$ figure, and says operations 'will be transferred to it in the coming years'. Main Case citation [S16, S18] for the combined sentence does not separate the two sources; correction proposed to the author, not applied."
+    status: resolved
     date_added: "2026-12-14"
   - claim: "Wording of S05, S06, S28 and S32 as published by the Dubai Media Office matches the emirates.com originals"
     document: "Additional Sources (all exhibits)"

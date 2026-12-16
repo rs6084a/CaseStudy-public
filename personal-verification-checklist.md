@@ -24,12 +24,14 @@ Already confirmed by you (15 Dec): the main heading, "Emirates carried 15.8 mill
 - [x] **The 568,000 figure is kiosks, not biometrics.** The page should read: *"In July and August alone, over 568,000 customers used this convenient service…"*, where the service is self-service check-in and bag-drop kiosks.
   - **Case claim:** the Additional Sources bibliography entry for S30 says the 568,000 figure "is self-service kiosks, not biometrics".
 
-## Item 3: headlines of S16 and S20 (debt status: unverified; the S38 part is done)
+## Item 3: headlines of S16 and S20 (debt status: resolved 2026-12-16)
 
-- [ ] **S16.** Link: https://www.voanews.com/a/dubai-to-move-international-airport-to-35b-facility-in-10-years-/7588346.html
+**Confirmed by the author, 2026-12-16:** both headlines, publication dates and attributions match; the Hong Kong–Tokyo trial and the exact S20 quotation confirmed. **Author's finding:** S16 says "nearly $35 billion" and does not contain AED 128 billion, which comes from S18. See `verification-debt.yaml` item 3.
+
+- [x] **S16.** Link: https://www.voanews.com/a/dubai-to-move-international-airport-to-35b-facility-in-10-years-/7588346.html
   - **Expected headline:** "Dubai to move international airport to $35B facility in 10 years". Associated Press, 28 April 2024.
   - **Case claims:** the Additional Sources bibliography entry for S16 uses that headline. Main Case, opening section: DXB's operations would move to DWC "within the next 10 years," in a project valued at AED 128 billion ($35 billion) [S16, S18]. Check that "within the next 10 years" appears in the article.
-- [ ] **S20.** Link: https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/
+- [x] **S20.** Link: https://www.iata.org/en/pressroom/2024-releases/2024-10-30-03/
   - **Expected headline:** "Fully Digital Travel Experience Closer to Reality". IATA, 30 October 2024.
   - **Case claims:** the Additional Sources bibliography entry for S20 uses that headline. Supplement §4: in IATA's October 2024 Hong Kong–Tokyo trial, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20].
 
