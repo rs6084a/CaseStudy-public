@@ -314,3 +314,14 @@ The `/verify-all` status remains **Needs Review**; no clean run has been achieve
 | Main Case | 2,883 | 2,886 | 3,000 |
 | Supplement | 1,350 | 1,354 | 1,500 |
 | AI Methodology Note | 1,058 | 1,063 | — |
+
+## S07 cut back to excerpts (2026-12-16, author instruction)
+
+The author asked for S07 to hold only the verbatim passages the case relies on. The file now keeps:
+- the opening announcement paragraph and the face-and-iris paragraph;
+- the first sentence on the Smart Tunnel trial date;
+- Al Redha's attribution line and the GDRFA-collaboration quotation used in Additional Sources.
+
+Omissions are marked […]. Attribution, URL, the sponsored-content labels, and the coverage and independence flags are unchanged. The Processing row records the file's history. No case document changed. The quote tracer still matches all 119 quoted spans. This edit was not independently checked.
+
+**History.** The full article body (all seven paragraphs) has been in the file since its first commit (bc046fa), with omission marks between paragraphs until 6b88824. It therefore remains in git history on main and on every verification branch. The repository is private with no forks. Removing it from history would mean rewriting main and all verification branches, which would break the commit references in the verification reports. Left for the author to decide; history has not been rewritten.

@@ -53,4 +53,4 @@ See `verification-debt.yaml` for details.
 
 1. Author: personal checks of debt items 2, 3 (S16 and S20 headlines) and 4 (`personal-verification-checklist.md`)
 2. Author: review the PDF; complete and sign `VERIFICATION_PLEDGE.md` (author only)
-3. Author: decide on S07 (the held text is now the whole short sponsored article) before any change to repository visibility
+3. Author: decide whether to purge the full S07 article from git history (current file is excerpts only; history and all verification branches still hold it) before any change to repository visibility

@@ -10,8 +10,8 @@
 | Accessed | 2026-12-14 |
 | Type | Company press release republished as sponsored content |
 | Retrieval | Fetched with curl by an AI session (Claude Code); text extracted from HTML/PDF by script; paragraphs below copied from the extracted text without alteration |
-| Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (seven consecutive paragraphs; nothing omitted between them. Omission marks shown here in an earlier version were removed on 2026-12-16 after `/verify-all` warning W5 found the paragraphs contiguous on the live page) |
-| Tier | **T2** — excerpt held in repo (author decision: excerpts only, repository will be public). *Note (2026-12-16): as served today, these seven paragraphs are the whole article body; the page holds only a byline, a date and related links besides. So this file in effect holds the full text of a short sponsored release, which the author should weigh against the excerpts-only decision.* |
+| Processing | VERBATIM published text, captured as EXTRACTED text — **EXCERPT ONLY** (selected passages; omissions marked […]). *History: the file first held all seven paragraphs of the article body with omission marks between them; on 2026-12-16 the marks were removed after `/verify-all` warning W5 found the paragraphs contiguous; later on 2026-12-16 the author asked for the file to be cut back to the passages the case relies on. Earlier versions remain in the repository's git history.* |
+| Tier | **T2** — excerpt held in repo (author decision: excerpts only). Full article at the URL above. |
 | Coverage type | FLAGGED: REPRODUCES a company press release (labelled corporate and sponsored content) |
 | Independence | COMPANY — sponsored/corporate content supplied by the case subject |
 | Freeze date (2025-11-03) | Pre-freeze |
@@ -20,10 +20,11 @@
 
 - Al Redha's title here: "executive vice president and chief operations officer".
 - Treat as the company's statement, not as independent reporting.
+- Used in the case for: the October 2018 "biometric path" announcement and its face-and-iris technology (Additional Sources Exhibit 3); the Al Redha quotation on GDRFA collaboration (Additional Sources); his 2018 title. The Smart Tunnel sentence supports the registry's 2018-10-10 trial date.
 
 ## Excerpts
 
-> Quotation marks inside these paragraphs are the publisher's. Text outside them is the publisher's own prose (reporter paraphrase or company copy).
+> Quotation marks inside these passages are the publisher's. Text outside them is the publisher's own prose (company copy). Passages are verbatim; omitted text is marked […].
 
 Emirates is gearing up to launch the world’s first “biometric path,” which it said will offer customers a smooth and seamless airport journey at the airline’s hub at Dubai International Airport.
 
@@ -31,10 +32,11 @@ Utilizing the latest biometric technology — a mix of facial and iris recogniti
 
 […]
 
-Trials for the Smart Tunnel, a project by the General Directorate of Residence and Foreigners Affairs in Dubai (GDRFA) in collaboration with Emirates, was launched on Oct. 10. […]
+Trials for the Smart Tunnel, a project by the General Directorate of Residence and Foreigners Affairs in Dubai (GDRFA) in collaboration with Emirates, was launched on Oct. 10.
 
 […]
 
 Adel Al-Redha, Emirates’ executive vice president and chief operations officer, said: […]
 
 “These ground breaking initiatives are a result of close collaboration with our stakeholders — particularly GDRFA who have been instrumental in the program to bring the biometric path to fruition.”
+
