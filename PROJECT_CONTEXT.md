@@ -51,6 +51,7 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Author: personal check of debt item 4; decide on the proposed S16/S18 citation correction in the Main Case (`personal-verification-checklist.md`)
-2. Author: review the PDF; complete and sign `VERIFICATION_PLEDGE.md` (author only)
-3. Author: decide whether to purge the full S07 article from git history (current file is excerpts only; history and all verification branches still hold it) before any change to repository visibility
+1. Author: personal check of debt item 4 (S16/S18 citation split applied in round 6 and independently checked)
+2. Regenerate the PDF (the current export predates round 6) (`personal-verification-checklist.md`)
+3. Author: review the PDF; complete and sign `VERIFICATION_PLEDGE.md` (author only)
+4. Author: decide whether to purge the full S07 article from git history (current file is excerpts only; history and all verification branches still hold it) before any change to repository visibility

@@ -336,3 +336,8 @@ The author's personal check of S16 found that it says "nearly $35 billion" and h
 | Additional Sources, Exhibit 3, 28 Apr 2024 | Dubai approves the AED 128 billion DWC terminal; DXB operations to move "within the next 10 years" \| S16, S17, S18 | Dubai approves the AED 128 billion DWC terminal [S18]; DXB operations to move "within the next 10 years" [S16, S18] \| S16, S17, S18 |
 
 The comma after "years" moved outside the quotation in the Main Case; it was never part of the quoted words. Word counts: Main Case 2,884 C / 2,887 UTF-8; Additional Sources 4,947 / 4,975. Quote tracer: 119/119 spans matched. A separate session is to check this round.
+
+**Independent check of round 6 (2026-12-16).** A separate session checked 8b57bb8 with the tree frozen. Report: `citation-check-report-2026-12-16.md` on branch `verify/citation-check-2026-12-16` (not merged). All five checks PASSED against the repository sources and the live VOA, Skift and Al Jazeera pages; no critical findings. The verifier could not re-run the quote tracer (it is not in the repository), so the 119/119 claim is NOT RUN by that check.
+- **S1 (should-fix):** three records still said the correction was "proposed, not applied". Updated in the pledge open-items row, the debt file (item 3 note) and PROJECT_CONTEXT. These record updates were not independently checked.
+- **S2 (should-fix):** the PDF export predates round 6. To be regenerated with the final package.
+- **M1, M2 (minor, pre-existing):** "valued at" vs S18's "expected to cost"; Exhibit 3's "approves the AED 128 billion DWC terminal" compresses S18's approval of designs for the terminals and its project-wide cost. Left for the author; not changed.
