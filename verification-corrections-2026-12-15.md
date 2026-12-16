@@ -325,3 +325,14 @@ The author asked for S07 to hold only the verbatim passages the case relies on. 
 Omissions are marked […]. Attribution, URL, the sponsored-content labels, and the coverage and independence flags are unchanged. The Processing row records the file's history. No case document changed. The quote tracer still matches all 119 quoted spans. This edit was not independently checked.
 
 **History.** The full article body (all seven paragraphs) has been in the file since its first commit (bc046fa), with omission marks between paragraphs until 6b88824. It therefore remains in git history on main and on every verification branch. The repository is private with no forks. Removing it from history would mean rewriting main and all verification branches, which would break the commit references in the verification reports. Left for the author to decide; history has not been rewritten.
+
+## Round 6: S16/S18 citation clarification (2026-12-16, author instruction)
+
+The author's personal check of S16 found that it says "nearly $35 billion" and has no AED figure; AED 128 billion is in S18 only. On the author's instruction, citations were split so each wording sits beside its source. Wording is unchanged and no source was registered.
+
+| Location | Before | After |
+|---|---|---|
+| Main Case, opening section | …"within the next 10 years," in a project valued at AED 128 billion ($35 billion) [S16, S18]. | …"within the next 10 years" [S16, S18], in a project valued at AED 128 billion ($35 billion) [S18]. |
+| Additional Sources, Exhibit 3, 28 Apr 2024 | Dubai approves the AED 128 billion DWC terminal; DXB operations to move "within the next 10 years" \| S16, S17, S18 | Dubai approves the AED 128 billion DWC terminal [S18]; DXB operations to move "within the next 10 years" [S16, S18] \| S16, S17, S18 |
+
+The comma after "years" moved outside the quotation in the Main Case; it was never part of the quoted words. Word counts: Main Case 2,884 C / 2,887 UTF-8; Additional Sources 4,947 / 4,975. Quote tracer: 119/119 spans matched. A separate session is to check this round.

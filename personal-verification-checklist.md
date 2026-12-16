@@ -37,6 +37,8 @@ Already confirmed by you (15 Dec): the main heading, "Emirates carried 15.8 mill
 
 ## Item 4: Dubai Media Office copies against the emirates.com originals (debt status: unverified)
 
+**AI-assisted, 2026-12-16:** the author reports that ChatGPT accessed all four originals and confirmed all ten checks. This does not close the item; the boxes below are for the author's own reading.
+
 The case quotes these four releases from their Dubai Media Office copies, which were read by machine. For each one, open the emirates.com original and confirm that the passages below appear there with the same wording and date.
 
 - [ ] **S06, 3 November 2025 (the case's central event).**

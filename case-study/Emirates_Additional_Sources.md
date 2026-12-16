@@ -248,7 +248,7 @@ David Lavorel, Chief Executive, SITA, quoted by Khaleej Times, October 2025 [S36
 | 19 Sep 2023 | Al Redha says "Technology is available but we are not collaborating" | S01 |
 | Nov 2023 | Abu Dhabi opens Terminal A with biometrics and auto-enrolment | S33 |
 | 30 Nov 2023 | HRW criticizes UAE surveillance, including DXB face and iris capture | S12 |
-| 28 Apr 2024 | Dubai approves the AED 128 billion DWC terminal; DXB operations to move "within the next 10 years" | S16, S17, S18 |
+| 28 Apr 2024 | Dubai approves the AED 128 billion DWC terminal [S18]; DXB operations to move "within the next 10 years" [S16, S18] | S16, S17, S18 |
 | 7 May 2024 | Sheikh Ahmed: the Emirates move to DWC will happen "in one go" | S08 |
 | 21 Jul 2024 | Abu Dhabi announces Smart Travel with no prior registration for departing passengers | S34, S42 |
 | 17 Oct 2024 | Al Redha interview on replacing legacy IT systems | S04 |

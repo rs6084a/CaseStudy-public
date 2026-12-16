@@ -56,6 +56,7 @@ items:
     source_needed: "Manual comparison with the emirates.com media-centre pages (refused automated access)"
     ai_assisted_verification: "2026-12-14: the author's ChatGPT cross-check located the four emirates.com originals and confirmed their key figures and wording against the Dubai Media Office copies. A full side-by-side comparison is retained for the author's personal review."
     independent_verification_note: "2026-12-15: independent Claude verification matched the S05, S06, S28 and S32 excerpts to the live Dubai Media Office pages (and S06 to the Gulf News copy, S37); comparison with the emirates.com originals NOT RUN (unreachable). Status unchanged: open."
+    ai_assisted_verification_2: "2026-12-16: the author reports that ChatGPT independently accessed all four emirates.com originals (S06, S05, S28, S32) and confirmed all ten passages and facts in personal-verification-checklist.md item 4. AI-assisted; not the author's personal confirmation. Claude has not read the originals (emirates.com refuses automated access). Open for the author's personal check."
     status: unverified
     date_added: "2026-12-14"
   - claim: "General definitions marked † in the Supplement (biometrics, verification 1:1, identification 1:N, liveness detection, ePassport, DTC description, ORAT description), and the 1:1 / 1:N distinction in section 2"
