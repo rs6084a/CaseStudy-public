@@ -1,0 +1,65 @@
+old_commit	new_commit	date	subject
+95e9d5755bcf23960bb28f3f30a715790f227a8f	4be517cf5ad8b1c53e1ca9e19cdeb0c095e8e1ed	2026-11-12T19:43:53-05:00	Initial commit
+74d7a62ce2f524c473452ed2deb43fd980a521a0	2f073921d3f342ca4c430c4d07e9339cf73217e1	2026-12-14T21:10:43+00:00	Start AI usage log with session 1 entry
+b37d6323592501e95c3a25187bad23d10ddda750	13a333aa1026a3d77c83db5b96a724f1445b1aa6	2026-12-14T21:10:51+00:00	Log first push in AI usage log
+cd6a39e55f537fb5d795ec634681995bf8a039f8	964dd6fb3c3760f66e7c9680d67b50128ec82364	2026-12-14T21:12:04+00:00	Mark kit attribution issue as resolved in AI usage log
+37a01421ccba70cc62e6cbb70578d56cdeedb779	df97b89417374936e65213258e7280db9269f7cf	2026-12-14T21:34:14+00:00	Add Emirates DXB biometrics scouting report and update AI usage log
+a28a49777f6be72487b253ac82c9f9c7be8774b0	8a1565824c2c30670d7cacd736a907900b47668d	2026-12-14T21:56:21+00:00	Add Framing B research brief, correct scouting report, update AI usage log
+bc046fa97c643a4f713c69f97a66b17313ff33d5	a2ccdcc171930f40ef9ff550e6cd60fecbbbfc0f	2026-12-14T22:09:48+00:00	Configure Emirates DXB case, register 15 excerpted sources, assess sources
+af91ea5f17f8e819c2fa6b4caa2f2c4799a2dfca	f76dc3167543af5ec4ff2b02b70768fd3c470b34	2026-12-14T22:15:55+00:00	Apply author source decisions: private full texts, per-article coverage, IATA and international sources, reassessment
+9eb5ec32d61761c44334dd7995d712779a9c9733	c369e6bc6882ca3d708723ab176b67daeed5215c	2026-12-14T22:21:27+00:00	Hold S01 and S02 in full privately; reassess (r3)
+c6b145546fe4359fa8d10ee46a9f70dbe71d43a4	eae5cd6bb9c5c34f903f70b4233ce21160abfa35	2026-12-14T22:30:36+00:00	Cross-check author's evidence table; register S21-S37; reassess (r4)
+2fd9a18fc0c755236fac9c96dc1238522c899e7f	407310a1d17d1b60a026b37928c8014b03fdc167	2026-12-14T22:34:55+00:00	Draft Additional Sources document for author review
+eee41044664fe630a807b523601ae6631fdb5d18	f8744061651a20bdd4cfba9fc7a265bec7f57770	2026-12-14T22:37:14+00:00	Confirm Additional Sources word count; keep verification checks open; log Main Case prep
+8d65370d7ae5aca3420d7d094ca4158c4b0f5523	700311aaf81c49e99399e59f14180f8e31974faa	2026-12-14T22:42:21+00:00	Main Case: section 1 draft (opening) for author review; log instructions review
+d907a5054c00a2b124bdf2eb1827f3cf4a416438	cf756e31216d639b61ee4f40a70a313891d8647a	2026-12-14T22:45:07+00:00	Main Case: revise section 1 per author feedback, draft section 2; add URLs to Additional Sources bibliography
+5dfd9cf3acfd2a3e86ecbfbfb16cc66d4ef7e96f	2aa1bd8ea7c0d4f884132efe9088c12e0b849796	2026-12-14T22:52:01+00:00	Main Case: remove speculation from section 2, draft section 3 (The Executive Behind the Transformation)
+7aadebaf8ab2333ef59d36af63532d4dd08ca8ac	0ee4f01ca23a801eb64d946bb790a5682500292d	2026-12-14T22:54:32+00:00	Main Case: draft section 4 (Eight Years of Biometrics at DXB)
+75976adc9d40fdbc2bd570763880190ee7d46518	7dad3c5c3f37c387522adea0098c1d52c10cd1c6	2026-12-14T22:57:45+00:00	Main Case: apply author corrections to sections 2-4, draft section 5 (government partner and DWC)
+0f65b88382cc8f0b0dc4e2d299879c08a6d6efb0	86b6dccb21132edc16fd983dcfc9a3c9eeb490ba	2026-12-14T23:00:13+00:00	Register S38 (emirates.com Sep 2021 original, from author's screenshot); correct 2021 usage wording in both documents
+1252bf773d3302d071e9fce418427c04b6843669	f2309f4123581a4787fb9fbc176db983b7b8f1ea	2026-12-14T23:01:23+00:00	Main Case: draft section 6 (Competitors and Industry Signals)
+cea4cf83083fcbfd16caf5f8656bacce95039fe0	a800e6b5882bb79a8597ff52c7a50a1bf7245252	2026-12-14T23:03:55+00:00	Main Case: revise section 6 (Abu Dhabi benchmark), draft section 7 (privacy)
+eeceb8a613ae2b353aa852b4777fdb867efbd95a	cba4bdd2e2028f7d77c5fe629f5fc9da63fe74f8	2026-12-14T23:08:14+00:00	Register S39 (IATA GPS 2024); strengthen section 7; draft section 8 (The Decision) and discussion questions
+ec4e2c645f64cc4a03339cb5dbedbdb8cda00c4b	e0a2615b3089eac336dd63ba559047996064c07d	2026-12-14T23:08:21+00:00	Update PROJECT_CONTEXT phase and next steps
+cdbdef84ac57d175143d308a2c37d1f4b30db070	bb22c235c73ae7f45c5c7b536070cc68fc280060	2026-12-14T23:27:16+00:00	Main Case: final author revisions to section 8 and discussion questions; Additional Sources: add 0.61% and 1986
+93c232c63f351fffd0b694fea630325bc487afbd	cf6a34765398c2a9ce7a504acd765d775a5bb091	2026-12-14T23:30:46+00:00	Technical Supplement draft; register S40 (IATA 2025 outlook); extend S14 excerpts; Additional Sources updates
+132d71cac800041433a51e4224e3ea5e5c6aa7db	dde9b5755d1ae9dc55001057455531987f081e69	2026-12-14T23:38:19+00:00	Register S41 (NIST SP 800-63A rev. 4); source glossary definitions; resolve debt item 5; add independent-verification handoff prompt
+5dd121019cdd142563fef457ca84427990496c06	77eb1203291871dd92e23fb0b77241799616279d	2026-12-14T23:41:36+00:00	Remove derived per-camera figure (author decision); confirm S16/S20/S38 headlines; record AI-assisted verification of debt items 2-4; update handoff prompt
+32ef7fea9e164a39a681154bf80975062aa71531	7e53b8c3d527a7dadab75fa8d5d73bf5046ad6db	2026-12-15T20:04:55+00:00	Add independent verification report for commit 5dd1210
+c820a9ced347898c4a01ec573da26e1be6e11b97	fbc719f03ffb3ae036946bc15ab25398ff479761	2026-12-15T20:10:20+00:00	Apply independent-verification corrections (F1-F21); fix S01 excerpt speaker gap; record cross-tool disagreement on S38 headline
+85b96b8f175397f168dae9a2ef0c737d8a036d60	8a69ea0d345c7997bd29237ab199ba6c919b653f	2026-12-15T20:16:12+00:00	Round 2 corrections: register S42 (Abu Dhabi Media Office, ICP) and spell out ICP (F13); soften F5 camera-count wording; add re-verification handoff prompt
+773731ffe072d6b014a765dbe8d0269dc1d770aa	5a65e3d72e9cc8ec995d92e09bc600af25ec3b3e	2026-12-15T20:23:40+00:00	Record author's personal confirmation of the S38 headline (F1 withdrawn as verifier error) and additional ChatGPT-assisted verification of S16, S20, S38
+19f77dab40abda25dc67731da16afeb2b1041637	bfc798653fc4f4b875d37dcc497d688884c805a7	2026-12-15T20:25:55+00:00	Independent re-verification of correction rounds 1-2 (main at 85b96b8)
+474934ef52b712932d555831b2e2a92aa82cdc1c	4dd774d8c9b4b67f231d0edb23845266809ee363	2026-12-15T22:37:53+00:00	Correction round 3: resolve R1 and N1-N7, update S38 note, trim Additional Sources
+a81fe779dd07039a554292b213119603a1698cdf	26f451ce5b32337e47ac20d0da425ab3e2d66395	2026-12-15T22:43:21+00:00	Final independent check of correction round 3 (report only)
+57d1fb28e2b22cd76003e4b993c908e1fcad008c	8ec29ec6f3d99920f6579d7b11274fd4ed0d2400	2026-12-15T23:23:51+00:00	Round 4: resolve N3 and D1-D4, add AI disclaimers and methodology note
+c2b90b25df80d4fe7c069fca67559afcdaaba3a4	c3c209ca24fdc1696e1b018dac5114b388a24c3a	2026-12-15T23:25:22+00:00	Add limited independent check report for N3 and D2 (round 4)
+c720f3153aad72f101260b3233101957a5ceaae1	9c4feb55e7dec0539e3ae767592ff88359dcaf7b	2026-12-15T23:25:46+00:00	Record the limited independent check of N3 and D2 (all passed)
+2262bef30b3a4226ebeae22fc9ff3ebddf57d1b6	257d45b3653b8aef07b966c3bafc0e99e17bcded	2026-12-15T23:33:01+00:00	Add analyst source S43 (Frost & Sullivan, 2023) to the case
+057bc107bbbee191d6f09b87fd6b8baf8382d82a	2aca02dce555a4e0d44f2fb1b617cf4959ec4232	2026-12-15T23:34:24+00:00	Add the author's personal verification checklist (debt items 2-4)
+63ae2c976020cd197e2fac4862a308bec65dd6f3	3dfda70029ecb14eebc65f9152f6cddd450b22e6	2026-12-15T23:35:28+00:00	Add independent check report for analyst source S43
+4a8f68eafb02204d0f021002e4e2442dfaa2c675	710fe0f1fc44416487f42fc4871d7af686611c77	2026-12-15T23:36:01+00:00	Record the targeted independent check of S43
+aa089a0b4fe4e461279011243b545415d720b191	94f70ee08c9ce273358c0d31584a032f21636877	2026-12-15T23:51:29+00:00	Correct S43 source records; update the AI methodology note
+222560fc91edac280b73ba6dad90a4942e370915	6429bfd53e102244b7c3228c07e0bfd49542f74c	2026-12-16T00:02:22+00:00	Add independent verify-all report for commit aa089a0
+3e93a4857e5d3b8018e36d56caa2596c8edcc151	67bb9491903555749ee461157c3bfc02035cb0ec	2026-12-16T00:03:25+00:00	Record the formal /verify-all result; prepare the unsigned pledge
+6b88824d5a6920420ce09c78f048a343c65e45df	2b205d6eeb71904209d0e9f4c2e48f440a72e3a0	2026-12-16T00:06:46+00:00	Round 5: resolve /verify-all warnings W1-W8; update methodology note
+50e2efd32bd8288d9de7aa5f15d0cfe32e34185b	a95a828e0d42bea9579adca7fc823659ce180bff	2026-12-16T00:10:39+00:00	Targeted independent check of round 5 corrections (W1-W8)
+2d8632a4b8426c41a57426d5cad18a033e91bbf8	0885eb2bf5b9916bc79281a8c892ddd83f8ab221	2026-12-16T00:13:00+00:00	Round-5 follow-ups, remove DRAFT labels, add combined PDF export
+27810ca81cb1906acbda9d09a55a346c9f8be400	c285a5968cb63b07f07e8c6744759b33dbcaf225	2026-12-16T00:22:45+00:00	Cut S07 back to verbatim excerpts; record history finding
+a5f8e7326e78b446401f6741851afd8b024a2cc7	34122abc02c8c9c5d1a1d2b5a2012a75a17f3ad6	2026-12-16T00:27:20+00:00	Record author's personal confirmation of debt item 2 (S38); close it
+81148f2d6cc7f75fc791bb2a176e8d8acc25e8f8	4763882349c74459c3343b28ca40e4aeeae0f2dd	2026-12-16T00:59:15+00:00	Record author's confirmation of debt item 3; log S16/S18 citation finding
+c18ecbd89a01df17bf1ed179a05c2cc0567c203b	7ce7815296cea4bddc7ad2b92f85c2c0849dba48	2026-12-16T01:14:54+00:00	Round 6: split S16/S18 citations; lesson 12; AI-assisted note on debt item 4
+8b57bb8d2964186a0fe17e4b5ec6666d375c4161	38ea50f50efdfd504e2def43880337de84bef629	2026-12-16T01:15:01+00:00	lessons_learned: neutral wording in lesson 12
+5a6bbbc888a94092b58de9323de5a101777969a4	62678abaef773558f3c8440d3f11849ff3fe6aeb	2026-12-16T01:17:00+00:00	Independent citation check of round 6 (S16/S18)
+8fbaa638decd1a4805c5366ae9bc6a408c7169eb	bcd186d4753fe52b68837426f05d30ef1fae890d	2026-12-16T01:17:29+00:00	Record round-6 independent check; update stale records (S1)
+3eba0c0baba4126b0eca55bff2ec6605bf679957	831ff27f76b0eb9939ac0742650bc3c6811559ab	2026-12-16T01:17:34+00:00	PROJECT_CONTEXT: fix next-steps reference
+af553890527e11f7ef5c8de63b943210c4002fa5	fe3728afc0a3c94c16a07fcf4e332347b78db7b5	2026-12-16T01:24:29+00:00	Close debt item 4 on author's personal check; final records and PDF
+7a23c1157fad9701ab717b2f18342be35b1d4301	01bf212e3f94f5da8bb9e2972fac3b39db04af25	2026-12-16T01:28:28+00:00	Methodology note: separate ChatGPT's AI-assisted access from author's checks; rebuild PDF
+b45b15b3302d19fa48c8bd55414746a9d1d9aff8	f0e923d029dd3a50bce0133f106b466e3ac9cf97	2026-12-16T02:15:13+00:00	Pledge: remove resolved open-items rows (records kept elsewhere)
+2eaf68aa83a0433f65c345805a348ed7b9723c73	8e3a2f2eaaf69cad11e64190f0e5649317041a71	2026-12-16T02:21:58+00:00	Targeted independent check of unchecked edits to b45b15b (report only)
+ca7f6f463a49038d9f5f92fe7b2b6c217c36de10	725cd7fd5fdc27c412f25fd9832652175627d5fe	2026-12-16T02:22:43+00:00	Add independent check report for the cleaned public copy
+f57eac4c5fa297ee315d1c02e9aa03e71a64c09f	07d838e81dfc02d193c008baae25e62f68713d07	2026-12-16T02:23:27+00:00	Record final independent check; correct its record and wording points; rebuild PDF
+b5e0ee74a640f48b8e8cc0515dc71a93c8e09814	9d15af889724533730685a6613d5dd4302354830	2026-12-16T02:24:31+00:00	Record cleaned-copy check and final sync
+16631361cde42ae0829129fa7a4a2ab5e168c523	371e2983fdb9a67f5b21734705eafbf84abfabc5	2026-12-16T02:30:26+00:00	Add independent re-check report for the re-synced cleaned copy
+8ad7fe506ed91d2b1bbbf83b48cbd7c4fb476650	aaa09a9507b8f784dbc1164c1379f4def67e61d6	2026-12-16T02:31:16+00:00	Pledge: attachments, S07 result, Statement 1 and 8 qualifications; record re-check
+0b7544cb9420b5322fe9873428e2d03e8a979a7a	476a7378d2351407ab2f5a2f53886dd45813d9ad	2026-12-16T16:02:19-05:00	Sign verification pledge.
