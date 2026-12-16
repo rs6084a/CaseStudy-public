@@ -341,3 +341,21 @@ The comma after "years" moved outside the quotation in the Main Case; it was nev
 - **S1 (should-fix):** three records still said the correction was "proposed, not applied". Updated in the pledge open-items row, the debt file (item 3 note) and PROJECT_CONTEXT. These record updates were not independently checked.
 - **S2 (should-fix):** the PDF export predates round 6. To be regenerated with the final package.
 - **M1, M2 (minor, pre-existing):** "valued at" vs S18's "expected to cost"; Exhibit 3's "approves the AED 128 billion DWC terminal" compresses S18's approval of designs for the terminals and its project-wide cost. Left for the author; not changed.
+
+## Author's personal checks complete; final records (2026-12-16)
+
+The author personally confirmed debt items 2 (S38), 3 (S16, S20 headlines) and 4 (S05, S06, S28, S32 against the emirates.com originals; ten passages). All matched; the author's check of item 3 found the S16/S18 citation issue fixed in round 6. All debt items are now resolved, each closed on the author's instruction.
+
+Updates made afterwards (not independently checked):
+- **AI methodology note:** status line; "six rounds"; item 8 (personal checks complete) and new item 9 (the author's citation finding and its check); limitations updated. The formal `/verify-all` result is still recorded as Needs Review; it has not been re-run.
+- **AI-use paragraph** in all three documents: "Some checks remain open" became "and the author personally checked what automated checks could not reach". 
+- **Pledge:** open-items rows for debt item 4 and the NOT RUN checks; new rows for round 6 and the S07 git-history issue; the factual note on corrections since aa089a0; attachments list. Statements, checkboxes and signature untouched.
+
+| Document | `wc -w` C | `wc -w` UTF-8 | Limit |
+|---|---|---|---|
+| Additional Sources | 4,954 | 4,982 | 5,000 |
+| Main Case | 2,891 | 2,894 | 3,000 |
+| Supplement | 1,357 | 1,361 | 1,500 |
+| AI Methodology Note | 1,207 | 1,212 | — |
+
+Quote tracer (Claude's own script, not in the repository): 119/119 spans matched.

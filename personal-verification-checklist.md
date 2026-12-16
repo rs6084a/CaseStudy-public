@@ -35,13 +35,15 @@ Already confirmed by you (15 Dec): the main heading, "Emirates carried 15.8 mill
   - **Expected headline:** "Fully Digital Travel Experience Closer to Reality". IATA, 30 October 2024.
   - **Case claims:** the Additional Sources bibliography entry for S20 uses that headline. Supplement §4: in IATA's October 2024 Hong Kong–Tokyo trial, digital credentials "integrated smoothly with existing biometric systems" at both airports [S20].
 
-## Item 4: Dubai Media Office copies against the emirates.com originals (debt status: unverified)
+## Item 4: Dubai Media Office copies against the emirates.com originals (debt status: resolved 2026-12-16)
+
+**Confirmed by the author, 2026-12-16:** "All ten checklist items matched, including publication dates, financial figures, eligibility requirements and quoted passages. No discrepancies were identified in the passages reviewed."
 
 **AI-assisted, 2026-12-16:** the author reports that ChatGPT accessed all four originals and confirmed all ten checks. This does not close the item; the boxes below are for the author's own reading.
 
 The case quotes these four releases from their Dubai Media Office copies, which were read by machine. For each one, open the emirates.com original and confirm that the passages below appear there with the same wording and date.
 
-- [ ] **S06, 3 November 2025 (the case's central event).**
+- [x] **S06, 3 November 2025 (the case's central event).**
   - Original: https://www.emirates.com/media-centre/speedy-seamless-secure--emirates-invests-in-innovative-facial-recognition-technology-across-dubai-international-dxb/
   - Copy read: https://mediaoffice.ae/en/news/2025/november/03-11/emirates-invests-in-innovative-facial-recognition-technology
   - Passages to find:
@@ -50,17 +52,17 @@ The case quotes these four releases from their Dubai Media Office copies, which 
     - *"from one metre away"* (Main Case and Supplement).
     - *"reduces processing time significantly"* (Main Case, "Competitors and Industry Signals").
     - The eligibility rules: aged 18 or older, Skywards members, individual registration (Main Case, "Eight Years of Biometrics").
-- [ ] **S05, 8 May 2025 (Group results).**
+- [x] **S05, 8 May 2025 (Group results).**
   - Original: https://www.emirates.com/media-centre/emirates-group-achieves-record-profit-of-aed-227-bn-us-62-bn-in-2024-25/
   - Copy read: https://mediaoffice.ae/en/news/2025/may/08-05/emirates-group-achieves-record-profit
   - Passages to find:
     - *"record profit before tax of AED 22.7 billion"* and *"the Group collectively invested AED 14.0 billion (US$ 3.8 billion) in new aircraft, facilities, equipment, companies, and the latest technologies"*. These are the basis of the 0.61% calculation (Main Case opening and Discussion Question 1).
     - *"Work is already underway at the new Al Maktoum International airport (DWC) and broader development around Dubai South."* (Sheikh Ahmed; Additional Sources Exhibit 2).
-- [ ] **S28, 23 October 2020 (launch of the biometric path).**
+- [x] **S28, 23 October 2020 (launch of the biometric path).**
   - Original: https://www.emirates.com/media-centre/emirates-launches-integrated-biometric-path-at-the-airport-for-added-convenience/
   - Copy read: https://mediaoffice.ae/en/news/2020/october/23-10/emirates
   - Passage to find: *"…now it is more vital than before to make use of technology and implement products, and introduce processes that focuses not only on fast tracking customers, but more importantly on health and safety during their travel journey."* (Additional Sources Exhibit 2; Main Case quotes "health and safety during their travel journey").
-- [ ] **S32, 15 November 2022 (Emirates–GDRFA data agreement).**
+- [x] **S32, 15 November 2022 (Emirates–GDRFA data agreement).**
   - Original: https://www.emirates.com/media-centre/emirates-and-the-general-directorate-of-residency-and-foreigners-affairs-sign-landmark-biometric-data-agreement-to-fast-track-international-visitor-processing-at-dubai-airport/
   - Copy read: https://mediaoffice.ae/en/news/2022/November/15-11/Emirates%20and%20GDRFA
   - Passage to find: *"using biometric recognition technologies and the GDRFA pre-populated biometric database"* (Main Case, "Eight Years of Biometrics"; Additional Sources Theme B).

@@ -3,7 +3,7 @@
 **Applies to:** *Emirates at Dubai International* — Main Case, Technical Supplement and Additional Sources
 **Author:** Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026 · Instructor: Professor Silverman
 **Methodology:** Agentic AI Case Study Development Starter Kit, v4.5.0
-**Status:** Submission version. This note describes the package as of 16 December 2026 and must be updated if any open item below is closed.
+**Status:** Submission version. This note describes the package as of 16 December 2026, after the author's personal checks.
 
 ---
 
@@ -11,7 +11,7 @@
 
 | Tool | Role |
 |---|---|
-| **Claude Code** (Anthropic) | Assessed and registered sources, wrote verbatim excerpt files, drafted all three documents, applied the author's revisions and four rounds of verification corrections, verified and registered the sources ChatGPT located, and ran the verification checks described below. |
+| **Claude Code** (Anthropic) | Assessed and registered sources, wrote verbatim excerpt files, drafted all three documents, applied the author's revisions and six rounds of verification corrections, verified and registered the sources ChatGPT located, and ran the verification checks described below. |
 | **ChatGPT** (OpenAI), used by the author | Located candidate sources, among them the IATA 2024 passenger survey (S39), the NIST guideline (S41), the Abu Dhabi Media Office release (S42) and the Frost & Sullivan analyst white paper (S43). Reviewed drafts and verification findings, and reported reading original pages that Claude could not open. Separately, helped the author develop the two-page summary report from the author's own reflections; that report is not part of this repository and was not checked by Claude. |
 | **Perplexity**, used by the author | Gathered early research leads and an evidence table, which Claude cross-checked against the source registry. Three quotations from this research could not be located in any source and were excluded. |
 
@@ -27,20 +27,21 @@ The author chose the topic, framing and protagonist, decided every disputed poin
 ## Verification performed
 
 1. **Independent verification** (15 Dec 2026) by a Claude Code session that had not drafted the documents. It traced 121 quoted spans, compared 264 excerpt paragraphs from 38 sources with the live pages and checked 40 bibliography URLs, of which 39 resolved. It reported 21 findings, none critical. Its finding F1, on a headline, was later shown to be wrong by the author's own screenshot and was withdrawn.
-2. **Corrections** in four rounds, each recorded in `verification-corrections-2026-12-15.md`.
+2. **Corrections** in four rounds before the formal run (items 7 and 9 describe two more), each recorded in `verification-corrections-2026-12-15.md`.
 3. **Re-verification** of rounds 1 and 2 by a separate Claude Code session. It found 17 fixes complete, one fix incomplete and seven small new problems introduced by the corrections, all of which were then corrected.
 4. **Final checks**, each by a separate session limited to the changed passages: one of round 3, which found no critical or should-fix problems, and one of the round-4 sentence correction in the Supplement, which passed.
 5. **Analyst source S43** (Frost & Sullivan, 2023), located by ChatGPT, was fetched and read in full by Claude, then added in one Main Case passage and one bibliography entry. A separate session checked the addition: the case text passed, and three minor wording issues in the source records were then corrected. The formal `/verify-all` run (item 6) re-checked those corrections against the PDF and found them accurate.
 6. **Formal `/verify-all`** (15–16 Dec 2026) by a separate session, against a frozen package. **Result: Needs Review. No clean run has been achieved.** It found no critical defects. It traced 97 quotations, of which 95 were verified and 2 (the same S38 phrase) were verified against the excerpt only. It recalculated 18 figures with no errors and found all 41 links it could request working; the 42nd (S38) could not be checked. Three checks could not run because emirates.com refuses automated access: the S38 original, the emirates.com originals of four Dubai Media Office copies, and the S38 link. Under the methodology these block a clean result until the author's personal checks are completed. It rated source balance MEDIUM and reported two minor warnings, five nits and one observation.
 7. **Corrections to the `/verify-all` warnings**, made afterwards in wording and source records only, were checked by a separate session limited to those changes (16 Dec 2026). It found all eight fixed and no critical issue. It raised one should-fix and four minor points about the records and this note's wording. Those points were then corrected without a further independent check.
-8. **The author's personal checks** (in progress). So far the author has personally confirmed one item, the S38 headline.
+8. **The author's personal checks** (15–16 Dec 2026). The author opened the original pages and personally confirmed every item reserved for a human: the S38 release (date, the 2019 testing statement, camera count and usage figures), the headlines, dates and attributions of S16, S20 and S38, and ten passages in the emirates.com originals of four releases (S05, S06, S28, S32). All matched. These checks cover the three checks the formal run could not perform, but that run's result is still recorded as Needs Review; it was not re-run.
+9. **A citation correction found by the author.** While checking S16, the author found that it does not contain the AED 128 billion figure; that figure comes from S18. The citations in the Main Case and Additional Sources Exhibit 3 were split so each wording sits beside its own source, and a separate session confirmed the change against the sources and live pages (16 Dec 2026). The written checklist was correct; Claude's walkthrough had wrongly asked the author to look for both figures in S16.
 
 Full reports are kept on the repository's `verify/` branches. Every step and every tool is logged in `ai-usage-log.md`.
 
 ## Limitations
 
-- **Personal verification is incomplete.** Three items await the author's own confirmation: the wording and figures of Emirates' 6 September 2021 release (S38); the headlines of S16 and S20; and whether Dubai Media Office copies of four Emirates releases match the emirates.com originals.
-- **Some source text could not be read by machine.** emirates.com refused automated access. The S38 excerpt is a transcription of the author's screenshot, not text captured from the page, and one Main Case quotation ("began testing and implementing biometric technology") depends on it.
+- **Some source text could not be read by machine.** emirates.com refused automated access, so the S38 excerpt is a transcription of the author's screenshot, and five sources were checked against their originals only by the author in person. No automated check covers them.
+- **Not every edit was independently checked.** The follow-up points after the last two targeted checks, removal of the DRAFT labels and this note's own updates were made without a further independent check.
 - **Source balance is weighted toward Emirates.** About two-thirds of the quotations in the Main Case come from Emirates or its executives, and no passenger or staff member is quoted by name.
 - **Program figures are company or government claims.** Every number about Emirates' biometric program comes from Emirates or the GDRFA. No independent audit was found.
 - **The evidence base is public and partly paraphrased.** Several interviews are reported mostly in paraphrase and are not quoted as the speaker's words.

@@ -34,7 +34,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Verification Debt
 
-**Open Items**: 1 (item 4 unverified), awaiting the author's personal confirmation. Items 2 and 3 closed 2026-12-16 by the author's personal checks.
+**Open Items**: 0. Items 2, 3 and 4 closed 2026-12-16 by the author's personal checks.
 See `verification-debt.yaml` for details.
 
 ## Key Decisions Made
@@ -51,7 +51,5 @@ See `verification-debt.yaml` for details.
 
 ## Next Steps
 
-1. Author: personal check of debt item 4 (S16/S18 citation split applied in round 6 and independently checked) (`personal-verification-checklist.md`)
-2. Regenerate the PDF (the current export predates round 6)
-3. Author: review the PDF; complete and sign `VERIFICATION_PLEDGE.md` (author only)
-4. Author: decide whether to purge the full S07 article from git history (current file is excerpts only; history and all verification branches still hold it) before any change to repository visibility
+1. Author: review the regenerated PDF and `VERIFICATION_PLEDGE.md`; complete and sign the pledge (author only)
+2. Author: decide how to handle the full S07 article in git history before any change to repository visibility

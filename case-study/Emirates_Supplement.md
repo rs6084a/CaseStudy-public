@@ -4,7 +4,7 @@
 Author: Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026
 Case date: 3 November 2025. Events after this date are not included.
 
-**AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections. Some checks remain open; see `case-study/AI_Methodology_Note.md`.
+**AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections, and the author personally checked what automated checks could not reach; see `case-study/AI_Methodology_Note.md`.
 
 *This supplement explains the industry and technology behind the case without repeating the narrative or answering the case question. Bracketed codes such as [S40] refer to sources in the Additional Sources document. Interpretation is marked as the supplement's own reading. Technical definitions follow NIST's digital identity guidelines [S41] or the case sources cited.*
 

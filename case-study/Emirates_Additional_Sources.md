@@ -5,7 +5,7 @@
 **Author:** Rafah Shlla · ITEC-617 Information and Technology · American University, Kogod School of Business · Fall 2026 · Instructor: Professor Silverman
 **Case freeze date:** 3 November 2025. Nothing published after this date is used.
 
-**AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections. Some checks remain open; see `case-study/AI_Methodology_Note.md`.
+**AI use.** Drafted with Claude Code and revised by the author, who also used ChatGPT and Perplexity for research leads and cross-checks. Quotations and figures are cited to dated sources that the author or Claude read directly. Separate Claude Code sessions checked the package and its corrections, and the author personally checked what automated checks could not reach; see `case-study/AI_Methodology_Note.md`.
 
 ---
 

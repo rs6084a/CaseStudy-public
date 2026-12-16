@@ -19,8 +19,8 @@ last_updated: "2026-12-16"
 # "Doha" and an unqualified "only source" claim). The items below are verification tasks
 # the author should close before submission. AUTHOR INSTRUCTION (2026-12-14): human verification
 # items stay open until the author personally confirms each one; the AI must not close them.
-# Item 1 was closed by the author's own decision to remove the claim. Items 2 and 3 were closed on 2026-12-16 by
-# the author's personal confirmation. Item 4 carry
+# Item 1 was closed by the author's own decision to remove the claim. Items 2, 3 and 4 were closed on 2026-12-16 by
+# the author's personal confirmation. Item 4 earlier carry
 # AI-assisted (ChatGPT) verification notes but remain open for the author's personal check. Research-stage corrections are recorded in
 # ai-usage-log.md and evidence-crosscheck-2026-12-14.md.
 items:
@@ -57,7 +57,8 @@ items:
     ai_assisted_verification: "2026-12-14: the author's ChatGPT cross-check located the four emirates.com originals and confirmed their key figures and wording against the Dubai Media Office copies. A full side-by-side comparison is retained for the author's personal review."
     independent_verification_note: "2026-12-15: independent Claude verification matched the S05, S06, S28 and S32 excerpts to the live Dubai Media Office pages (and S06 to the Gulf News copy, S37); comparison with the emirates.com originals NOT RUN (unreachable). Status unchanged: open."
     ai_assisted_verification_2: "2026-12-16: the author reports that ChatGPT independently accessed all four emirates.com originals (S06, S05, S28, S32) and confirmed all ten passages and facts in personal-verification-checklist.md item 4. AI-assisted; not the author's personal confirmation. Claude has not read the originals (emirates.com refuses automated access). Open for the author's personal check."
-    status: unverified
+    author_confirmation: "2026-12-16: the author PERSONALLY opened and reviewed all four original Emirates announcements (S06, S05, S28 and S32) and confirmed, in the author's words, that 'All ten checklist items matched, including publication dates, financial figures, eligibility requirements and quoted passages. No discrepancies were identified in the passages reviewed.' Closed on the author's instruction."
+    status: resolved
     date_added: "2026-12-14"
   - claim: "General definitions marked † in the Supplement (biometrics, verification 1:1, identification 1:N, liveness detection, ePassport, DTC description, ORAT description), and the 1:1 / 1:N distinction in section 2"
     document: "Technical Supplement (sections 2 and 6)"
