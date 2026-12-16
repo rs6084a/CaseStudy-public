@@ -5,7 +5,7 @@
 **Case**: Emirates at Dubai International: Investing in Biometrics Ahead of the Move to Al Maktoum (Main Case, Technical Supplement, Additional Sources)
 **Author(s)**: Rafah Shlla (ITEC-617, Kogod School of Business, American University, Fall 2026)
 **Date of last clean `/verify-all` run**: None. The latest formal `/verify-all` (independent session, 2026-12-15/16, commit aa089a0; `verify-all-2026-12-15.log` on branch `verify/verify-all-2026-12-15`) returned **Needs Review**: no critical defects, but three checks NOT RUN (emirates.com unreachable), which block a clean result.
-**That run was against a frozen package** (no edits during the check): ☐ yes  
+**That run was against a frozen package** (no edits during the check): ☑ yes 
 *Factual record for the author: the log records identical word counts and hashes at start and end. Tick only if you accept that record.*
 **Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made  
 *Factual record for the author: corrections have been made since aa089a0 in two rounds, each checked by a separate session that did not make them: round 5 (warnings W1–W8; `verify/w-check-2026-12-16`) and round 6 (S16/S18 citations; `verify/citation-check-2026-12-16`). The edits made after those checks (the round-5 follow-ups, removal of the DRAFT labels, the methodology note, the AI-use paragraph in all three documents, the shortened S07 source file and record updates) were then checked by a further separate session (`verify/final-unchecked-2026-12-16`): no critical issues; three should-fix points in the records and minor wording points in the methodology note, all then corrected. Those last corrections (methodology note and records only; no case text) were not independently checked. Tick the box that is true when you sign.*
@@ -83,11 +83,9 @@ the result.
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report: `verify-all-2026-12-15.log`, on branch `verify/verify-all-2026-12-15` (not merged into main)
-- [ ] Source Registry (`sources/Source_Registry.md`)
-
+- [x] Latest `/verify-all` quality report: `verify-all-2026-12-15.log`, on branch `verify/verify-all-2026-12-15` (not merged into main)
+- [x] Source Registry (`sources/Source_Registry.md`)
 *Other verification reports, all on unmerged `verify/` branches: `verification-report-2026-12-15.md` (independent verification), `reverification-report-2026-12-15.md`, `final-check-report-2026-12-15.md`, `n3-check-report-2026-12-15.md`, `s43-check-report-2026-12-15.md`, `w-check-report-2026-12-16.md`, `citation-check-report-2026-12-16.md`, `final-unchecked-report-2026-12-16.md` (final check of previously unchecked edits), `clean-copy-check-report-2026-12-16.md` and `clean-copy-recheck-report-2026-12-16.md` (checks of the cleaned copy). Author's personal checks: `personal-verification-checklist.md` and `verification-debt.yaml`. Correction history: `verification-corrections-2026-12-15.md`. AI use: `ai-usage-log.md` and `case-study/AI_Methodology_Note.md`.*
 
-*Status: PREPARED, NOT SIGNED. Administrative fields and the open-items table were filled in by Claude Code from the records on 2026-12-16 and updated after the author's personal checks of debt items 2–4 the same day; resolved rows removed at the author's instruction. Statements 0–8, every checkbox and the signature are the author's alone.*
-
-**Signature**: ______________________________________
+*Status: Reviewed and signed by the author on 16 December 2026.*
+**Signature**: Rafah Shlla, 16 December 2026
